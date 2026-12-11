@@ -1,0 +1,26 @@
+stakeholder,year,war_probability_pct,source_page,record_status
+The Public,2027,5,12,Case fact
+The Public,2028,5,12,Case fact
+The Public,2029,3,12,Case fact
+The Public,2030,2,12,Case fact
+The Public,2031,2,12,Case fact
+The General,2027,25,12,Case fact
+The General,2028,22,12,Case fact
+The General,2029,17,12,Case fact
+The General,2030,15,12,Case fact
+The General,2031,10,12,Case fact
+Minister of Finance,2027,15,12,Case fact
+Minister of Finance,2028,13,12,Case fact
+Minister of Finance,2029,13,12,Case fact
+Minister of Finance,2030,11,12,Case fact
+Minister of Finance,2031,11,12,Case fact
+Intelligence Director,2027,7,12,Case fact
+Intelligence Director,2028,10,12,Case fact
+Intelligence Director,2029,27,12,Case fact
+Intelligence Director,2030,30,12,Case fact
+Intelligence Director,2031,37,12,Case fact
+Defence Industry Executive,2027,60,12,Case fact
+Defence Industry Executive,2028,55,12,Case fact
+Defence Industry Executive,2029,50,12,Case fact
+Defence Industry Executive,2030,45,12,Case fact
+Defence Industry Executive,2031,40,12,Case fact

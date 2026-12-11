@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+work/
+*.pdf
+results/model_outputs/
+.pytest_cache/
