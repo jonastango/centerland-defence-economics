@@ -1,0 +1,97 @@
+{
+  "checks": [
+    {
+      "check": "512 unique grid cells A-AF x 1-16",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Model input has same 512 region IDs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All rows remain provisional; no import authorised",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Country inclusion categories valid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Outside cells have no value, probability or model exposure",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Threat probabilities match case rule",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Economic values match case value key",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Partial cells retain full assigned value",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Model exposure value exactly matches adjudicated economic value (unvalued=0)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Model input matches Atlas values, probabilities, contours",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "B7 Mountain $50M; I2 white/unvalued",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "C15 Mountain; F6 Rural; G8 Rural valuation with dual-class evidence",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "H12 and G16 contours set No",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Six border cells white/unvalued; original inclusion decisions retained",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Mountainous-for-defence flag agrees with contour field on in-country cells",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Recomputed total economic value equals $168,750M",
+      "passed": true,
+      "detail": "168750.0"
+    },
+    {
+      "check": "Recomputed conditional exposure equals $74,875M",
+      "passed": true,
+      "detail": "74875.0"
+    },
+    {
+      "check": "512-row atlas and model input contain no Verified status",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "all_passed": true,
+  "total_value_M": 168750.0,
+  "conditional_exposure_M": 74875.0
+}

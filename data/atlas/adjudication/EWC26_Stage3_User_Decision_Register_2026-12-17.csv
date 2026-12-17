@@ -1,0 +1,14 @@
+Cell,Field,User decision (17 Dec 2026),Implementation status,Verification status
+AA1,Land classification / economic value,White / unclassified; no economic value. Retain current country-inclusion field.,Applied to working Atlas v5,Provisional — formal sign-off still required
+M14,Land classification / economic value,White / unclassified; no economic value. Retain current country-inclusion field.,Applied to working Atlas v5,Provisional — formal sign-off still required
+AC12,Land classification / economic value,White / unclassified; no economic value. Retain current country-inclusion field.,Applied to working Atlas v5,Provisional — formal sign-off still required
+A14,Land classification / economic value,White / unclassified; no economic value. Retain current country-inclusion field.,Applied to working Atlas v5,Provisional — formal sign-off still required
+Q13,Land classification / economic value,White / unclassified; no economic value. Retain current country-inclusion field.,Applied to working Atlas v5,Provisional — formal sign-off still required
+Z11,Land classification / economic value,White / unclassified; no economic value. Retain current country-inclusion field.,Applied to working Atlas v5,Provisional — formal sign-off still required
+B7,Land classification / economic value,Mountain; economic value $50M.,Applied to working Atlas v5,Provisional — formal sign-off still required
+I2,Land classification / economic value,White / unclassified; no economic value.,Applied to working Atlas v5,Provisional — formal sign-off still required
+C15,Land classification / economic value,Mountain; economic value $50M.,Applied to working Atlas v5,Provisional — formal sign-off still required
+F6,Land classification / economic value,Rural; economic value $200M.,Applied to working Atlas v5,Provisional — formal sign-off still required
+G8,Land classification / economic value,"Both Rural and Mountain; apply highest-value overlap rule, so economic value $200M (Rural). Preserve both land classes in evidence.",Applied to working Atlas v5,Provisional — formal sign-off still required
+H12,Mountain contours,No mountain contours.,Applied to working Atlas v5,Provisional — formal sign-off still required
+G16,Mountain contours,No mountain contours.,Applied to working Atlas v5,Provisional — formal sign-off still required

@@ -1,0 +1,513 @@
+Region,FINAL Country inclusion,FINAL Land type,economic_value_m,Value used in provisional exposure ($M),Value-used note,Land classification status,Alternative value ($M),Alternative value basis,FINAL Threat zone,damage_probability_if_war_pct,Threat classification status,Threat plausible range,FINAL Mountain contours,Mountainous for defence,verification
+A1,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+A2,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+A3,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+A4,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+A5,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+A6,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+A7,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+A8,Partial,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Evidence-based interpretation,100.0,,Very Low,10.0,Source-confirmed,Very Low (10%),No,No,Provisional — NOT verified
+A9,Partial,City,1600.0,1600.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,1600.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+A10,Partial,City,1600.0,1600.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,1600.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+A11,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very High,80.0,Source-confirmed,Very High (80%),Yes,Yes,Provisional — NOT verified
+A12,Partial,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Evidence-based interpretation,50.0,Rule II (grey under shading = Rural) superseded by user clarification; no alternative carried,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+A13,Partial,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Evidence-based interpretation,50.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+A14,Partial,,,0.0,White / unclassified by user decision — zero value retained provisionally,User adjudication — provisional,50.0,,Very Low,10.0,Evidence-based interpretation,Very Low (10%),No,No,Provisional — NOT verified
+A15,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+A16,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+B1,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+B2,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+B3,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+B4,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+B5,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+B6,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+B7,Partial,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,User adjudication — provisional,50.0,Pixel reading: light-grey shading = Mountain $50M,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+B8,Partial,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Evidence-based interpretation (independent AI review 2026-12-17: base colour unmixed under elevation shading),200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+B9,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+B10,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+B11,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very High,80.0,Source-confirmed,Very High (80%),Yes,Yes,Provisional — NOT verified
+B12,Inside,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,50.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+B13,Inside,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,50.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+B14,Partial,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Evidence-based interpretation,50.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+B15,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+B16,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+C1,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+C2,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+C3,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+C4,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+C5,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+C6,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+C7,Partial,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Evidence-based interpretation,50.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+C8,Inside,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,50.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+C9,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+C10,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+C11,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very High,80.0,Source-confirmed,Very High (80%),Yes,Yes,Provisional — NOT verified
+C12,Inside,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,50.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+C13,Inside,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,50.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+C14,Inside,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,50.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+C15,Partial,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,User adjudication — provisional,200.0,User observation: Rural $200M,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+C16,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+D1,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+D2,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+D3,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+D4,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+D5,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+D6,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+D7,Partial,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Evidence-based interpretation,50.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+D8,Inside,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,50.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+D9,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+D10,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+D11,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very High,80.0,Source-confirmed,Very High (80%),Yes,Yes,Provisional — NOT verified
+D12,Inside,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,50.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+D13,Inside,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,50.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+D14,Inside,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,50.0,Rule II (grey under shading = Rural) superseded by user clarification; no alternative carried,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+D15,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+D16,Partial,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Very Low,10.0,Source-confirmed,Very Low (10%),No,No,Provisional — NOT verified
+E1,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+E2,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+E3,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+E4,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+E5,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+E6,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+E7,Partial,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Evidence-based interpretation,50.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+E8,Inside,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,50.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+E9,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+E10,Inside,Industrial area,2300.0,2300.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,2300.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+E11,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very High,80.0,Source-confirmed,Very High (80%),Yes,Yes,Provisional — NOT verified
+E12,Inside,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,50.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+E13,Inside,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,50.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+E14,Inside,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,50.0,Rule II (grey under shading = Rural) superseded by user clarification; no alternative carried,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+E15,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+E16,Partial,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+F1,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+F2,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+F3,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+F4,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+F5,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+F6,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,User adjudication — provisional,200.0,User observation: Rural $200M,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+F7,Partial,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Evidence-based interpretation,100.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+F8,Inside,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,50.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+F9,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+F10,Inside,Industrial area,2300.0,2300.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,2300.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+F11,Inside,Industrial area,2300.0,2300.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,2300.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+F12,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Evidence-based interpretation,100.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+F13,Inside,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,50.0,Rule II (grey under shading = Rural) superseded by user clarification; no alternative carried,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+F14,Inside,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Evidence-based interpretation,50.0,Rule II (grey under shading = Rural) superseded by user clarification; no alternative carried,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+F15,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+F16,Partial,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+G1,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+G2,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+G3,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+G4,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+G5,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+G6,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+G7,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+G8,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,User adjudication — provisional,200.0,User observation: Rural $200M,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+G9,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+G10,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+G11,Inside,Industrial area,2300.0,2300.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,2300.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+G12,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Very High,80.0,Source-confirmed,Very High (80%),Yes,Yes,Provisional — NOT verified
+G13,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very High,80.0,Source-confirmed,Very High (80%),Yes,Yes,Provisional — NOT verified
+G14,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Very High,80.0,Source-confirmed,Very High (80%),Yes,Yes,Provisional — NOT verified
+G15,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very High,80.0,Source-confirmed,Very High (80%),Yes,Yes,Provisional — NOT verified
+G16,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+H1,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+H2,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+H3,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+H4,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+H5,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+H6,Inside,City,1600.0,1600.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,1600.0,,Very Low,10.0,Source-confirmed,Very Low (10%),No,No,Provisional — NOT verified
+H7,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+H8,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+H9,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+H10,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+H11,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+H12,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+H13,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very High,80.0,Source-confirmed,Very High (80%),Yes,Yes,Provisional — NOT verified
+H14,Inside,Industrial area,2300.0,2300.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,2300.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+H15,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+H16,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+I1,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+I2,Partial,,,0.0,White / unclassified by user decision — zero value retained provisionally,User adjudication — provisional,50.0,Pixel reading: light-grey shading = Mountain $50M,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+I3,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+I4,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+I5,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+I6,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Very Low,10.0,Source-confirmed,Very Low (10%),No,No,Provisional — NOT verified
+I7,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),No,No,Provisional — NOT verified
+I8,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),No,No,Provisional — NOT verified
+I9,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),No,No,Provisional — NOT verified
+I10,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+I11,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+I12,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+I13,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+I14,Inside,Industrial area,2300.0,2300.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,2300.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+I15,Inside,Industrial area,2300.0,2300.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,2300.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+I16,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+J1,Partial,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Evidence-based interpretation,50.0,Rule II (grey under shading = Rural) superseded by user clarification; no alternative carried,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+J2,Partial,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Evidence-based interpretation,50.0,Rule II (grey under shading = Rural) superseded by user clarification; no alternative carried,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+J3,Inside,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,50.0,Rule II (grey under shading = Rural) superseded by user clarification; no alternative carried,High,40.0,Source-confirmed,High (40%),Yes,Yes,Provisional — NOT verified
+J4,Inside,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,50.0,Rule II (grey under shading = Rural) superseded by user clarification; no alternative carried,High,40.0,Source-confirmed,High (40%),Yes,Yes,Provisional — NOT verified
+J5,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,High,40.0,Source-confirmed,High (40%),Yes,Yes,Provisional — NOT verified
+J6,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+J7,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+J8,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+J9,Inside,City,1600.0,1600.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,1600.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+J10,Inside,City,1600.0,1600.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,1600.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+J11,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+J12,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+J13,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+J14,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+J15,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+J16,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+K1,Partial,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Evidence-based interpretation,50.0,Rule II (grey under shading = Rural) superseded by user clarification; no alternative carried,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+K2,Inside,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,50.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+K3,Inside,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,50.0,,High,40.0,Source-confirmed,High (40%),Yes,Yes,Provisional — NOT verified
+K4,Inside,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,50.0,Rule II (grey under shading = Rural) superseded by user clarification; no alternative carried,High,40.0,Source-confirmed,High (40%),Yes,Yes,Provisional — NOT verified
+K5,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,High,40.0,Source-confirmed,High (40%),Yes,Yes,Provisional — NOT verified
+K6,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+K7,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+K8,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+K9,Inside,City,1600.0,1600.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,1600.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+K10,Inside,City,1600.0,1600.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,1600.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+K11,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+K12,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+K13,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+K14,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+K15,Partial,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+K16,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+L1,Partial,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Evidence-based interpretation,50.0,Rule II (grey under shading = Rural) superseded by user clarification; no alternative carried,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+L2,Partial,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Evidence-based interpretation,50.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+L3,Inside,Reservoir,1600.0,1600.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,1600.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+L4,Inside,Industrial area,2300.0,2300.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,2300.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+L5,Inside,River,0.0,0.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,0.0,,High,40.0,Imputed assumption,High (40%) to High (40%),No,No,Provisional — NOT verified
+L6,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+L7,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+L8,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+L9,Inside,City,1600.0,1600.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,1600.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+L10,Inside,River,0.0,0.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,0.0,,High,40.0,Imputed assumption,High (40%) to High (40%),No,No,Provisional — NOT verified
+L11,Inside,River,0.0,0.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,0.0,,Low,15.0,Imputed assumption,Low (15%) to Low (15%),No,No,Provisional — NOT verified
+L12,Inside,River,0.0,0.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,0.0,,Low,15.0,"Evidence-based interpretation (zone-outline reading, independent AI review 2026-12-17; replaces neighbour imputation)",Low (15%) to Very High (80%),No,No,Provisional — NOT verified
+L13,Inside,River,0.0,0.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,0.0,,Low,15.0,"Evidence-based interpretation (zone-outline reading, independent AI review 2026-12-17; replaces neighbour imputation)",Low (15%) to Very High (80%),No,No,Provisional — NOT verified
+L14,Partial,River,0.0,0.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,0.0,,Low,15.0,"Evidence-based interpretation (zone-outline reading, independent AI review 2026-12-17; replaces neighbour imputation)",Very High (80%) to Very High (80%),No,No,Provisional — NOT verified
+L15,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+L16,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+M1,Partial,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Evidence-based interpretation,50.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+M2,Inside,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,50.0,,Very Low,10.0,Source-confirmed,Very Low (10%),No,No,Provisional — NOT verified
+M3,Inside,Reservoir,1600.0,1600.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,1600.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+M4,Inside,Industrial area,2300.0,2300.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,2300.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+M5,Inside,River,0.0,0.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,0.0,,High,40.0,Imputed assumption,High (40%) to High (40%),No,No,Provisional — NOT verified
+M6,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+M7,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+M8,Inside,River,0.0,0.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,0.0,,High,40.0,Imputed assumption,High (40%) to High (40%),No,No,Provisional — NOT verified
+M9,Inside,Bridge,2100.0,2100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,2100.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+M10,Inside,River,0.0,0.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,0.0,,High,40.0,Imputed assumption,Low (15%) to High (40%),No,No,Provisional — NOT verified
+M11,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+M12,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+M13,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+M14,Outside,,,,Outside — excluded,User adjudication — provisional,,,,,N/A — Outside,,,,Provisional — NOT verified
+M15,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+M16,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+N1,Partial,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Evidence-based interpretation,50.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+N2,Inside,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,50.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+N3,Inside,Reservoir,1600.0,1600.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,1600.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+N4,Inside,Industrial area,2300.0,2300.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,2300.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+N5,Inside,River,0.0,0.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,0.0,,High,40.0,Imputed assumption,High (40%) to High (40%),No,No,Provisional — NOT verified
+N6,Inside,Bridge,2100.0,2100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,2100.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+N7,Inside,River,0.0,0.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,0.0,,High,40.0,Imputed assumption,High (40%) to High (40%),No,No,Provisional — NOT verified
+N8,Inside,River,0.0,0.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,0.0,,High,40.0,Imputed assumption,High (40%) to High (40%),No,No,Provisional — NOT verified
+N9,Inside,City,1600.0,1600.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,1600.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+N10,Inside,City,1600.0,1600.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,1600.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+N11,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+N12,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+N13,Partial,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+N14,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+N15,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+N16,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+O1,Partial,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Evidence-based interpretation,50.0,Rule II (grey under shading = Rural) superseded by user clarification; no alternative carried,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+O2,Partial,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Evidence-based interpretation,50.0,Rule II (grey under shading = Rural) superseded by user clarification; no alternative carried,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+O3,Inside,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,50.0,Rule II (grey under shading = Rural) superseded by user clarification; no alternative carried,High,40.0,Source-confirmed,High (40%),Yes,Yes,Provisional — NOT verified
+O4,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Evidence-based interpretation (independent AI review 2026-12-17: base colour unmixed under elevation shading),200.0,,High,40.0,Source-confirmed,High (40%),Yes,Yes,Provisional — NOT verified
+O5,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,High,40.0,Source-confirmed,High (40%),Yes,Yes,Provisional — NOT verified
+O6,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+O7,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+O8,Inside,City,1600.0,1600.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,1600.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+O9,Inside,City,1600.0,1600.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,1600.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+O10,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+O11,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+O12,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+O13,Partial,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+O14,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+O15,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+O16,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+P1,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+P2,Partial,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Evidence-based interpretation,50.0,Rule II (grey under shading = Rural) superseded by user clarification; no alternative carried,Low,15.0,Source-confirmed,Low (15%),Yes,Yes,Provisional — NOT verified
+P3,Partial,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Evidence-based interpretation,50.0,Rule II (grey under shading = Rural) superseded by user clarification; no alternative carried,Low,15.0,Source-confirmed,Low (15%),Yes,Yes,Provisional — NOT verified
+P4,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),Yes,Yes,Provisional — NOT verified
+P5,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Low,15.0,Source-confirmed,Low (15%),Yes,Yes,Provisional — NOT verified
+P6,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+P7,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+P8,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+P9,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+P10,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+P11,Inside,Industrial area,2300.0,2300.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,2300.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+P12,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+P13,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+P14,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+P15,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+P16,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+Q1,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+Q2,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+Q3,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+Q4,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),Yes,Yes,Provisional — NOT verified
+Q5,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),Yes,Yes,Provisional — NOT verified
+Q6,Inside,Industrial area,2300.0,2300.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,2300.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+Q7,Inside,Industrial area,2300.0,2300.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,2300.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+Q8,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+Q9,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+Q10,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+Q11,Inside,Industrial area,2300.0,2300.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,2300.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+Q12,Partial,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+Q13,Partial,,,0.0,White / unclassified by user decision — zero value retained provisionally,User adjudication — provisional,200.0,,Low,15.0,Evidence-based interpretation,Low (15%),No,No,Provisional — NOT verified
+Q14,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+Q15,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+Q16,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+R1,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+R2,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+R3,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+R4,Inside,Industrial area,2300.0,2300.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,2300.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+R5,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+R6,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+R7,Inside,Industrial area,2300.0,2300.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,2300.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+R8,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+R9,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+R10,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+R11,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+R12,Partial,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+R13,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+R14,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+R15,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+R16,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+S1,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+S2,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Evidence-based interpretation,200.0,,Low,15.0,Evidence-based interpretation,Low (15%),No,No,Provisional — NOT verified
+S3,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+S4,Inside,Industrial area,2300.0,2300.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,2300.0,,Very High,80.0,Source-confirmed,Very High (80%),No,No,Provisional — NOT verified
+S5,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+S6,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+S7,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+S8,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+S9,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+S10,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+S11,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+S12,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+S13,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+S14,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+S15,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+S16,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+T1,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+T2,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+T3,Inside,Airport,1200.0,1200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,1200.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+T4,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+T5,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+T6,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+T7,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+T8,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+T9,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+T10,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+T11,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+T12,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+T13,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+T14,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+T15,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+T16,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+U1,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+U2,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+U3,Inside,Airport,1200.0,1200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,1200.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+U4,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+U5,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+U6,Inside,Capital,3300.0,3300.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,3300.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+U7,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+U8,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+U9,Partial,Airport,1200.0,1200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,1200.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+U10,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,High,40.0,Evidence-based interpretation,High (40%),No,No,Provisional — NOT verified
+U11,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+U12,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+U13,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+U14,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+U15,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+U16,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+V1,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+V2,Partial,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+V3,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+V4,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+V5,Inside,Capital,3300.0,3300.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,3300.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+V6,Inside,Capital,3300.0,3300.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,3300.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+V7,Inside,Capital,3300.0,3300.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,3300.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+V8,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+V9,Partial,Airport,1200.0,1200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,1200.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+V10,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+V11,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+V12,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+V13,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+V14,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+V15,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+V16,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+W1,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+W2,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+W3,Partial,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+W4,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+W5,Inside,Capital,3300.0,3300.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,3300.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+W6,Inside,Capital,3300.0,3300.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,3300.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+W7,Inside,Capital,3300.0,3300.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,3300.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+W8,Inside,Capital,3300.0,3300.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,3300.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+W9,Partial,Airport,1200.0,1200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,1200.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+W10,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+W11,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+W12,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+W13,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+W14,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+W15,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+W16,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+X1,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+X2,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+X3,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+X4,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+X5,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+X6,Inside,Capital,3300.0,3300.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,3300.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+X7,Inside,Capital,3300.0,3300.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,3300.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+X8,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+X9,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+X10,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+X11,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+X12,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+X13,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+X14,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+X15,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+X16,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+Y1,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+Y2,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+Y3,Inside,Bridge,2100.0,2100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,2100.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+Y4,Inside,River,0.0,0.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,0.0,,Low,15.0,"Evidence-based interpretation (zone-outline reading, independent AI review 2026-12-17; replaces neighbour imputation)",Low (15%) to High (40%),No,No,Provisional — NOT verified
+Y5,Inside,River,0.0,0.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,0.0,,High,40.0,Imputed assumption,High (40%) to High (40%),No,No,Provisional — NOT verified
+Y6,Inside,Bridge,2100.0,2100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,2100.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+Y7,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+Y8,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+Y9,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+Y10,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+Y11,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+Y12,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+Y13,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+Y14,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+Y15,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+Y16,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+Z1,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+Z2,Partial,River,0.0,0.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,0.0,,Low,15.0,"Evidence-based interpretation (zone-outline reading, independent AI review 2026-12-17; replaces neighbour imputation)",Low (15%) to High (40%),No,No,Provisional — NOT verified
+Z3,Inside,Bridge,2100.0,2100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,2100.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+Z4,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Low,15.0,Source-confirmed,Low (15%),No,No,Provisional — NOT verified
+Z5,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+Z6,Inside,Bridge,2100.0,2100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,2100.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+Z7,Inside,River,0.0,0.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,0.0,,High,40.0,Imputed assumption,Very Low (10%) to High (40%),No,No,Provisional — NOT verified
+Z8,Inside,River,0.0,0.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,0.0,,High,40.0,Imputed assumption,Very Low (10%) to High (40%),No,No,Provisional — NOT verified
+Z9,Inside,River,0.0,0.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,0.0,,High,40.0,Imputed assumption,High (40%) to High (40%),No,No,Provisional — NOT verified
+Z10,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,High,40.0,Source-confirmed,High (40%),Yes,Yes,Provisional — NOT verified
+Z11,Partial,,,0.0,White / unclassified by user decision — zero value retained provisionally,User adjudication — provisional,200.0,,Low,15.0,Evidence-based interpretation,Low (15%),No,No,Provisional — NOT verified
+Z12,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+Z13,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+Z14,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+Z15,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+Z16,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AA1,Outside,,,,Outside — excluded,User adjudication — provisional,,,,,N/A — Outside,,,,Provisional — NOT verified
+AA2,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Medium,25.0,Source-confirmed,Medium (25%),No,No,Provisional — NOT verified
+AA3,Inside,City,1600.0,1600.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,1600.0,,Medium,25.0,Source-confirmed,Medium (25%),No,No,Provisional — NOT verified
+AA4,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Medium,25.0,Source-confirmed,Medium (25%),No,No,Provisional — NOT verified
+AA5,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),No,No,Provisional — NOT verified
+AA6,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),No,No,Provisional — NOT verified
+AA7,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),No,No,Provisional — NOT verified
+AA8,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+AA9,Inside,River,0.0,0.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,0.0,,Very Low,10.0,Imputed assumption,Very Low (10%) to Very Low (10%),No,No,Provisional — NOT verified
+AA10,Inside,River,0.0,0.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,0.0,,Very Low,10.0,"Evidence-based interpretation (zone-outline reading, independent AI review 2026-12-17; replaces neighbour imputation)",Very Low (10%) to High (40%),No,No,Provisional — NOT verified
+AA11,Partial,River,0.0,0.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,0.0,,Very Low,10.0,"Evidence-based interpretation (zone-outline reading, independent AI review 2026-12-17; replaces neighbour imputation)",Very Low (10%) to Low (15%),No,No,Provisional — NOT verified
+AA12,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AA13,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AA14,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AA15,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AA16,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AB1,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AB2,Partial,City,1600.0,1600.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,1600.0,,Medium,25.0,Source-confirmed,Medium (25%),No,No,Provisional — NOT verified
+AB3,Inside,City,1600.0,1600.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,1600.0,,Medium,25.0,Source-confirmed,Medium (25%),No,No,Provisional — NOT verified
+AB4,Inside,City,1600.0,1600.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,1600.0,,Medium,25.0,Source-confirmed,Medium (25%),No,No,Provisional — NOT verified
+AB5,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),No,No,Provisional — NOT verified
+AB6,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),No,No,Provisional — NOT verified
+AB7,Inside,City,1600.0,1600.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,1600.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+AB8,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+AB9,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Evidence-based interpretation,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+AB10,Inside,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,50.0,Rule II (grey under shading = Rural) superseded by user clarification; no alternative carried,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+AB11,Partial,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Evidence-based interpretation,100.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+AB12,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AB13,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AB14,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AB15,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AB16,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AC1,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AC2,Partial,City,1600.0,1600.0,Adjudicated Atlas v5 economic value used provisionally,Evidence-based interpretation,1600.0,,Medium,25.0,Source-confirmed,Medium (25%),No,No,Provisional — NOT verified
+AC3,Partial,City,1600.0,1600.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,1600.0,,Medium,25.0,Source-confirmed,Medium (25%),No,No,Provisional — NOT verified
+AC4,Inside,City,1600.0,1600.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,1600.0,,Medium,25.0,Source-confirmed,Medium (25%),No,No,Provisional — NOT verified
+AC5,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Very Low,10.0,Source-confirmed,Very Low (10%),No,No,Provisional — NOT verified
+AC6,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),No,No,Provisional — NOT verified
+AC7,Inside,City,1600.0,1600.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,1600.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+AC8,Inside,City,1600.0,1600.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,1600.0,,High,40.0,Source-confirmed,High (40%),No,No,Provisional — NOT verified
+AC9,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+AC10,Inside,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,50.0,Rule II (grey under shading = Rural) superseded by user clarification; no alternative carried,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+AC11,Partial,Mountain,50.0,50.0,Adjudicated Atlas v5 economic value used provisionally,Evidence-based interpretation,50.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+AC12,Partial,,,0.0,White / unclassified by user decision — zero value retained provisionally,User adjudication — provisional,50.0,,Very Low,10.0,Imputed assumption,Very Low (10%) to Very Low (10%),No,No,Provisional — NOT verified
+AC13,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AC14,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AC15,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AC16,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AD1,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AD2,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AD3,Partial,City,1600.0,1600.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,1600.0,,Medium,25.0,Source-confirmed,Medium (25%),No,No,Provisional — NOT verified
+AD4,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Medium,25.0,Source-confirmed,Medium (25%),No,No,Provisional — NOT verified
+AD5,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Very Low,10.0,Source-confirmed,Very Low (10%),No,No,Provisional — NOT verified
+AD6,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Very Low,10.0,Source-confirmed,Very Low (10%),No,No,Provisional — NOT verified
+AD7,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),No,No,Provisional — NOT verified
+AD8,Inside,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+AD9,Partial,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+AD10,Partial,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Evidence-based interpretation (independent AI review 2026-12-17: base colour unmixed under elevation shading),200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+AD11,Partial,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Evidence-based interpretation,100.0,,Very Low,10.0,Source-confirmed,Very Low (10%),Yes,Yes,Provisional — NOT verified
+AD12,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AD13,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AD14,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AD15,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AD16,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AE1,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AE2,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AE3,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AE4,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Medium,25.0,Source-confirmed,Medium (25%),No,No,Provisional — NOT verified
+AE5,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Very Low,10.0,Source-confirmed,Very Low (10%),No,No,Provisional — NOT verified
+AE6,Inside,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Very Low,10.0,Source-confirmed,Very Low (10%),No,No,Provisional — NOT verified
+AE7,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),No,No,Provisional — NOT verified
+AE8,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),No,No,Provisional — NOT verified
+AE9,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AE10,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AE11,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AE12,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AE13,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AE14,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AE15,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AE16,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AF1,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AF2,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AF3,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AF4,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Medium,25.0,Source-confirmed,Medium (25%),No,No,Provisional — NOT verified
+AF5,Partial,Rural area,200.0,200.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,200.0,,Very Low,10.0,Source-confirmed,Very Low (10%),No,No,Provisional — NOT verified
+AF6,Partial,Forest,100.0,100.0,Adjudicated Atlas v5 economic value used provisionally,Source-confirmed,100.0,,Very Low,10.0,Source-confirmed,Very Low (10%),No,No,Provisional — NOT verified
+AF7,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AF8,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AF9,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AF10,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AF11,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AF12,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AF13,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AF14,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AF15,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified
+AF16,Outside,,,,Outside — excluded,N/A — Outside,,,,,N/A — Outside,,,,Provisional — NOT verified

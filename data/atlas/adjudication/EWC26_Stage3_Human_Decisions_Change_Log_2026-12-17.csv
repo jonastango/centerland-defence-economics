@@ -1,0 +1,14 @@
+Cell,Field,Previous v4,User decision,Effect on exposure ($M),Status
+AA1,Land type / value,Unclassified / no value,White / unclassified; no economic value,0,Applied; inclusion remains as recorded in v4
+M14,Land type / value,Unclassified / no value,White / unclassified; no economic value,0,Applied; inclusion remains as recorded in v4
+AC12,Land type / value,Mountain / $50M,White / unclassified; no economic value,-5,Applied; inclusion remains Partial in v5
+A14,Land type / value,Mountain / $50M,White / unclassified; no economic value,-5,Applied; inclusion remains Partial in v5
+Q13,Land type / value,Rural / $200M,White / unclassified; no economic value,-30,Applied; inclusion remains Partial in v5
+Z11,Land type / value,Rural / $200M,White / unclassified; no economic value,-30,Applied; inclusion remains Partial in v5
+B7,Land type / value,White / no value,Mountain / $50M,5,Applied
+I2,Land type / value,White / no value,White / unclassified; no economic value,0,Retained
+C15,Land type / value,Mountain / $50M,Mountain / $50M,0,Confirmed by user
+F6,Land type / value,Mountain / $50M,Rural / $200M,15,Applied
+G8,Land type / value,Mountain / $50M,Both Rural and Mountain; Rural selected for $200M valuation under highest-value rule,15,Applied; both classes retained in evidence
+H12,Mountain contours,Yes,No,0,Applied; radar-site feasibility must be rechecked
+G16,Mountain contours,Yes,No,0,Applied
