@@ -1,0 +1,64 @@
+path,measure,spend $M,EL avoided $M,net benefit $M,benefit/cost,break-even constant annual p %,note
+Defence Industry Executive,Diplomacy all five years,5000.0,28113.8,23113.8,5.623,8.89,
+Defence Industry Executive,Western Mountain Pass 2027 (instalments),3300.0,21553.9,18253.9,6.531,7.34,
+Defence Industry Executive,Best AD battery 2027 V5:X7,650.0,10640.0,9990.0,16.369,3.05,cash; best 3x3 by V*q
+Defence Industry Executive,Best fighter squadron 2027 Q3:Z12,3000.0,40406.2,37406.2,13.469,3.71,Capital Airport runway in central 4x4; conversion cost assumed $0 (p.25 'quickly adapted')
+Defence Industry Executive,Best tank company 2027 F10:G11,400.0,4970.0,4570.0,12.425,4.02,
+Defence Industry Executive,Site hardening on all 63 regions where 0.5*V*q*sum(p) > $300M,18900.0,80650.0,61750.0,4.267,11.72,"AB2, AC2, L3, M3, N3, T3, U3, Y3, Z3, AA3, AB3, AC3, AD3, L4, M4, N4, R4, S4, AB4, AC4, V5, W5, N6, Q6, U6, V6, W6, X6, Y6, Z6, Q7, R7, V7, W7, X7, AB7, AC7, O8, W8, AC8, A9, J9, K9, L9, M9, N9, O9, U9, V9, W9, A10, E10, F10, J10, K10, N10, F11, G11, P11, Q11, H14, I14, I15"
+Defence Industry Executive,Drone factory 2027 + 134 drones (2029) where 0.3*V*q*sum(p29-31) > $20M,3280.0,29083.0,25803.0,8.867,5.08,
+Intelligence Director,Diplomacy all five years,5000.0,12482.5,7482.5,2.497,8.89,
+Intelligence Director,Western Mountain Pass 2027 (instalments),3300.0,11582.9,8282.9,3.51,7.34,
+Intelligence Director,Best AD battery 2027 V5:X7,650.0,4724.2,4074.2,7.268,3.05,cash; best 3x3 by V*q
+Intelligence Director,Best fighter squadron 2027 Q3:Z12,3000.0,17940.4,14940.4,5.98,3.71,Capital Airport runway in central 4x4; conversion cost assumed $0 (p.25 'quickly adapted')
+Intelligence Director,Best tank company 2027 F10:G11,400.0,2206.7,1806.7,5.517,4.02,
+Intelligence Director,Site hardening on all 50 regions where 0.5*V*q*sum(p) > $300M,15000.0,32700.6,17700.6,2.18,10.18,"L3, M3, N3, Y3, Z3, L4, M4, N4, R4, S4, V5, W5, N6, Q6, U6, V6, W6, X6, Y6, Z6, Q7, R7, V7, W7, X7, AB7, AC7, O8, W8, AC8, A9, J9, K9, L9, M9, N9, O9, A10, E10, F10, J10, K10, N10, F11, G11, P11, Q11, H14, I14, I15"
+Intelligence Director,Drone factory 2027 + 129 drones (2029) where 0.3*V*q*sum(p29-31) > $20M,3180.0,20179.9,16999.9,6.346,4.94,
+Minister of Finance,Diplomacy all five years,5000.0,7084.7,2084.7,1.417,8.89,
+Minister of Finance,Western Mountain Pass 2027 (instalments),3300.0,5472.8,2172.8,1.658,7.34,
+Minister of Finance,Best AD battery 2027 V5:X7,650.0,2681.3,2031.3,4.125,3.05,cash; best 3x3 by V*q
+Minister of Finance,Best fighter squadron 2027 Q3:Z12,3000.0,10182.4,7182.4,3.394,3.71,Capital Airport runway in central 4x4; conversion cost assumed $0 (p.25 'quickly adapted')
+Minister of Finance,Best tank company 2027 F10:G11,400.0,1252.4,852.4,3.131,4.02,
+Minister of Finance,Site hardening on all 26 regions where 0.5*V*q*sum(p) > $300M,7800.0,13078.8,5278.8,1.677,7.51,"R4, S4, V5, W5, Q6, U6, V6, W6, X6, Q7, R7, V7, W7, X7, W8, A9, A10, E10, F10, F11, G11, P11, Q11, H14, I14, I15"
+Minister of Finance,Drone factory 2027 + 63 drones (2029) where 0.3*V*q*sum(p29-31) > $20M,1860.0,6774.6,4914.6,3.642,3.2,
+The General,Diplomacy all five years,5000.0,10008.5,5008.5,2.002,8.89,
+The General,Western Mountain Pass 2027 (instalments),3300.0,7309.6,4009.6,2.215,7.34,
+The General,Best AD battery 2027 V5:X7,650.0,3787.8,3137.8,5.827,3.05,cash; best 3x3 by V*q
+The General,Best fighter squadron 2027 Q3:Z12,3000.0,14384.6,11384.6,4.795,3.71,Capital Airport runway in central 4x4; conversion cost assumed $0 (p.25 'quickly adapted')
+The General,Best tank company 2027 F10:G11,400.0,1769.3,1369.3,4.423,4.02,
+The General,Site hardening on all 35 regions where 0.5*V*q*sum(p) > $300M,10500.0,21947.4,11447.4,2.09,8.52,"Y3, Z3, L4, M4, N4, R4, S4, V5, W5, N6, Q6, U6, V6, W6, X6, Y6, Z6, Q7, R7, V7, W7, X7, W8, A9, M9, A10, E10, F10, F11, G11, P11, Q11, H14, I14, I15"
+The General,Drone factory 2027 + 85 drones (2029) where 0.3*V*q*sum(p29-31) > $20M,2300.0,8573.0,6273.0,3.727,3.76,
+The Public,Diplomacy all five years,5000.0,1911.7,-3088.3,0.382,8.89,
+The Public,Western Mountain Pass 2027 (instalments),3300.0,1349.5,-1950.5,0.409,7.34,
+The Public,Best AD battery 2027 V5:X7,650.0,723.5,73.5,1.113,3.05,cash; best 3x3 by V*q
+The Public,Best fighter squadron 2027 Q3:Z12,3000.0,2747.6,-252.4,0.916,3.71,Capital Airport runway in central 4x4; conversion cost assumed $0 (p.25 'quickly adapted')
+The Public,Best tank company 2027 F10:G11,400.0,338.0,-62.0,0.845,4.02,
+The Public,Site hardening on all 0 regions where 0.5*V*q*sum(p) > $300M,0.0,0.0,0.0,,inf,
+The Public,Drone factory 2027 + 26 drones (2029) where 0.3*V*q*sum(p29-31) > $20M,1120.0,871.9,-248.1,0.778,3.0,
+Pooled mean (equal weights),Diplomacy all five years,5000.0,11920.2,6920.2,2.384,8.89,
+Pooled mean (equal weights),Western Mountain Pass 2027 (instalments),3300.0,9453.7,6153.7,2.865,7.34,
+Pooled mean (equal weights),Best AD battery 2027 V5:X7,650.0,4511.4,3861.4,6.941,3.05,cash; best 3x3 by V*q
+Pooled mean (equal weights),Best fighter squadron 2027 Q3:Z12,3000.0,17132.3,14132.3,5.711,3.71,Capital Airport runway in central 4x4; conversion cost assumed $0 (p.25 'quickly adapted')
+Pooled mean (equal weights),Best tank company 2027 F10:G11,400.0,2107.3,1707.3,5.268,4.02,
+Pooled mean (equal weights),Site hardening on all 50 regions where 0.5*V*q*sum(p) > $300M,15000.0,31227.6,16227.6,2.082,10.18,"L3, M3, N3, Y3, Z3, L4, M4, N4, R4, S4, V5, W5, N6, Q6, U6, V6, W6, X6, Y6, Z6, Q7, R7, V7, W7, X7, AB7, AC7, O8, W8, AC8, A9, J9, K9, L9, M9, N9, O9, A10, E10, F10, J10, K10, N10, F11, G11, P11, Q11, H14, I14, I15"
+Pooled mean (equal weights),Drone factory 2027 + 85 drones (2029) where 0.3*V*q*sum(p29-31) > $20M,2300.0,12777.9,10477.9,5.556,3.76,
+Median of five,Diplomacy all five years,5000.0,7984.3,2984.3,1.597,8.89,
+Median of five,Western Mountain Pass 2027 (instalments),3300.0,6372.4,3072.4,1.931,7.34,
+Median of five,Best AD battery 2027 V5:X7,650.0,3021.8,2371.8,4.649,3.05,cash; best 3x3 by V*q
+Median of five,Best fighter squadron 2027 Q3:Z12,3000.0,11475.4,8475.4,3.825,3.71,Capital Airport runway in central 4x4; conversion cost assumed $0 (p.25 'quickly adapted')
+Median of five,Best tank company 2027 F10:G11,400.0,1411.5,1011.5,3.529,4.02,
+Median of five,Site hardening on all 29 regions where 0.5*V*q*sum(p) > $300M,8700.0,15719.4,7019.4,1.807,7.86,"L4, M4, N4, R4, S4, V5, W5, Q6, U6, V6, W6, X6, Q7, R7, V7, W7, X7, W8, A9, A10, E10, F10, F11, G11, P11, Q11, H14, I14, I15"
+Median of five,Drone factory 2027 + 85 drones (2029) where 0.3*V*q*sum(p29-31) > $20M,2300.0,8777.2,6477.2,3.816,3.76,
+Low envelope (min),Diplomacy all five years,5000.0,1911.7,-3088.3,0.382,8.89,
+Low envelope (min),Western Mountain Pass 2027 (instalments),3300.0,1349.5,-1950.5,0.409,7.34,
+Low envelope (min),Best AD battery 2027 V5:X7,650.0,723.5,73.5,1.113,3.05,cash; best 3x3 by V*q
+Low envelope (min),Best fighter squadron 2027 Q3:Z12,3000.0,2747.6,-252.4,0.916,3.71,Capital Airport runway in central 4x4; conversion cost assumed $0 (p.25 'quickly adapted')
+Low envelope (min),Best tank company 2027 F10:G11,400.0,338.0,-62.0,0.845,4.02,
+Low envelope (min),Site hardening on all 0 regions where 0.5*V*q*sum(p) > $300M,0.0,0.0,0.0,,inf,
+Low envelope (min),Drone factory 2027 + 26 drones (2029) where 0.3*V*q*sum(p29-31) > $20M,1120.0,871.9,-248.1,0.778,3.0,
+High envelope (max),Diplomacy all five years,5000.0,28113.8,23113.8,5.623,8.89,
+High envelope (max),Western Mountain Pass 2027 (instalments),3300.0,21553.9,18253.9,6.531,7.34,
+High envelope (max),Best AD battery 2027 V5:X7,650.0,10640.0,9990.0,16.369,3.05,cash; best 3x3 by V*q
+High envelope (max),Best fighter squadron 2027 Q3:Z12,3000.0,40406.2,37406.2,13.469,3.71,Capital Airport runway in central 4x4; conversion cost assumed $0 (p.25 'quickly adapted')
+High envelope (max),Best tank company 2027 F10:G11,400.0,4970.0,4570.0,12.425,4.02,
+High envelope (max),Site hardening on all 63 regions where 0.5*V*q*sum(p) > $300M,18900.0,80650.0,61750.0,4.267,11.72,"AB2, AC2, L3, M3, N3, T3, U3, Y3, Z3, AA3, AB3, AC3, AD3, L4, M4, N4, R4, S4, AB4, AC4, V5, W5, N6, Q6, U6, V6, W6, X6, Y6, Z6, Q7, R7, V7, W7, X7, AB7, AC7, O8, W8, AC8, A9, J9, K9, L9, M9, N9, O9, U9, V9, W9, A10, E10, F10, J10, K10, N10, F11, G11, P11, Q11, H14, I14, I15"
+High envelope (max),Drone factory 2027 + 134 drones (2029) where 0.3*V*q*sum(p29-31) > $20M,3280.0,29083.0,25803.0,8.867,5.08,

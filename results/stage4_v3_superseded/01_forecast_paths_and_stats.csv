@@ -1,0 +1,10 @@
+path,type,2027,2028,2029,2030,2031,sum of annual p (%) = expected war-starts x100,mean annual p (%),P(at least one war-start 2027-31) (%) [info only],trend
+Defence Industry Executive,case stakeholder,60.0,55.0,50.0,45.0,40.0,250.0,50.0,97.0,falling
+Intelligence Director,case stakeholder,7.0,10.0,27.0,30.0,37.0,111.0,22.2,73.1,rising
+Minister of Finance,case stakeholder,15.0,13.0,13.0,11.0,11.0,63.0,12.6,49.0,falling
+The General,case stakeholder,25.0,22.0,17.0,15.0,10.0,89.0,17.8,62.9,falling
+The Public,case stakeholder,5.0,5.0,3.0,2.0,2.0,17.0,3.4,15.9,falling
+Pooled mean (equal weights),derived (analytical),22.4,21.0,22.0,20.6,20.0,106.0,21.2,69.6,falling
+Median of five,derived (analytical),15.0,13.0,17.0,15.0,11.0,71.0,14.2,53.6,falling
+Low envelope (min),derived (analytical),5.0,5.0,3.0,2.0,2.0,17.0,3.4,15.9,falling
+High envelope (max),derived (analytical),60.0,55.0,50.0,45.0,40.0,250.0,50.0,97.0,falling

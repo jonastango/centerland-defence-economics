@@ -1,0 +1,31 @@
+Region,FINAL Land type,V,FINAL Threat zone,q,Vq,Land classification status,Threat classification status
+F11,Industrial area,2300.0,Very High,0.8,1840.0,Source-confirmed,Source-confirmed
+G11,Industrial area,2300.0,Very High,0.8,1840.0,Source-confirmed,Source-confirmed
+F10,Industrial area,2300.0,Very High,0.8,1840.0,Source-confirmed,Source-confirmed
+H14,Industrial area,2300.0,Very High,0.8,1840.0,Source-confirmed,Source-confirmed
+I15,Industrial area,2300.0,Very High,0.8,1840.0,Source-confirmed,Source-confirmed
+I14,Industrial area,2300.0,Very High,0.8,1840.0,Source-confirmed,Source-confirmed
+R4,Industrial area,2300.0,Very High,0.8,1840.0,Source-confirmed,Source-confirmed
+R7,Industrial area,2300.0,Very High,0.8,1840.0,Source-confirmed,Source-confirmed
+S4,Industrial area,2300.0,Very High,0.8,1840.0,Source-confirmed,Source-confirmed
+Q11,Industrial area,2300.0,Very High,0.8,1840.0,Source-confirmed,Source-confirmed
+E10,Industrial area,2300.0,Very High,0.8,1840.0,Source-confirmed,Source-confirmed
+Q7,Industrial area,2300.0,Very High,0.8,1840.0,Source-confirmed,Source-confirmed
+P11,Industrial area,2300.0,Very High,0.8,1840.0,Source-confirmed,Source-confirmed
+Q6,Industrial area,2300.0,Very High,0.8,1840.0,Source-confirmed,Source-confirmed
+X7,Capital,3300.0,High,0.4,1320.0,Source-confirmed,Source-confirmed
+V7,Capital,3300.0,High,0.4,1320.0,Source-confirmed,Source-confirmed
+W5,Capital,3300.0,High,0.4,1320.0,Source-confirmed,Source-confirmed
+W6,Capital,3300.0,High,0.4,1320.0,Source-confirmed,Source-confirmed
+X6,Capital,3300.0,High,0.4,1320.0,Source-confirmed,Source-confirmed
+W8,Capital,3300.0,High,0.4,1320.0,Source-confirmed,Source-confirmed
+V5,Capital,3300.0,High,0.4,1320.0,Source-confirmed,Source-confirmed
+U6,Capital,3300.0,High,0.4,1320.0,Source-confirmed,Source-confirmed
+W7,Capital,3300.0,High,0.4,1320.0,Source-confirmed,Source-confirmed
+V6,Capital,3300.0,High,0.4,1320.0,Source-confirmed,Source-confirmed
+A9,City,1600.0,Very High,0.8,1280.0,Source-confirmed,Source-confirmed
+A10,City,1600.0,Very High,0.8,1280.0,Source-confirmed,Source-confirmed
+L4,Industrial area,2300.0,High,0.4,920.0,Source-confirmed,Source-confirmed
+M4,Industrial area,2300.0,High,0.4,920.0,Source-confirmed,Source-confirmed
+N4,Industrial area,2300.0,High,0.4,920.0,Source-confirmed,Source-confirmed
+N6,Bridge,2100.0,High,0.4,840.0,Source-confirmed,Source-confirmed

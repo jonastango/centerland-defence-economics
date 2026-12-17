@@ -1,0 +1,46 @@
+portfolio,year,spend $M,"within $1,500M budget $M",healthcare redirect needed (no oil) $M,healthcare redirect needed (with oil) $M,unused budget $M,post-2031 payments $M
+Do nothing,2027,0.0,0.0,0.0,0.0,1500.0,0.0
+Do nothing,2028,0.0,0.0,0.0,0.0,1500.0,0.0
+Do nothing,2029,0.0,0.0,0.0,0.0,1500.0,0.0
+Do nothing,2030,0.0,0.0,0.0,0.0,1500.0,0.0
+Do nothing,2031,0.0,0.0,0.0,0.0,1500.0,0.0
+"Defence Industry Executive | cap $2,500M/yr (budget + full healthcare redirect)",2027,2400.0,1500.0,900.0,550.0,0.0,0.0
+"Defence Industry Executive | cap $2,500M/yr (budget + full healthcare redirect)",2028,2400.0,1500.0,900.0,550.0,0.0,0.0
+"Defence Industry Executive | cap $2,500M/yr (budget + full healthcare redirect)",2029,2500.0,1500.0,1000.0,650.0,0.0,0.0
+"Defence Industry Executive | cap $2,500M/yr (budget + full healthcare redirect)",2030,2400.0,1500.0,900.0,550.0,0.0,0.0
+"Defence Industry Executive | cap $2,500M/yr (budget + full healthcare redirect)",2031,2290.0,1500.0,790.0,440.0,0.0,0.0
+"Intelligence Director | cap $2,500M/yr (budget + full healthcare redirect)",2027,2486.0,1500.0,986.0,636.0,0.0,0.0
+"Intelligence Director | cap $2,500M/yr (budget + full healthcare redirect)",2028,2306.0,1500.0,806.0,456.0,0.0,0.0
+"Intelligence Director | cap $2,500M/yr (budget + full healthcare redirect)",2029,2456.0,1500.0,956.0,606.0,0.0,0.0
+"Intelligence Director | cap $2,500M/yr (budget + full healthcare redirect)",2030,2176.0,1500.0,676.0,326.0,0.0,0.0
+"Intelligence Director | cap $2,500M/yr (budget + full healthcare redirect)",2031,1576.0,1500.0,76.0,0.0,0.0,0.0
+"Minister of Finance | cap $2,500M/yr (budget + full healthcare redirect)",2027,2486.0,1500.0,986.0,636.0,0.0,0.0
+"Minister of Finance | cap $2,500M/yr (budget + full healthcare redirect)",2028,2266.0,1500.0,766.0,416.0,0.0,0.0
+"Minister of Finance | cap $2,500M/yr (budget + full healthcare redirect)",2029,1226.0,1226.0,0.0,0.0,274.0,0.0
+"Minister of Finance | cap $2,500M/yr (budget + full healthcare redirect)",2030,466.0,466.0,0.0,0.0,1034.0,0.0
+"Minister of Finance | cap $2,500M/yr (budget + full healthcare redirect)",2031,466.0,466.0,0.0,0.0,1034.0,0.0
+"The General | cap $2,500M/yr (budget + full healthcare redirect)",2027,2486.0,1500.0,986.0,636.0,0.0,0.0
+"The General | cap $2,500M/yr (budget + full healthcare redirect)",2028,2448.5,1500.0,948.5,598.5,0.0,0.0
+"The General | cap $2,500M/yr (budget + full healthcare redirect)",2029,1998.5,1500.0,498.5,148.5,0.0,0.0
+"The General | cap $2,500M/yr (budget + full healthcare redirect)",2030,598.5,598.5,0.0,0.0,901.5,0.0
+"The General | cap $2,500M/yr (budget + full healthcare redirect)",2031,598.5,598.5,0.0,0.0,901.5,0.0
+"The Public | cap $2,500M/yr (budget + full healthcare redirect)",2027,450.0,450.0,0.0,0.0,1050.0,0.0
+"The Public | cap $2,500M/yr (budget + full healthcare redirect)",2028,50.0,50.0,0.0,0.0,1450.0,0.0
+"The Public | cap $2,500M/yr (budget + full healthcare redirect)",2029,50.0,50.0,0.0,0.0,1450.0,0.0
+"The Public | cap $2,500M/yr (budget + full healthcare redirect)",2030,50.0,50.0,0.0,0.0,1450.0,0.0
+"The Public | cap $2,500M/yr (budget + full healthcare redirect)",2031,50.0,50.0,0.0,0.0,1450.0,0.0
+"Pooled mean (equal weights) | cap $2,500M/yr (budget + full healthcare redirect)",2027,2486.0,1500.0,986.0,636.0,0.0,0.0
+"Pooled mean (equal weights) | cap $2,500M/yr (budget + full healthcare redirect)",2028,2448.5,1500.0,948.5,598.5,0.0,0.0
+"Pooled mean (equal weights) | cap $2,500M/yr (budget + full healthcare redirect)",2029,2448.5,1500.0,948.5,598.5,0.0,0.0
+"Pooled mean (equal weights) | cap $2,500M/yr (budget + full healthcare redirect)",2030,1748.5,1500.0,248.5,0.0,0.0,0.0
+"Pooled mean (equal weights) | cap $2,500M/yr (budget + full healthcare redirect)",2031,1748.5,1500.0,248.5,0.0,0.0,0.0
+"Pooled mean (equal weights) | cap $1,500M/yr (defence budget only)",2027,1230.0,1230.0,0.0,0.0,270.0,0.0
+"Pooled mean (equal weights) | cap $1,500M/yr (defence budget only)",2028,1230.0,1230.0,0.0,0.0,270.0,0.0
+"Pooled mean (equal weights) | cap $1,500M/yr (defence budget only)",2029,1490.0,1490.0,0.0,0.0,10.0,0.0
+"Pooled mean (equal weights) | cap $1,500M/yr (defence budget only)",2030,1485.0,1485.0,0.0,0.0,15.0,0.0
+"Pooled mean (equal weights) | cap $1,500M/yr (defence budget only)",2031,885.0,885.0,0.0,0.0,615.0,0.0
+"Pooled mean (equal weights) | cap $1,850M/yr (budget + oil revenue)",2027,1800.0,1500.0,300.0,0.0,0.0,0.0
+"Pooled mean (equal weights) | cap $1,850M/yr (budget + oil revenue)",2028,1772.5,1500.0,272.5,0.0,0.0,0.0
+"Pooled mean (equal weights) | cap $1,850M/yr (budget + oil revenue)",2029,1792.5,1500.0,292.5,0.0,0.0,0.0
+"Pooled mean (equal weights) | cap $1,850M/yr (budget + oil revenue)",2030,1602.5,1500.0,102.5,0.0,0.0,0.0
+"Pooled mean (equal weights) | cap $1,850M/yr (budget + oil revenue)",2031,1542.5,1500.0,42.5,0.0,0.0,0.0

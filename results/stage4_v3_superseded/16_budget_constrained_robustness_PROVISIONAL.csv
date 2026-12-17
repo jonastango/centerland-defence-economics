@@ -1,0 +1,82 @@
+portfolio,evaluated on path,spend $M,expected loss $M,total risk-adjusted cost $M,regret $M
+Do nothing,Defence Industry Executive,0.0,187425.0,187425.0,70037.8
+Do nothing,Intelligence Director,0.0,83216.7,83216.7,30874.799999999996
+Do nothing,Minister of Finance,0.0,47231.1,47231.1,10693.699999999997
+Do nothing,The General,0.0,66723.3,66723.3,17513.700000000004
+Do nothing,The Public,0.0,12744.9,12744.9,73.5
+Do nothing,Pooled mean (equal weights),0.0,79468.2,79468.2,24337.1
+Do nothing,Median of five,0.0,53228.7,53228.7,13354.099999999999
+Do nothing,Low envelope (min),0.0,12744.9,12744.9,73.5
+Do nothing,High envelope (max),0.0,187425.0,187425.0,70037.8
+"Defence Industry Executive | cap $2,500M/yr (budget + full healthcare redirect)",Defence Industry Executive,11990.0,110912.2,122902.2,5515.0
+"Defence Industry Executive | cap $2,500M/yr (budget + full healthcare redirect)",Intelligence Director,11990.0,42408.1,54398.1,2056.199999999997
+"Defence Industry Executive | cap $2,500M/yr (budget + full healthcare redirect)",Minister of Finance,11990.0,27814.9,39804.9,3267.5
+"Defence Industry Executive | cap $2,500M/yr (budget + full healthcare redirect)",The General,11990.0,40746.4,52736.4,3526.800000000003
+"Defence Industry Executive | cap $2,500M/yr (budget + full healthcare redirect)",The Public,11990.0,7918.5,19908.5,7237.1
+"Defence Industry Executive | cap $2,500M/yr (budget + full healthcare redirect)",Pooled mean (equal weights),11990.0,45960.0,57950.0,2818.9000000000015
+"Defence Industry Executive | cap $2,500M/yr (budget + full healthcare redirect)",Median of five,11990.0,30906.4,42896.4,3021.800000000003
+"Defence Industry Executive | cap $2,500M/yr (budget + full healthcare redirect)",Low envelope (min),11990.0,7918.5,19908.5,7237.1
+"Defence Industry Executive | cap $2,500M/yr (budget + full healthcare redirect)",High envelope (max),11990.0,110912.2,122902.2,5515.0
+"Intelligence Director | cap $2,500M/yr (budget + full healthcare redirect)",Defence Industry Executive,11000.0,108987.6,119987.6,2600.4000000000087
+"Intelligence Director | cap $2,500M/yr (budget + full healthcare redirect)",Intelligence Director,11000.0,41384.3,52384.3,42.400000000001455
+"Intelligence Director | cap $2,500M/yr (budget + full healthcare redirect)",Minister of Finance,11000.0,27311.0,38311.0,1773.5999999999985
+"Intelligence Director | cap $2,500M/yr (budget + full healthcare redirect)",The General,11000.0,40059.5,51059.5,1849.9000000000015
+"Intelligence Director | cap $2,500M/yr (budget + full healthcare redirect)",The Public,11000.0,7830.8,18830.8,6159.4
+"Intelligence Director | cap $2,500M/yr (budget + full healthcare redirect)",Pooled mean (equal weights),11000.0,45114.6,56114.6,983.5
+"Intelligence Director | cap $2,500M/yr (budget + full healthcare redirect)",Median of five,11000.0,30185.5,41185.5,1310.9000000000015
+"Intelligence Director | cap $2,500M/yr (budget + full healthcare redirect)",Low envelope (min),11000.0,7830.8,18830.8,6159.4
+"Intelligence Director | cap $2,500M/yr (budget + full healthcare redirect)",High envelope (max),11000.0,108987.6,119987.6,2600.4000000000087
+"Minister of Finance | cap $2,500M/yr (budget + full healthcare redirect)",Defence Industry Executive,6910.0,117924.8,124834.8,7447.600000000006
+"Minister of Finance | cap $2,500M/yr (budget + full healthcare redirect)",Intelligence Director,6910.0,48192.7,55102.7,2760.7999999999956
+"Minister of Finance | cap $2,500M/yr (budget + full healthcare redirect)",Minister of Finance,6910.0,29627.4,36537.4,0.0
+"Minister of Finance | cap $2,500M/yr (budget + full healthcare redirect)",The General,6910.0,42732.3,49642.3,432.70000000000437
+"Minister of Finance | cap $2,500M/yr (budget + full healthcare redirect)",The Public,6910.0,8262.6,15172.6,2501.2000000000007
+"Minister of Finance | cap $2,500M/yr (budget + full healthcare redirect)",Pooled mean (equal weights),6910.0,49348.0,56258.0,1126.9000000000015
+"Minister of Finance | cap $2,500M/yr (budget + full healthcare redirect)",Median of five,6910.0,32964.6,39874.6,0.0
+"Minister of Finance | cap $2,500M/yr (budget + full healthcare redirect)",Low envelope (min),6910.0,8262.6,15172.6,2501.2000000000007
+"Minister of Finance | cap $2,500M/yr (budget + full healthcare redirect)",High envelope (max),6910.0,117924.8,124834.8,7447.600000000006
+"The General | cap $2,500M/yr (budget + full healthcare redirect)",Defence Industry Executive,8130.0,113546.0,121676.0,4288.800000000003
+"The General | cap $2,500M/yr (budget + full healthcare redirect)",Intelligence Director,8130.0,46824.8,54954.8,2612.9000000000015
+"The General | cap $2,500M/yr (budget + full healthcare redirect)",Minister of Finance,8130.0,28567.0,36697.0,159.59999999999854
+"The General | cap $2,500M/yr (budget + full healthcare redirect)",The General,8130.0,41079.6,49209.6,0.0
+"The General | cap $2,500M/yr (budget + full healthcare redirect)",The Public,8130.0,7908.0,16038.0,3366.6000000000004
+"The General | cap $2,500M/yr (budget + full healthcare redirect)",Pooled mean (equal weights),8130.0,47585.1,55715.1,584.0
+"The General | cap $2,500M/yr (budget + full healthcare redirect)",Median of five,8130.0,31838.3,39968.3,93.70000000000437
+"The General | cap $2,500M/yr (budget + full healthcare redirect)",Low envelope (min),8130.0,7908.0,16038.0,3366.6000000000004
+"The General | cap $2,500M/yr (budget + full healthcare redirect)",High envelope (max),8130.0,113546.0,121676.0,4288.800000000003
+"The Public | cap $2,500M/yr (budget + full healthcare redirect)",Defence Industry Executive,650.0,176785.0,177435.0,60047.8
+"The Public | cap $2,500M/yr (budget + full healthcare redirect)",Intelligence Director,650.0,78492.5,79142.5,26800.6
+"The Public | cap $2,500M/yr (budget + full healthcare redirect)",Minister of Finance,650.0,44549.8,45199.8,8662.400000000001
+"The Public | cap $2,500M/yr (budget + full healthcare redirect)",The General,650.0,62935.5,63585.5,14375.900000000001
+"The Public | cap $2,500M/yr (budget + full healthcare redirect)",The Public,650.0,12021.4,12671.4,0.0
+"The Public | cap $2,500M/yr (budget + full healthcare redirect)",Pooled mean (equal weights),650.0,74956.8,75606.8,20475.700000000004
+"The Public | cap $2,500M/yr (budget + full healthcare redirect)",Median of five,650.0,50206.9,50856.9,10982.300000000003
+"The Public | cap $2,500M/yr (budget + full healthcare redirect)",Low envelope (min),650.0,12021.4,12671.4,0.0
+"The Public | cap $2,500M/yr (budget + full healthcare redirect)",High envelope (max),650.0,176785.0,177435.0,60047.8
+"Pooled mean (equal weights) | cap $2,500M/yr (budget + full healthcare redirect)",Defence Industry Executive,10880.0,106507.2,117387.2,0.0
+"Pooled mean (equal weights) | cap $2,500M/yr (budget + full healthcare redirect)",Intelligence Director,10880.0,41461.9,52341.9,0.0
+"Pooled mean (equal weights) | cap $2,500M/yr (budget + full healthcare redirect)",Minister of Finance,10880.0,26744.3,37624.3,1086.9000000000015
+"Pooled mean (equal weights) | cap $2,500M/yr (budget + full healthcare redirect)",The General,10880.0,38975.1,49855.1,645.5
+"Pooled mean (equal weights) | cap $2,500M/yr (budget + full healthcare redirect)",The Public,10880.0,7567.1,18447.1,5775.699999999999
+"Pooled mean (equal weights) | cap $2,500M/yr (budget + full healthcare redirect)",Pooled mean (equal weights),10880.0,44251.1,55131.1,0.0
+"Pooled mean (equal weights) | cap $2,500M/yr (budget + full healthcare redirect)",Median of five,10880.0,29659.8,40539.8,665.2000000000044
+"Pooled mean (equal weights) | cap $2,500M/yr (budget + full healthcare redirect)",Low envelope (min),10880.0,7567.1,18447.1,5775.699999999999
+"Pooled mean (equal weights) | cap $2,500M/yr (budget + full healthcare redirect)",High envelope (max),10880.0,106507.2,117387.2,0.0
+"Pooled mean (equal weights) | cap $1,500M/yr (defence budget only)",Defence Industry Executive,6320.0,126810.5,133130.5,15743.300000000003
+"Pooled mean (equal weights) | cap $1,500M/yr (defence budget only)",Intelligence Director,6320.0,51436.2,57756.2,5414.299999999996
+"Pooled mean (equal weights) | cap $1,500M/yr (defence budget only)",Minister of Finance,6320.0,31834.1,38154.1,1616.699999999997
+"Pooled mean (equal weights) | cap $1,500M/yr (defence budget only)",The General,6320.0,46015.3,52335.3,3125.7000000000044
+"Pooled mean (equal weights) | cap $1,500M/yr (defence budget only)",The Public,6320.0,8925.0,15245.0,2573.6000000000004
+"Pooled mean (equal weights) | cap $1,500M/yr (defence budget only)",Pooled mean (equal weights),6320.0,53004.2,59324.2,4193.0999999999985
+"Pooled mean (equal weights) | cap $1,500M/yr (defence budget only)",Median of five,6320.0,35439.6,41759.6,1885.0
+"Pooled mean (equal weights) | cap $1,500M/yr (defence budget only)",Low envelope (min),6320.0,8925.0,15245.0,2573.6000000000004
+"Pooled mean (equal weights) | cap $1,500M/yr (defence budget only)",High envelope (max),6320.0,126810.5,133130.5,15743.300000000003
+"Pooled mean (equal weights) | cap $1,850M/yr (budget + oil revenue)",Defence Industry Executive,8510.0,119923.9,128433.9,11046.699999999997
+"Pooled mean (equal weights) | cap $1,850M/yr (budget + oil revenue)",Intelligence Director,8510.0,47514.8,56024.8,3682.9000000000015
+"Pooled mean (equal weights) | cap $1,850M/yr (budget + oil revenue)",Minister of Finance,8510.0,30063.0,38573.0,2035.5999999999985
+"Pooled mean (equal weights) | cap $1,850M/yr (budget + oil revenue)",The General,8510.0,43774.8,52284.8,3075.2000000000044
+"Pooled mean (equal weights) | cap $1,850M/yr (budget + oil revenue)",The Public,8510.0,8466.8,16976.8,4305.4
+"Pooled mean (equal weights) | cap $1,850M/yr (budget + oil revenue)",Pooled mean (equal weights),8510.0,49948.6,58458.6,3327.5
+"Pooled mean (equal weights) | cap $1,850M/yr (budget + oil revenue)",Median of five,8510.0,33528.9,42038.9,2164.300000000003
+"Pooled mean (equal weights) | cap $1,850M/yr (budget + oil revenue)",Low envelope (min),8510.0,8466.8,16976.8,4305.4
+"Pooled mean (equal weights) | cap $1,850M/yr (budget + oil revenue)",High envelope (max),8510.0,119923.9,128433.9,11046.699999999997

@@ -1,0 +1,25 @@
+# by land type
+FINAL Land type,regions,value_M,exposure_M,share_of_exposure_%
+Industrial area,17,39100.0,28520.0,38.04
+City,23,36800.0,13600.0,18.14
+Capital,10,33000.0,13200.0,17.61
+Rural area,148,29600.0,8440.0,11.26
+Bridge,6,12600.0,5040.0,6.72
+Airport,5,6000.0,2400.0,3.2
+Reservoir,3,4800.0,1920.0,2.56
+Forest,48,4800.0,1520.0,2.03
+Mountain,50,2500.0,330.0,0.44
+River,21,0.0,0.0,0.0
+,2,0.0,0.0,0.0
+# by threat zone
+FINAL Threat zone,regions,value_M,exposure_M,share_of_exposure_%
+High,92,89150.0,35660.0,47.57
+Very High,53,40900.0,32720.0,43.64
+Medium,13,13800.0,3450.0,4.6
+Low,71,12100.0,1815.0,2.42
+Very Low,104,13250.0,1325.0,1.77
+# by threat classification status
+Threat classification status,regions,exposure_M,share_of_exposure_%
+Evidence-based interpretation,5,175.0,0.23
+Imputed assumption,22,5.0,0.01
+Source-confirmed,306,74790.0,99.76

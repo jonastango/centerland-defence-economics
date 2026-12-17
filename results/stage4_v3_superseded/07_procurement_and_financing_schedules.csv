@@ -1,0 +1,100 @@
+asset,purchase year,financing,2027,2028,2029,2030,2031,total 2027-31 $M,interest $M,note
+Air-defence battery,2027,cash,450.0,50.0,50.0,50.0,50.0,650.0,0.0,
+Air-defence battery,2027,instalments (+10% once),138.0,138.0,138.0,138.0,138.0,690.0,40.0,
+Air-defence battery,2028,cash,0.0,450.0,50.0,50.0,50.0,600.0,0.0,
+Air-defence battery,2028,instalments (+10% once),0.0,160.0,160.0,160.0,160.0,640.0,40.0,
+Air-defence battery,2029,cash,0.0,0.0,450.0,50.0,50.0,550.0,0.0,
+Air-defence battery,2029,instalments (+10% once),0.0,0.0,196.67,196.67,196.67,590.0,40.0,
+Air-defence battery,2030,cash,0.0,0.0,0.0,450.0,50.0,500.0,0.0,
+Air-defence battery,2030,instalments (+10% once),0.0,0.0,0.0,270.0,270.0,540.0,40.0,
+Air-defence battery,2031,cash,0.0,0.0,0.0,0.0,450.0,450.0,0.0,
+Air-defence battery,2031,instalments (+10% once),0.0,0.0,0.0,0.0,490.0,490.0,40.0,
+Fighter jet squadron,2027,cash,1800.0,300.0,300.0,300.0,300.0,3000.0,0.0,
+Fighter jet squadron,2027,instalments (+10% once),630.0,630.0,630.0,630.0,630.0,3150.0,150.0,
+Fighter jet squadron,2028,cash,0.0,1800.0,300.0,300.0,300.0,2700.0,0.0,
+Fighter jet squadron,2028,instalments (+10% once),0.0,712.5,712.5,712.5,712.5,2850.0,150.0,
+Fighter jet squadron,2029,cash,0.0,0.0,1800.0,300.0,300.0,2400.0,0.0,
+Fighter jet squadron,2029,instalments (+10% once),0.0,0.0,850.0,850.0,850.0,2550.0,150.0,
+Fighter jet squadron,2030,cash,0.0,0.0,0.0,1800.0,300.0,2100.0,0.0,
+Fighter jet squadron,2030,instalments (+10% once),0.0,0.0,0.0,1125.0,1125.0,2250.0,150.0,
+Fighter jet squadron,2031,cash,0.0,0.0,0.0,0.0,1800.0,1800.0,0.0,
+Fighter jet squadron,2031,instalments (+10% once),0.0,0.0,0.0,0.0,1950.0,1950.0,150.0,
+Tank company,2027,cash,320.0,20.0,20.0,20.0,20.0,400.0,0.0,
+Tank company,2027,instalments (+10% once),86.0,86.0,86.0,86.0,86.0,430.0,30.0,
+Tank company,2028,cash,0.0,320.0,20.0,20.0,20.0,380.0,0.0,
+Tank company,2028,instalments (+10% once),0.0,102.5,102.5,102.5,102.5,410.0,30.0,
+Tank company,2029,cash,0.0,0.0,320.0,20.0,20.0,360.0,0.0,
+Tank company,2029,instalments (+10% once),0.0,0.0,130.0,130.0,130.0,390.0,30.0,
+Tank company,2030,cash,0.0,0.0,0.0,320.0,20.0,340.0,0.0,
+Tank company,2030,instalments (+10% once),0.0,0.0,0.0,185.0,185.0,370.0,30.0,
+Tank company,2031,cash,0.0,0.0,0.0,0.0,320.0,320.0,0.0,
+Tank company,2031,instalments (+10% once),0.0,0.0,0.0,0.0,350.0,350.0,30.0,
+Interceptor drone,2027,cash,20.0,0.0,0.0,0.0,0.0,20.0,0.0,
+Interceptor drone,2027,instalments (+10% once),4.4,4.4,4.4,4.4,4.4,22.0,2.0,
+Interceptor drone,2028,cash,0.0,20.0,0.0,0.0,0.0,20.0,0.0,
+Interceptor drone,2028,instalments (+10% once),0.0,5.5,5.5,5.5,5.5,22.0,2.0,
+Interceptor drone,2029,cash,0.0,0.0,20.0,0.0,0.0,20.0,0.0,
+Interceptor drone,2029,instalments (+10% once),0.0,0.0,7.33,7.33,7.33,22.0,2.0,
+Interceptor drone,2030,cash,0.0,0.0,0.0,20.0,0.0,20.0,0.0,
+Interceptor drone,2030,instalments (+10% once),0.0,0.0,0.0,11.0,11.0,22.0,2.0,
+Interceptor drone,2031,cash,0.0,0.0,0.0,0.0,20.0,20.0,0.0,
+Interceptor drone,2031,instalments (+10% once),0.0,0.0,0.0,0.0,22.0,22.0,2.0,
+Military runway construction,2027,cash,1000.0,0.0,0.0,0.0,0.0,1000.0,0.0,
+Military runway construction,2027,instalments (+10% once),220.0,220.0,220.0,220.0,220.0,1100.0,100.0,
+Military runway construction,2028,cash,0.0,1000.0,0.0,0.0,0.0,1000.0,0.0,
+Military runway construction,2028,instalments (+10% once),0.0,275.0,275.0,275.0,275.0,1100.0,100.0,
+Military runway construction,2029,cash,0.0,0.0,1000.0,0.0,0.0,1000.0,0.0,
+Military runway construction,2029,instalments (+10% once),0.0,0.0,366.67,366.67,366.67,1100.0,100.0,
+Military runway construction,2030,cash,0.0,0.0,0.0,1000.0,0.0,1000.0,0.0,
+Military runway construction,2030,instalments (+10% once),0.0,0.0,0.0,550.0,550.0,1100.0,100.0,
+Military runway construction,2031,cash,0.0,0.0,0.0,0.0,1000.0,1000.0,0.0,
+Military runway construction,2031,instalments (+10% once),0.0,0.0,0.0,0.0,1100.0,1100.0,100.0,
+Radar network,2027,cash,350.0,50.0,50.0,50.0,50.0,550.0,0.0,
+Radar network,2027,instalments (+10% once),116.0,116.0,116.0,116.0,116.0,580.0,30.0,
+Radar network,2028,cash,0.0,350.0,50.0,50.0,50.0,500.0,0.0,
+Radar network,2028,instalments (+10% once),0.0,132.5,132.5,132.5,132.5,530.0,30.0,
+Radar network,2029,cash,0.0,0.0,350.0,50.0,50.0,450.0,0.0,
+Radar network,2029,instalments (+10% once),0.0,0.0,160.0,160.0,160.0,480.0,30.0,
+Radar network,2030,cash,0.0,0.0,0.0,350.0,50.0,400.0,0.0,
+Radar network,2030,instalments (+10% once),0.0,0.0,0.0,215.0,215.0,430.0,30.0,
+Radar network,2031,cash,0.0,0.0,0.0,0.0,350.0,350.0,0.0,
+Radar network,2031,instalments (+10% once),0.0,0.0,0.0,0.0,380.0,380.0,30.0,
+Drone factory,2027,cash,600.0,0.0,0.0,0.0,0.0,600.0,0.0,operational from 2 years after purchase
+Drone factory,2027,instalments (+10% once),132.0,132.0,132.0,132.0,132.0,660.0,60.0,operational from 2 years after purchase
+Drone factory,2028,cash,0.0,600.0,0.0,0.0,0.0,600.0,0.0,operational from 2 years after purchase
+Drone factory,2028,instalments (+10% once),0.0,165.0,165.0,165.0,165.0,660.0,60.0,operational from 2 years after purchase
+Drone factory,2029,cash,0.0,0.0,600.0,0.0,0.0,600.0,0.0,operational from 2 years after purchase
+Drone factory,2029,instalments (+10% once),0.0,0.0,220.0,220.0,220.0,660.0,60.0,operational from 2 years after purchase
+Drone factory,2030,cash,0.0,0.0,0.0,600.0,0.0,600.0,0.0,operational from 2 years after purchase
+Drone factory,2030,instalments (+10% once),0.0,0.0,0.0,330.0,330.0,660.0,60.0,operational from 2 years after purchase
+Drone factory,2031,cash,0.0,0.0,0.0,0.0,600.0,600.0,0.0,operational from 2 years after purchase
+Drone factory,2031,instalments (+10% once),0.0,0.0,0.0,0.0,660.0,660.0,60.0,operational from 2 years after purchase
+Site hardening,2027,cash,300.0,0.0,0.0,0.0,0.0,300.0,0.0,
+Site hardening,2027,instalments (+10% once),66.0,66.0,66.0,66.0,66.0,330.0,30.0,
+Site hardening,2028,cash,0.0,300.0,0.0,0.0,0.0,300.0,0.0,
+Site hardening,2028,instalments (+10% once),0.0,82.5,82.5,82.5,82.5,330.0,30.0,
+Site hardening,2029,cash,0.0,0.0,300.0,0.0,0.0,300.0,0.0,
+Site hardening,2029,instalments (+10% once),0.0,0.0,110.0,110.0,110.0,330.0,30.0,
+Site hardening,2030,cash,0.0,0.0,0.0,300.0,0.0,300.0,0.0,
+Site hardening,2030,instalments (+10% once),0.0,0.0,0.0,165.0,165.0,330.0,30.0,
+Site hardening,2031,cash,0.0,0.0,0.0,0.0,300.0,300.0,0.0,
+Site hardening,2031,instalments (+10% once),0.0,0.0,0.0,0.0,330.0,330.0,30.0,
+Western Mountain Pass fortification,2027,"3 instalments of $1,100M",1100.0,1100.0,1100.0,0.0,0.0,3300.0,300.0,
+Western Mountain Pass fortification,2027,"cash $3,000M (assumed)",3000.0,0.0,0.0,0.0,0.0,3000.0,0.0,
+Western Mountain Pass fortification,2028,"3 instalments of $1,100M",0.0,1100.0,1100.0,1100.0,0.0,3300.0,300.0,
+Western Mountain Pass fortification,2028,"cash $3,000M (assumed)",0.0,3000.0,0.0,0.0,0.0,3000.0,0.0,
+Western Mountain Pass fortification,2029,"3 instalments of $1,100M",0.0,0.0,1100.0,1100.0,1100.0,3300.0,300.0,
+Western Mountain Pass fortification,2029,"cash $3,000M (assumed)",0.0,0.0,3000.0,0.0,0.0,3000.0,0.0,
+Western Mountain Pass fortification,2030,"3 instalments of $1,100M",0.0,0.0,0.0,1100.0,1100.0,2200.0,300.0,"post-2031 payment $1,100M"
+Western Mountain Pass fortification,2030,"cash $3,000M (assumed)",0.0,0.0,0.0,3000.0,0.0,3000.0,0.0,
+Western Mountain Pass fortification,2031,"3 instalments of $1,100M",0.0,0.0,0.0,0.0,1100.0,1100.0,300.0,"post-2031 payment $2,200M"
+Western Mountain Pass fortification,2031,"cash $3,000M (assumed)",0.0,0.0,0.0,0.0,3000.0,3000.0,0.0,
+Regional diplomacy initiative,2027,annual,1000.0,0.0,0.0,0.0,0.0,1000.0,0.0,per implemented year
+Regional diplomacy initiative,2028,annual,0.0,1000.0,0.0,0.0,0.0,1000.0,0.0,per implemented year
+Regional diplomacy initiative,2029,annual,0.0,0.0,1000.0,0.0,0.0,1000.0,0.0,per implemented year
+Regional diplomacy initiative,2030,annual,0.0,0.0,0.0,1000.0,0.0,1000.0,0.0,per implemented year
+Regional diplomacy initiative,2031,annual,0.0,0.0,0.0,0.0,1000.0,1000.0,0.0,per implemented year
+New 3-region runway (0 on mountainous terrain),2027,cash,3000.0,,,,,3000.0,0.0,"regions take airport value $1,200M"
+New 3-region runway (1 on mountainous terrain),2027,cash,3400.0,,,,,3400.0,0.0,"regions take airport value $1,200M"
+New 3-region runway (2 on mountainous terrain),2027,cash,3800.0,,,,,3800.0,0.0,"regions take airport value $1,200M"
+New 3-region runway (3 on mountainous terrain),2027,cash,4200.0,,,,,4200.0,0.0,"regions take airport value $1,200M"

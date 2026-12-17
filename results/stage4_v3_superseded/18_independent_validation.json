@@ -1,0 +1,165 @@
+{
+  "checks": [
+    {
+      "check": "case p.12 forecasts reproduced exactly",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "conditional exposure = 74,970 (Stage 3 v3)",
+      "passed": true,
+      "detail": "74970.0"
+    },
+    {
+      "check": "baseline 5-yr EL = X * sum(p) for each stakeholder",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "diplomacy net = 0.15*p*X - 1000 (multiplicative 15%, not 15pp)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "WMP EL avoided = X*sum p(1-f) with f=.95/.90/.85 (General, 2027)",
+      "passed": true,
+      "detail": "7309.6"
+    },
+    {
+      "check": "WMP instalments: $3,300M in 2027-29, net = avoided - 3300",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "constrained portfolios: annual spend recomputed independently from item list matches outputs and respects cap",
+      "passed": true,
+      "detail": "max abs diff $0.000M"
+    },
+    {
+      "check": "total cost = spend + expected loss in every robustness row",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "'Do nothing' cost equals baseline EL",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "p.31-32 AD 2027: cash total $650M; instalments $88M+$50M x5 = $690M",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "WMP schedule 2027: 1100/1100/1100/0/0",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "instalment-financed benchmark costs more than cash benchmark (10% fee)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fiscal grid: instalments spend > cash spend for every benchmark",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "original ewc26_model.py byte-identical to uploaded original",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "original gate still refuses provisional atlas",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no Stage 4 output labels anything 'Verified'",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "B7 and I2 carry no land type / value in model input",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "greedy benchmark reproduced on re-run: spend $10,880M, EL $44,251.1M, total $55,131.1M",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "local search finds no improving move for the selected (pooled) package",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "local search never worsens any greedy package",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "selected package: item cash rows sum to $10,880M and to annual spend",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "selected package annual spend identical across outputs 17 and 22, all <= $2,500M",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "annual EL = effective p x protected exposure, summing to $44,251M",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "diplomacy years apply x0.85 to pooled p",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "cell-level effects (333 cells) sum to annual protected exposure",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "break-evens recomputed from atlas cells: AD 3.05%, fighter 3.71%, tank 4.02%, WMP 7.34% (3 x $1,100M), diplomacy 8.89%/yr",
+      "passed": true,
+      "detail": "Air-defence 3.055%, Fighter 3.712%, Tank 4.024%, Western 7.336%, Diplomacy 8.892%"
+    },
+    {
+      "check": "break-even periods consistent: five-year cost / five-year sum of annual exposure reductions (diplomacy: one year / one year)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "robustness: do-nothing totals = X * sum(p) for all five paths",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "robustness: totals = spend + EL; regret = total - minimum found; selected identical to output 16",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "robustness: selected beats do nothing on 4 of 5 paths; Public +$5,702M; max regret $5,776M (Public)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "feasibility: factory site exists, runway in central 4x4, no identical overlap, cap respected, tanks off mountain/river",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "legacy package reconciled: v3 base $74,970M; superseded v2 $74,980M; difference = B7 + I2 (2 x $50M x 10%)",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "all_passed": true
+}

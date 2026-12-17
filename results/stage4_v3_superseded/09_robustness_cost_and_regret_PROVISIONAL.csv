@@ -1,0 +1,64 @@
+portfolio,evaluated on path,spend $M,expected loss $M,total risk-adjusted cost $M,regret $M
+Do nothing,Defence Industry Executive,0.0,187425.0,187425.0,103861.3
+Do nothing,Intelligence Director,0.0,83216.7,83216.7,34730.899999999994
+Do nothing,Minister of Finance,0.0,47231.1,47231.1,12023.299999999996
+Do nothing,The General,0.0,66723.3,66723.3,22088.200000000004
+Do nothing,The Public,0.0,12744.9,12744.9,73.5
+Do nothing,Pooled mean (equal weights),0.0,79468.2,79468.2,29820.199999999997
+Do nothing,Median of five,0.0,53228.7,53228.7,15003.299999999996
+Do nothing,Low envelope (min),0.0,12744.9,12744.9,73.5
+Do nothing,High envelope (max),0.0,187425.0,187425.0,103861.3
+Benchmark designed on: Defence Industry Executive,Defence Industry Executive,31950.0,51613.7,83563.7,0.0
+Benchmark designed on: Defence Industry Executive,Intelligence Director,31950.0,21042.2,52992.2,4506.399999999994
+Benchmark designed on: Defence Industry Executive,Minister of Finance,31950.0,12958.4,44908.4,9700.599999999999
+Benchmark designed on: Defence Industry Executive,The General,31950.0,18709.8,50659.8,6024.700000000004
+Benchmark designed on: Defence Industry Executive,The Public,31950.0,3625.4,35575.4,22904.0
+Benchmark designed on: Defence Industry Executive,Pooled mean (equal weights),31950.0,21589.9,53539.9,3891.9000000000015
+Benchmark designed on: Defence Industry Executive,Median of five,31950.0,14410.1,46360.1,8134.699999999997
+Benchmark designed on: Defence Industry Executive,Low envelope (min),31950.0,3625.4,35575.4,22904.0
+Benchmark designed on: Defence Industry Executive,High envelope (max),31950.0,51613.7,83563.7,0.0
+Benchmark designed on: Intelligence Director,Defence Industry Executive,18150.0,79820.0,97970.0,14406.300000000003
+Benchmark designed on: Intelligence Director,Intelligence Director,18150.0,30335.8,48485.8,0.0
+Benchmark designed on: Intelligence Director,Minister of Finance,18150.0,19977.4,38127.4,2919.5999999999985
+Benchmark designed on: Intelligence Director,The General,18150.0,29327.2,47477.2,2842.0999999999985
+Benchmark designed on: Intelligence Director,The Public,18150.0,5747.2,23897.2,11225.800000000001
+Benchmark designed on: Intelligence Director,Pooled mean (equal weights),18150.0,33041.5,51191.5,1543.5
+Benchmark designed on: Intelligence Director,Median of five,18150.0,21984.5,40134.5,1909.0999999999985
+Benchmark designed on: Intelligence Director,Low envelope (min),18150.0,5747.2,23897.2,11225.800000000001
+Benchmark designed on: Intelligence Director,High envelope (max),18150.0,79820.0,97970.0,14406.300000000003
+Benchmark designed on: Minister of Finance,Defence Industry Executive,10810.0,97009.7,107819.7,24256.0
+Benchmark designed on: Minister of Finance,Intelligence Director,10810.0,42391.2,53201.2,4715.399999999994
+Benchmark designed on: Minister of Finance,Minister of Finance,10810.0,24397.8,35207.8,0.0
+Benchmark designed on: Minister of Finance,The General,10810.0,34647.1,45457.1,822.0
+Benchmark designed on: Minister of Finance,The Public,10810.0,6662.2,17472.2,4800.800000000001
+Benchmark designed on: Minister of Finance,Pooled mean (equal weights),10810.0,41021.6,51831.6,2183.5999999999985
+Benchmark designed on: Minister of Finance,Median of five,10810.0,27415.4,38225.4,0.0
+Benchmark designed on: Minister of Finance,Low envelope (min),10810.0,6662.2,17472.2,4800.800000000001
+Benchmark designed on: Minister of Finance,High envelope (max),10810.0,97009.7,107819.7,24256.0
+Benchmark designed on: The General,Defence Industry Executive,16250.0,79225.5,95475.5,11911.800000000003
+Benchmark designed on: The General,Intelligence Director,16250.0,34174.5,50424.5,1938.699999999997
+Benchmark designed on: The General,Minister of Finance,16250.0,19944.0,36194.0,986.1999999999971
+Benchmark designed on: The General,The General,16250.0,28385.1,44635.1,0.0
+Benchmark designed on: The General,The Public,16250.0,5445.4,21695.4,9024.000000000002
+Benchmark designed on: The General,Pooled mean (equal weights),16250.0,33434.9,49684.9,36.900000000001455
+Benchmark designed on: The General,Median of five,16250.0,22374.6,38624.6,399.1999999999971
+Benchmark designed on: The General,Low envelope (min),16250.0,5445.4,21695.4,9024.000000000002
+Benchmark designed on: The General,High envelope (max),16250.0,79225.5,95475.5,11911.800000000003
+Benchmark designed on: The Public,Defence Industry Executive,650.0,176785.0,177435.0,93871.3
+Benchmark designed on: The Public,Intelligence Director,650.0,78492.5,79142.5,30656.699999999997
+Benchmark designed on: The Public,Minister of Finance,650.0,44549.8,45199.8,9992.0
+Benchmark designed on: The Public,The General,650.0,62935.5,63585.5,18950.4
+Benchmark designed on: The Public,The Public,650.0,12021.4,12671.4,0.0
+Benchmark designed on: The Public,Pooled mean (equal weights),650.0,74956.8,75606.8,25958.800000000003
+Benchmark designed on: The Public,Median of five,650.0,50206.9,50856.9,12631.5
+Benchmark designed on: The Public,Low envelope (min),650.0,12021.4,12671.4,0.0
+Benchmark designed on: The Public,High envelope (max),650.0,176785.0,177435.0,93871.3
+Benchmark designed on: Pooled mean (equal weights),Defence Industry Executive,16950.0,77465.1,94415.1,10851.400000000009
+Benchmark designed on: Pooled mean (equal weights),Intelligence Director,16950.0,33453.5,50403.5,1917.699999999997
+Benchmark designed on: Pooled mean (equal weights),Minister of Finance,16950.0,19501.9,36451.9,1244.0999999999985
+Benchmark designed on: Pooled mean (equal weights),The General,16950.0,27747.5,44697.5,62.400000000001455
+Benchmark designed on: Pooled mean (equal weights),The Public,16950.0,5321.9,22271.9,9600.500000000002
+Benchmark designed on: Pooled mean (equal weights),Pooled mean (equal weights),16950.0,32698.0,49648.0,0.0
+Benchmark designed on: Pooled mean (equal weights),Median of five,16950.0,21882.7,38832.7,607.2999999999956
+Benchmark designed on: Pooled mean (equal weights),Low envelope (min),16950.0,5321.9,22271.9,9600.500000000002
+Benchmark designed on: Pooled mean (equal weights),High envelope (max),16950.0,77465.1,94415.1,10851.400000000009

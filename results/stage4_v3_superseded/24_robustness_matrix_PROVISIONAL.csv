@@ -1,0 +1,7 @@
+forecast path,sum of annual p,do nothing: expected loss = total $M,selected package: spend $M,selected package: expected loss $M,selected package: total $M,best package for this path: spend $M,best package for this path: expected loss $M,best package for this path: total $M,best-for-path search started from,minimum total found (benchmark) $M,selected vs do nothing $M (negative = saves),regret of selected $M,regret of do nothing $M
+Defence Industry Executive,2.5,187425.0,10880.0,106507.2,117387.2,11520.0,105635.5,117155.5,Designed on Pooled mean (equal weights),117155.5,-70037.8,231.7,70269.5
+Intelligence Director,1.11,83216.7,10880.0,41461.9,52341.9,10900.0,40525.0,51425.0,Designed on Intelligence Director,51425.0,-30874.8,916.9,31791.7
+Minister of Finance,0.63,47231.1,10880.0,26744.3,37624.3,6910.0,29627.4,36537.4,Designed on Minister of Finance,36537.4,-9606.8,1086.9,10693.7
+The General,0.89,66723.3,10880.0,38975.1,49855.1,8110.0,41097.0,49207.0,Designed on The General,49207.0,-16868.2,648.0,17516.3
+The Public,0.17,12744.9,10880.0,7567.1,18447.1,650.0,12021.4,12671.4,Designed on The Public,12671.4,5702.2,5775.7,73.5
+Pooled mean (equal weights),1.06,79468.2,10880.0,44251.1,55131.1,10880.0,44251.1,55131.1,Designed on Pooled mean (equal weights),55131.1,-24337.1,0.0,24337.1

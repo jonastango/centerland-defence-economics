@@ -1,0 +1,81 @@
+{
+  "label": "PROVISIONAL \u2014 atlas v3 not independently verified; not a definitive expected-loss result",
+  "conditional_exposure_given_war_$M": 74970.0,
+  "exposure_by_land_type": {
+    "Industrial area": 28520.0,
+    "City": 13600.0,
+    "Capital": 13200.0,
+    "Rural area": 8440.0,
+    "Bridge": 5040.0,
+    "Airport": 2400.0,
+    "Reservoir": 1920.0,
+    "Forest": 1520.0,
+    "Mountain": 330.0,
+    "River": 0.0,
+    "NaN": 0.0
+  },
+  "exposure_by_threat_zone": {
+    "High": 35660.0,
+    "Very High": 32720.0,
+    "Medium": 3450.0,
+    "Low": 1815.0,
+    "Very Low": 1325.0
+  },
+  "top10_share_%": 24.5,
+  "diplomacy_breakeven_p_%_unprotected": 8.89,
+  "wmp_breakeven_constant_p_%_(2027,instalments)": 7.34,
+  "max_regret_over_five_case_paths_$M": {
+    "Benchmark designed on: Pooled mean (equal weights)": 10851.4,
+    "Benchmark designed on: The General": 11911.8,
+    "Benchmark designed on: Intelligence Director": 14406.3,
+    "Benchmark designed on: Defence Industry Executive": 22904.0,
+    "Benchmark designed on: Minister of Finance": 24256.0,
+    "Benchmark designed on: The Public": 93871.3,
+    "Do nothing": 103861.3
+  },
+  "greedy_runtime_s": 34.9,
+  "baseline_EL_five_year_$M": {
+    "Defence Industry Executive": 187425.0,
+    "Intelligence Director": 83216.7,
+    "Minister of Finance": 47231.1,
+    "The General": 66723.3,
+    "The Public": 12744.9,
+    "Pooled mean (equal weights)": 79468.2,
+    "Median of five": 53228.7,
+    "Low envelope (min)": 12744.9,
+    "High envelope (max)": 187425.0
+  },
+  "benchmark_totals_on_own_path": {
+    "Defence Industry Executive": {
+      "spend": 31950.0,
+      "EL": 51613.7,
+      "total": 83563.7
+    },
+    "Intelligence Director": {
+      "spend": 18150.0,
+      "EL": 30335.8,
+      "total": 48485.8
+    },
+    "Minister of Finance": {
+      "spend": 10810.0,
+      "EL": 24397.8,
+      "total": 35207.8
+    },
+    "The General": {
+      "spend": 16250.0,
+      "EL": 28385.1,
+      "total": 44635.1
+    },
+    "The Public": {
+      "spend": 650.0,
+      "EL": 12021.4,
+      "total": 12671.4
+    },
+    "Pooled mean (equal weights)": {
+      "spend": 16950.0,
+      "EL": 32698.0,
+      "total": 49648.0
+    }
+  },
+  "tests_passed": "24/24"
+}

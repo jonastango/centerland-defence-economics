@@ -1,0 +1,10 @@
+sensitivity,conditional exposure $M,baseline EL pooled $M,benchmark (pooled) total cost $M
+Base (atlas v3),74970.0,79468.2,49648.0
+Stage 3 alt: C15/F6/G8 Rural (user obs),75015.0,79515.9,49687.3
+Stage 3 alt: B7/I2 Mountain (pixel reading),74980.0,79478.8,49656.7
+Imputed threats at low end of range,74970.0,79468.2,49648.0
+Imputed threats all Very High (80%) — stress,75005.0,79505.3,49678.6
+"War probability x0.5 (pooled path), benchmark fixed",74970.0,39734.1,33299.0
+"War probability x1.5 (pooled path), benchmark fixed",74970.0,119202.3,65997.0
+"War probability x2.0 (pooled path), benchmark fixed",74970.0,158936.4,82346.0
+Benchmark (pooled) financed by instalments,74970.0,79468.2,50498.0

@@ -1,0 +1,91 @@
+path,start,financing,spend in horizon $M,post-2031 $M,EL avoided $M,net benefit $M
+Defence Industry Executive,2027,"3 x $1,100M instalments",3300.0,0.0,21553.9,18253.9
+Defence Industry Executive,2027,"cash $3,000M (assumed alternative)",3000.0,0.0,21553.9,18553.9
+Defence Industry Executive,2028,"3 x $1,100M instalments",3300.0,0.0,15368.8,12068.8
+Defence Industry Executive,2028,"cash $3,000M (assumed alternative)",3000.0,0.0,15368.8,12368.8
+Defence Industry Executive,2029,"3 x $1,100M instalments",3300.0,0.0,9746.1,6446.1
+Defence Industry Executive,2029,"cash $3,000M (assumed alternative)",3000.0,0.0,9746.1,6746.1
+Defence Industry Executive,2030,"3 x $1,100M instalments",2200.0,1100.0,4685.6,1385.6
+Defence Industry Executive,2030,"cash $3,000M (assumed alternative)",3000.0,0.0,4685.6,1685.6
+Defence Industry Executive,2031,"3 x $1,100M instalments",1100.0,2200.0,1499.4,-1800.6
+Defence Industry Executive,2031,"cash $3,000M (assumed alternative)",3000.0,0.0,1499.4,-1500.6
+Intelligence Director,2027,"3 x $1,100M instalments",3300.0,0.0,11582.9,8282.9
+Intelligence Director,2027,"cash $3,000M (assumed alternative)",3000.0,0.0,11582.9,8582.9
+Intelligence Director,2028,"3 x $1,100M instalments",3300.0,0.0,9933.5,6633.5
+Intelligence Director,2028,"cash $3,000M (assumed alternative)",3000.0,0.0,9933.5,6933.5
+Intelligence Director,2029,"3 x $1,100M instalments",3300.0,0.0,7422.0,4122.0
+Intelligence Director,2029,"cash $3,000M (assumed alternative)",3000.0,0.0,7422.0,4422.0
+Intelligence Director,2030,"3 x $1,100M instalments",2200.0,1100.0,3898.4,598.4
+Intelligence Director,2030,"cash $3,000M (assumed alternative)",3000.0,0.0,3898.4,898.4
+Intelligence Director,2031,"3 x $1,100M instalments",1100.0,2200.0,1386.9,-1913.1
+Intelligence Director,2031,"cash $3,000M (assumed alternative)",3000.0,0.0,1386.9,-1613.1
+Minister of Finance,2027,"3 x $1,100M instalments",3300.0,0.0,5472.8,2172.8
+Minister of Finance,2027,"cash $3,000M (assumed alternative)",3000.0,0.0,5472.8,2472.8
+Minister of Finance,2028,"3 x $1,100M instalments",3300.0,0.0,3935.9,635.9
+Minister of Finance,2028,"cash $3,000M (assumed alternative)",3000.0,0.0,3935.9,935.9
+Minister of Finance,2029,"3 x $1,100M instalments",3300.0,0.0,2549.0,-751.0
+Minister of Finance,2029,"cash $3,000M (assumed alternative)",3000.0,0.0,2549.0,-451.0
+Minister of Finance,2030,"3 x $1,100M instalments",2200.0,1100.0,1237.0,-2063.0
+Minister of Finance,2030,"cash $3,000M (assumed alternative)",3000.0,0.0,1237.0,-1763.0
+Minister of Finance,2031,"3 x $1,100M instalments",1100.0,2200.0,412.3,-2887.7
+Minister of Finance,2031,"cash $3,000M (assumed alternative)",3000.0,0.0,412.3,-2587.7
+The General,2027,"3 x $1,100M instalments",3300.0,0.0,7309.6,4009.6
+The General,2027,"cash $3,000M (assumed alternative)",3000.0,0.0,7309.6,4309.6
+The General,2028,"3 x $1,100M instalments",3300.0,0.0,4910.5,1610.5
+The General,2028,"cash $3,000M (assumed alternative)",3000.0,0.0,4910.5,1910.5
+The General,2029,"3 x $1,100M instalments",3300.0,0.0,2886.3,-413.7
+The General,2029,"cash $3,000M (assumed alternative)",3000.0,0.0,2886.3,-113.7
+The General,2030,"3 x $1,100M instalments",2200.0,1100.0,1312.0,-1988.0
+The General,2030,"cash $3,000M (assumed alternative)",3000.0,0.0,1312.0,-1688.0
+The General,2031,"3 x $1,100M instalments",1100.0,2200.0,374.9,-2925.1
+The General,2031,"cash $3,000M (assumed alternative)",3000.0,0.0,374.9,-2625.1
+The Public,2027,"3 x $1,100M instalments",3300.0,0.0,1349.5,-1950.5
+The Public,2027,"cash $3,000M (assumed alternative)",3000.0,0.0,1349.5,-1650.5
+The Public,2028,"3 x $1,100M instalments",3300.0,0.0,862.2,-2437.8
+The Public,2028,"cash $3,000M (assumed alternative)",3000.0,0.0,862.2,-2137.8
+The Public,2029,"3 x $1,100M instalments",3300.0,0.0,487.3,-2812.7
+The Public,2029,"cash $3,000M (assumed alternative)",3000.0,0.0,487.3,-2512.7
+The Public,2030,"3 x $1,100M instalments",2200.0,1100.0,224.9,-3075.1
+The Public,2030,"cash $3,000M (assumed alternative)",3000.0,0.0,224.9,-2775.1
+The Public,2031,"3 x $1,100M instalments",1100.0,2200.0,75.0,-3225.0
+The Public,2031,"cash $3,000M (assumed alternative)",3000.0,0.0,75.0,-2925.0
+Pooled mean (equal weights),2027,"3 x $1,100M instalments",3300.0,0.0,9453.7,6153.7
+Pooled mean (equal weights),2027,"cash $3,000M (assumed alternative)",3000.0,0.0,9453.7,6453.7
+Pooled mean (equal weights),2028,"3 x $1,100M instalments",3300.0,0.0,7002.2,3702.2
+Pooled mean (equal weights),2028,"cash $3,000M (assumed alternative)",3000.0,0.0,7002.2,4002.2
+Pooled mean (equal weights),2029,"3 x $1,100M instalments",3300.0,0.0,4618.2,1318.2
+Pooled mean (equal weights),2029,"cash $3,000M (assumed alternative)",3000.0,0.0,4618.2,1618.2
+Pooled mean (equal weights),2030,"3 x $1,100M instalments",2200.0,1100.0,2271.6,-1028.4
+Pooled mean (equal weights),2030,"cash $3,000M (assumed alternative)",3000.0,0.0,2271.6,-728.4
+Pooled mean (equal weights),2031,"3 x $1,100M instalments",1100.0,2200.0,749.7,-2550.3
+Pooled mean (equal weights),2031,"cash $3,000M (assumed alternative)",3000.0,0.0,749.7,-2250.3
+Median of five,2027,"3 x $1,100M instalments",3300.0,0.0,6372.4,3072.4
+Median of five,2027,"cash $3,000M (assumed alternative)",3000.0,0.0,6372.4,3372.4
+Median of five,2028,"3 x $1,100M instalments",3300.0,0.0,4685.6,1385.6
+Median of five,2028,"cash $3,000M (assumed alternative)",3000.0,0.0,4685.6,1685.6
+Median of five,2029,"3 x $1,100M instalments",3300.0,0.0,2998.8,-301.2
+Median of five,2029,"cash $3,000M (assumed alternative)",3000.0,0.0,2998.8,-1.2
+Median of five,2030,"3 x $1,100M instalments",2200.0,1100.0,1386.9,-1913.1
+Median of five,2030,"cash $3,000M (assumed alternative)",3000.0,0.0,1386.9,-1613.1
+Median of five,2031,"3 x $1,100M instalments",1100.0,2200.0,412.3,-2887.7
+Median of five,2031,"cash $3,000M (assumed alternative)",3000.0,0.0,412.3,-2587.7
+Low envelope (min),2027,"3 x $1,100M instalments",3300.0,0.0,1349.5,-1950.5
+Low envelope (min),2027,"cash $3,000M (assumed alternative)",3000.0,0.0,1349.5,-1650.5
+Low envelope (min),2028,"3 x $1,100M instalments",3300.0,0.0,862.2,-2437.8
+Low envelope (min),2028,"cash $3,000M (assumed alternative)",3000.0,0.0,862.2,-2137.8
+Low envelope (min),2029,"3 x $1,100M instalments",3300.0,0.0,487.3,-2812.7
+Low envelope (min),2029,"cash $3,000M (assumed alternative)",3000.0,0.0,487.3,-2512.7
+Low envelope (min),2030,"3 x $1,100M instalments",2200.0,1100.0,224.9,-3075.1
+Low envelope (min),2030,"cash $3,000M (assumed alternative)",3000.0,0.0,224.9,-2775.1
+Low envelope (min),2031,"3 x $1,100M instalments",1100.0,2200.0,75.0,-3225.0
+Low envelope (min),2031,"cash $3,000M (assumed alternative)",3000.0,0.0,75.0,-2925.0
+High envelope (max),2027,"3 x $1,100M instalments",3300.0,0.0,21553.9,18253.9
+High envelope (max),2027,"cash $3,000M (assumed alternative)",3000.0,0.0,21553.9,18553.9
+High envelope (max),2028,"3 x $1,100M instalments",3300.0,0.0,15368.8,12068.8
+High envelope (max),2028,"cash $3,000M (assumed alternative)",3000.0,0.0,15368.8,12368.8
+High envelope (max),2029,"3 x $1,100M instalments",3300.0,0.0,9746.1,6446.1
+High envelope (max),2029,"cash $3,000M (assumed alternative)",3000.0,0.0,9746.1,6746.1
+High envelope (max),2030,"3 x $1,100M instalments",2200.0,1100.0,4685.6,1385.6
+High envelope (max),2030,"cash $3,000M (assumed alternative)",3000.0,0.0,4685.6,1685.6
+High envelope (max),2031,"3 x $1,100M instalments",1100.0,2200.0,1499.4,-1800.6
+High envelope (max),2031,"cash $3,000M (assumed alternative)",3000.0,0.0,1499.4,-1500.6

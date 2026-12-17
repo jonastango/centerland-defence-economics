@@ -1,0 +1,7 @@
+designed on path,greedy spend $M,greedy expected loss $M,greedy total $M,local-search spend $M,local-search expected loss $M,local-search total $M,improvement $M,peak-year spend $M
+Defence Industry Executive,11990.0,110912.2,122902.2,11990.0,110912.2,122902.2,0.0,2500.0
+Intelligence Director,11000.0,41384.3,52384.3,10900.0,40525.0,51425.0,959.3,2491.0
+Minister of Finance,6910.0,29627.4,36537.4,6910.0,29627.4,36537.4,0.0,2486.0
+The General,8130.0,41079.6,49209.6,8110.0,41097.0,49207.0,2.5,2486.0
+The Public,650.0,12021.4,12671.4,650.0,12021.4,12671.4,0.0,450.0
+Pooled mean (equal weights),10880.0,44251.1,55131.1,10880.0,44251.1,55131.1,0.0,2486.0

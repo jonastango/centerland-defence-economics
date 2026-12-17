@@ -1,0 +1,15 @@
+item,id,kind,start_year,financing,case pages,effect (case rule),coverage exposure sum V*q $M (eligible cells),cash 2027 $M,cash 2028 $M,cash 2029 $M,cash 2030 $M,cash 2031 $M,five-year cash $M,expected loss avoided if kept (vs removing it) $M,net value of item (removal test) $M,removal note
+Fighter squadron Q3:Z12 (Capital Airport),FJQ3:Z12,fighter,2027,cash,"p.23, 25, 29",damage probability x0.50 in 10x10 (x0.40 with radar),32325.0,1800.0,300.0,300.0,300.0,300.0,3000.0,13646.6,10646.6,
+Drone factory (+ drones on best regions from operational year),FACTORY,factory,2027,cash,"p.27, 32",enables drones 2 years after purchase,,600.0,0.0,0.0,0.0,0.0,600.0,6095.8,4395.8,cash = factory only; loss avoided / net value include the drones it enables (do not add to the drones row)
+"55 interceptor drones: P11, G11, F11, H14, F10, E10, I15, I14, A9, A10, N4, L4, M4, N6, M9, AC8, AC7, O8, AB7, K10, K9, J9, L9, N9, L3, N3, M3, O9, J10, N10, AD3, AB3, AC3, AC4, AB2, AC2, AA3, AB4, H13, B11, G13, K13, G16, J13, I16, K14, G15, G10, I10, H10, H6, A11, E11, C11, D11",DRONES,drone,2029,cash,"p.24, 27, 29",x0.70 in 1 region (x0.60 with radar),37240.0,0.0,0.0,1100.0,0.0,0.0,1100.0,6095.8,4995.8,
+Tank company F10:G11,TKF10:G11,tank,2027,instalments (+10%),"p.24, 30","x0.65 in 2x2, not mountainous/river; applied after aerial",5680.0,86.0,86.0,86.0,86.0,86.0,430.0,1474.2,1044.2,
+Tank company H14:I15,TKH14:I15,tank,2028,cash,"p.24, 30","x0.65 in 2x2, not mountainous/river; applied after aerial",5600.0,0.0,320.0,20.0,20.0,20.0,380.0,1020.7,640.7,
+Diplomacy 2028,DIP2028,diplomacy,2028,annual,"p.13, 31",war probability x0.85 in that year,,0.0,1000.0,0.0,0.0,0.0,1000.0,1634.0,634.0,
+Tank company Q6:R7,TKQ6:R7,tank,2028,cash,"p.24, 30","x0.65 in 2x2, not mountainous/river; applied after aerial",5550.0,0.0,320.0,20.0,20.0,20.0,380.0,722.2,342.2,
+Radar E9:K15 (mountain site H12),RDE9:K15,radar,2029,cash,p.26,+10pp to AD/fighter/drone effectiveness in 7x7,18555.0,0.0,0.0,350.0,50.0,50.0,450.0,741.4,291.4,
+Tank company W6:X7,TKW6:X7,tank,2028,cash,"p.24, 30","x0.65 in 2x2, not mountainous/river; applied after aerial",5280.0,0.0,320.0,20.0,20.0,20.0,380.0,687.1,307.1,
+Diplomacy 2030,DIP2030,diplomacy,2030,annual,"p.13, 31",war probability x0.85 in that year,,0.0,0.0,0.0,1000.0,0.0,1000.0,1217.4,217.4,
+Diplomacy 2031,DIP2031,diplomacy,2031,annual,"p.13, 31",war probability x0.85 in that year,,0.0,0.0,0.0,0.0,1000.0,1000.0,1182.0,182.0,
+Tank company M3:N4,TKM3:N4,tank,2028,instalments (+10%),"p.24, 30","x0.65 in 2x2, not mountainous/river; applied after aerial",3120.0,0.0,102.5,102.5,102.5,102.5,410.0,626.9,216.9,
+Tank company P11:Q12,TKP11:Q12,tank,2029,cash,"p.24, 30","x0.65 in 2x2, not mountainous/river; applied after aerial",3725.0,0.0,0.0,320.0,20.0,20.0,360.0,444.1,84.1,
+Tank company U6:V7,TKU6:V7,tank,2029,instalments (+10%),"p.24, 30","x0.65 in 2x2, not mountainous/river; applied after aerial",4040.0,0.0,0.0,130.0,130.0,130.0,390.0,399.5,9.5,

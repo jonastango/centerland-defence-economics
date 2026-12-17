@@ -1,0 +1,150 @@
+designed on path,step,measure,start_year,financing,total_cost_after,cid,fin
+Defence Industry Executive,1,Fighter squadron Q3:Z12 (Capital Airport),2027,cash,150018.8,FJQ3:Z12,False
+Defence Industry Executive,2,Western Mountain Pass,2027,instalments,136411.6,WMP,True
+Defence Industry Executive,3,Drone factory (+ drones on best regions from operational year) — 55 drones,2027,cash,125291.7,FACTORY,False
+Defence Industry Executive,4,Diplomacy 2027,2027,annual,121263.7,DIP2027,False
+Defence Industry Executive,5,Diplomacy 2028,2028,annual,117897.2,DIP2028,False
+Defence Industry Executive,6,AD battery E10:G12,2027,cash,114807.0,ADE10:G12,False
+Defence Industry Executive,7,Tank company H14:I15,2027,cash,111848.7,TKH14:I15,False
+Defence Industry Executive,8,Tank company F10:G11,2027,cash,109800.2,TKF10:G11,False
+Defence Industry Executive,9,Diplomacy 2029,2029,annual,107978.9,DIP2029,False
+Defence Industry Executive,10,Diplomacy 2030,2030,annual,106439.6,DIP2030,False
+Defence Industry Executive,11,AD battery H14:J16,2027,cash,104936.8,ADH14:J16,False
+Defence Industry Executive,12,Radar E9:K15 (mountain site H12),2027,cash,103240.8,RDE9:K15,False
+Defence Industry Executive,13,Tank company Q6:R7,2027,cash,101764.7,TKQ6:R7,False
+Defence Industry Executive,14,Tank company W6:X7,2027,cash,100379.9,TKW6:X7,False
+Defence Industry Executive,15,Tank company M3:N4,2027,cash,99006.8,TKM3:N4,False
+Defence Industry Executive,16,Tank company P11:Q12,2027,cash,97713.8,TKP11:Q12,False
+Defence Industry Executive,17,Diplomacy 2031,2031,annual,96730.9,DIP2031,False
+Defence Industry Executive,18,Tank company U6:V7,2027,cash,95801.3,TKU6:V7,False
+Defence Industry Executive,19,Tank company R3:S4,2027,cash,94970.4,TKR3:S4,False
+Defence Industry Executive,20,Hardening A9,2027,cash,94254.1,HA9,False
+Defence Industry Executive,21,Hardening A10,2027,cash,93537.7,HA10,False
+Defence Industry Executive,22,Hardening P11,2027,cash,92888.1,HP11,False
+Defence Industry Executive,23,Hardening E10,2027,cash,92323.0,HE10,False
+Defence Industry Executive,24,Tank company V4:W5,2027,cash,91844.3,TKV4:W5,False
+Defence Industry Executive,25,Hardening L4,2027,cash,91413.8,HL4,False
+Defence Industry Executive,26,Hardening N6,2027,cash,91046.9,HN6,False
+Defence Industry Executive,27,Hardening M9,2027,cash,90679.9,HM9,False
+Defence Industry Executive,28,Hardening W8,2027,cash,90359.3,HW8,False
+Defence Industry Executive,29,Hardening Q11,2027,cash,90097.0,HQ11,False
+Defence Industry Executive,30,Hardening S4,2027,cash,89834.7,HS4,False
+Defence Industry Executive,31,Hardening R4,2027,cash,89572.4,HR4,False
+Defence Industry Executive,32,Hardening G11,2027,cash,89310.1,HG11,False
+Defence Industry Executive,33,Hardening Q6,2027,cash,89047.7,HQ6,False
+Defence Industry Executive,34,Hardening H14,2027,cash,88785.4,HH14,False
+Defence Industry Executive,35,Hardening F11,2027,cash,88523.1,HF11,False
+Defence Industry Executive,36,Hardening R7,2027,cash,88260.8,HR7,False
+Defence Industry Executive,37,Hardening F10,2027,cash,87998.5,HF10,False
+Defence Industry Executive,38,Hardening I15,2027,cash,87736.2,HI15,False
+Defence Industry Executive,39,Hardening Q7,2027,cash,87473.9,HQ7,False
+Defence Industry Executive,40,Hardening I14,2027,cash,87211.6,HI14,False
+Defence Industry Executive,41,Hardening AC8,2027,cash,87003.4,HAC8,False
+Defence Industry Executive,42,Hardening AC7,2027,cash,86795.3,HAC7,False
+Defence Industry Executive,43,Hardening O8,2027,cash,86587.1,HO8,False
+Defence Industry Executive,44,Hardening AB7,2027,cash,86378.9,HAB7,False
+Defence Industry Executive,45,Hardening L9,2027,cash,86170.8,HL9,False
+Defence Industry Executive,46,Hardening N9,2027,cash,85962.6,HN9,False
+Defence Industry Executive,47,Hardening L3,2027,cash,85754.5,HL3,False
+Defence Industry Executive,48,Hardening K10,2027,cash,85577.5,HK10,False
+Defence Industry Executive,49,Hardening K9,2027,cash,85400.5,HK9,False
+Defence Industry Executive,50,Hardening J9,2027,cash,85223.6,HJ9,False
+Defence Industry Executive,51,Hardening N4,2027,cash,85048.8,HN4,False
+Defence Industry Executive,52,Hardening M4,2027,cash,84874.0,HM4,False
+Defence Industry Executive,53,Hardening V5,2027,cash,84770.6,HV5,False
+Defence Industry Executive,54,Hardening X7,2027,cash,84667.2,HX7,False
+Defence Industry Executive,55,Hardening W5,2027,cash,84563.8,HW5,False
+Defence Industry Executive,56,Hardening W6,2027,cash,84460.4,HW6,False
+Defence Industry Executive,57,Hardening V6,2027,cash,84357.0,HV6,False
+Defence Industry Executive,58,Hardening U6,2027,cash,84253.6,HU6,False
+Defence Industry Executive,59,Hardening X6,2027,cash,84150.2,HX6,False
+Defence Industry Executive,60,Hardening V7,2027,cash,84046.8,HV7,False
+Defence Industry Executive,61,Hardening W7,2027,cash,83943.4,HW7,False
+Defence Industry Executive,62,Hardening Z3,2027,cash,83848.5,HZ3,False
+Defence Industry Executive,63,Hardening Y3,2027,cash,83753.6,HY3,False
+Defence Industry Executive,64,Hardening Z6,2027,cash,83658.6,HZ6,False
+Defence Industry Executive,65,Hardening Y6,2027,cash,83563.7,HY6,False
+Intelligence Director,1,Drone factory (+ drones on best regions from operational year) — 80 drones,2027,cash,66455.0,FACTORY,False
+Intelligence Director,2,Fighter squadron Q3:Z12 (Capital Airport),2027,cash,59974.6,FJQ3:Z12,False
+Intelligence Director,3,Western Mountain Pass,2027,instalments,55764.1,WMP,True
+Intelligence Director,4,Diplomacy 2031,2031,annual,54516.9,DIP2031,False
+Intelligence Director,5,Tank company F10:G11,2027,cash,53559.6,TKF10:G11,False
+Intelligence Director,6,Tank company H14:I15,2027,cash,52615.0,TKH14:I15,False
+Intelligence Director,7,Diplomacy 2030,2030,annual,51899.0,DIP2030,False
+Intelligence Director,8,Diplomacy 2029,2029,annual,51354.6,DIP2029,False
+Intelligence Director,9,Radar E9:K15 (mountain site H12),2029,cash,50913.5,RDE9:K15,False
+Intelligence Director,10,Tank company Q6:R7,2027,cash,50501.9,TKQ6:R7,False
+Intelligence Director,11,Tank company W6:X7,2027,cash,50129.7,TKW6:X7,False
+Intelligence Director,12,Tank company M3:N4,2027,cash,49839.7,TKM3:N4,False
+Intelligence Director,13,Tank company P11:Q12,2027,cash,49552.7,TKP11:Q12,False
+Intelligence Director,14,Hardening E10,2027,cash,49333.8,HE10,False
+Intelligence Director,15,Tank company U6:V7,2027,cash,49143.0,TKU6:V7,False
+Intelligence Director,16,Tank company R4:S5,2027,cash,48996.1,TKR4:S5,False
+Intelligence Director,17,Hardening A9,2027,cash,48891.7,HA9,False
+Intelligence Director,18,Hardening A10,2027,cash,48787.3,HA10,False
+Intelligence Director,19,Hardening P11,2027,cash,48709.4,HP11,False
+Intelligence Director,20,Hardening G11,2027,cash,48672.1,HG11,False
+Intelligence Director,21,Hardening F11,2027,cash,48634.9,HF11,False
+Intelligence Director,22,Hardening H14,2027,cash,48597.6,HH14,False
+Intelligence Director,23,Hardening F10,2027,cash,48560.3,HF10,False
+Intelligence Director,24,Hardening I15,2027,cash,48523.1,HI15,False
+Intelligence Director,25,Hardening I14,2027,cash,48485.8,HI14,False
+Minister of Finance,1,Fighter squadron Q3:Z12 (Capital Airport),2027,cash,40048.7,FJQ3:Z12,False
+Minister of Finance,2,Drone factory (+ drones on best regions from operational year) — 38 drones,2027,cash,37784.1,FACTORY,False
+Minister of Finance,3,Tank company F10:G11,2027,cash,37134.5,TKF10:G11,False
+Minister of Finance,4,Tank company H14:I15,2027,cash,36502.6,TKH14:I15,False
+Minister of Finance,5,AD battery E10:G12,2027,cash,36264.2,ADE10:G12,False
+Minister of Finance,6,Tank company Q6:R7,2027,cash,36052.3,TKQ6:R7,False
+Minister of Finance,7,Hardening P11,2027,cash,35869.3,HP11,False
+Minister of Finance,8,Tank company W6:X7,2027,cash,35687.2,TKW6:X7,False
+Minister of Finance,9,Tank company M3:N4,2027,cash,35513.9,TKM3:N4,False
+Minister of Finance,10,Diplomacy 2027,2027,annual,35419.6,DIP2027,False
+Minister of Finance,11,Hardening E10,2027,cash,35384.2,HE10,False
+Minister of Finance,12,AD battery G14:I16,2027,cash,35351.5,ADG14:I16,False
+Minister of Finance,13,Radar E9:K15 (mountain site H12),2027,cash,35280.5,RDE9:K15,False
+Minister of Finance,14,Tank company U6:V7,2027,cash,35251.0,TKU6:V7,False
+Minister of Finance,15,Hardening A9,2027,cash,35229.4,HA9,False
+Minister of Finance,16,Hardening A10,2027,cash,35207.8,HA10,False
+The General,1,Fighter squadron Q3:Z12 (Capital Airport),2027,cash,55338.7,FJQ3:Z12,False
+The General,2,Drone factory (+ drones on best regions from operational year) — 55 drones,2027,cash,52346.4,FACTORY,False
+The General,3,Western Mountain Pass,2027,instalments,50616.5,WMP,True
+The General,4,Diplomacy 2027,2027,annual,49521.5,DIP2027,False
+The General,5,Tank company F10:G11,2027,cash,48629.8,TKF10:G11,False
+The General,6,Tank company H14:I15,2027,cash,47753.2,TKH14:I15,False
+The General,7,Diplomacy 2028,2028,annual,47123.9,DIP2028,False
+The General,8,AD battery E10:G12,2027,cash,46700.2,ADE10:G12,False
+The General,9,Tank company Q6:R7,2027,cash,46394.0,TKQ6:R7,False
+The General,10,Tank company M3:N4,2027,cash,46116.8,TKM3:N4,False
+The General,11,Tank company W6:X7,2027,cash,45844.9,TKW6:X7,False
+The General,12,Hardening P11,2027,cash,45574.5,HP11,False
+The General,13,AD battery H14:J16,2027,cash,45381.0,ADH14:J16,False
+The General,14,Radar E9:K15 (mountain site H12),2027,cash,45096.7,RDE9:K15,False
+The General,15,Tank company U6:V7,2027,cash,44982.6,TKU6:V7,False
+The General,16,Hardening A9,2027,cash,44885.8,HA9,False
+The General,17,Hardening A10,2027,cash,44788.9,HA10,False
+The General,18,Tank company R4:S5,2027,cash,44713.0,TKR4:S5,False
+The General,19,Tank company P11:Q12,2027,cash,44669.6,TKP11:Q12,False
+The General,20,Hardening E10,2027,cash,44635.1,HE10,False
+The Public,1,AD battery V5:X7,2027,cash,12671.4,ADV5:X7,False
+Pooled mean (equal weights),1,Fighter squadron Q3:Z12 (Capital Airport),2027,cash,65336.0,FJQ3:Z12,False
+Pooled mean (equal weights),2,Drone factory (+ drones on best regions from operational year) — 55 drones,2027,cash,60042.3,FACTORY,False
+Pooled mean (equal weights),3,Western Mountain Pass,2027,instalments,56975.7,WMP,True
+Pooled mean (equal weights),4,Tank company F10:G11,2027,cash,55836.5,TKF10:G11,False
+Pooled mean (equal weights),5,Tank company H14:I15,2027,cash,54714.4,TKH14:I15,False
+Pooled mean (equal weights),6,Diplomacy 2027,2027,annual,53963.3,DIP2027,False
+Pooled mean (equal weights),7,Diplomacy 2028,2028,annual,53408.0,DIP2028,False
+Pooled mean (equal weights),8,AD battery E10:G12,2027,cash,52944.4,ADE10:G12,False
+Pooled mean (equal weights),9,Tank company Q6:R7,2027,cash,52495.9,TKQ6:R7,False
+Pooled mean (equal weights),10,Tank company W6:X7,2027,cash,52088.6,TKW6:X7,False
+Pooled mean (equal weights),11,Tank company M3:N4,2027,cash,51708.9,TKM3:N4,False
+Pooled mean (equal weights),12,Hardening P11,2027,cash,51352.1,HP11,False
+Pooled mean (equal weights),13,Radar E9:K15 (mountain site H12),2027,cash,51001.2,RDE9:K15,False
+Pooled mean (equal weights),14,AD battery G13:I15,2027,cash,50612.6,ADG13:I15,False
+Pooled mean (equal weights),15,Tank company U6:V7,2027,cash,50394.9,TKU6:V7,False
+Pooled mean (equal weights),16,Tank company R4:S5,2027,cash,50223.1,TKR4:S5,False
+Pooled mean (equal weights),17,Hardening A9,2027,cash,50066.2,HA9,False
+Pooled mean (equal weights),18,Hardening A10,2027,cash,49909.2,HA10,False
+Pooled mean (equal weights),19,Tank company P11:Q12,2027,cash,49786.5,TKP11:Q12,False
+Pooled mean (equal weights),20,Hardening E10,2027,cash,49684.6,HE10,False
+Pooled mean (equal weights),21,Hardening L4,2027,cash,49656.2,HL4,False
+Pooled mean (equal weights),22,Tank company V4:W5,2027,cash,49648.0,TKV4:W5,False

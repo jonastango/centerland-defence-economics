@@ -1,0 +1,1195 @@
+{
+ "selected": [
+  {
+   "item": "Fighter squadron Q3:Z12 (Capital Airport)",
+   "id": "FJQ3:Z12",
+   "kind": "fighter",
+   "start_year": 2027,
+   "financing": "cash"
+  },
+  {
+   "item": "Drone factory (+ drones on best regions from operational year)",
+   "id": "FACTORY",
+   "kind": "factory",
+   "start_year": 2027,
+   "financing": "cash"
+  },
+  {
+   "item": "55 interceptor drones: P11, G11, F11, H14, F10, E10, I15, I14, A9, A10, N4, L4, M4, N6, M9, AC8, AC7, O8, AB7, K10, K9, J9, L9, N9, L3, N3, M3, O9, J10, N10, AD3, AB3, AC3, AC4, AB2, AC2, AA3, AB4, H13, B11, G13, K13, G16, J13, I16, K14, G15, G10, I10, H10, H6, A11, E11, C11, D11",
+   "id": "DRONES",
+   "kind": "drone",
+   "start_year": 2029,
+   "financing": "cash"
+  },
+  {
+   "item": "Tank company F10:G11",
+   "id": "TKF10:G11",
+   "kind": "tank",
+   "start_year": 2027,
+   "financing": "instalments (+10%)"
+  },
+  {
+   "item": "Tank company H14:I15",
+   "id": "TKH14:I15",
+   "kind": "tank",
+   "start_year": 2028,
+   "financing": "cash"
+  },
+  {
+   "item": "Diplomacy 2028",
+   "id": "DIP2028",
+   "kind": "diplomacy",
+   "start_year": 2028,
+   "financing": "annual"
+  },
+  {
+   "item": "Tank company Q6:R7",
+   "id": "TKQ6:R7",
+   "kind": "tank",
+   "start_year": 2028,
+   "financing": "cash"
+  },
+  {
+   "item": "Radar E9:K15 (mountain site H12)",
+   "id": "RDE9:K15",
+   "kind": "radar",
+   "start_year": 2029,
+   "financing": "cash"
+  },
+  {
+   "item": "Tank company W6:X7",
+   "id": "TKW6:X7",
+   "kind": "tank",
+   "start_year": 2028,
+   "financing": "cash"
+  },
+  {
+   "item": "Diplomacy 2030",
+   "id": "DIP2030",
+   "kind": "diplomacy",
+   "start_year": 2030,
+   "financing": "annual"
+  },
+  {
+   "item": "Diplomacy 2031",
+   "id": "DIP2031",
+   "kind": "diplomacy",
+   "start_year": 2031,
+   "financing": "annual"
+  },
+  {
+   "item": "Tank company M3:N4",
+   "id": "TKM3:N4",
+   "kind": "tank",
+   "start_year": 2028,
+   "financing": "instalments (+10%)"
+  },
+  {
+   "item": "Tank company P11:Q12",
+   "id": "TKP11:Q12",
+   "kind": "tank",
+   "start_year": 2029,
+   "financing": "cash"
+  },
+  {
+   "item": "Tank company U6:V7",
+   "id": "TKU6:V7",
+   "kind": "tank",
+   "start_year": 2029,
+   "financing": "instalments (+10%)"
+  }
+ ],
+ "runtime_s": 41.9,
+ "selected_totals_pooled": {
+  "spend": 10880.0,
+  "expected_loss": 44251.1,
+  "total": 55131.1,
+  "do_nothing": 79468.2
+ },
+ "best_per_path": {
+  "Defence Industry Executive": {
+   "start": "Designed on Pooled mean (equal weights)",
+   "total": 117155.5,
+   "items": [
+    {
+     "item": "Fighter squadron Q3:Z12 (Capital Airport)",
+     "id": "FJQ3:Z12",
+     "kind": "fighter",
+     "start_year": 2027,
+     "financing": "cash"
+    },
+    {
+     "item": "Drone factory (+ drones on best regions from operational year)",
+     "id": "FACTORY",
+     "kind": "factory",
+     "start_year": 2027,
+     "financing": "cash"
+    },
+    {
+     "item": "55 interceptor drones: P11, G11, F11, H14, F10, E10, I15, I14, A9, A10, N4, L4, M4, N6, M9, AC8, AC7, O8, AB7, K10, K9, J9, L9, N9, L3, N3, M3, O9, J10, N10, AD3, AB3, AC3, AC4, AB2, AC2, AA3, AB4, H13, B11, G13, K13, G16, J13, I16, K14, G15, G10, I10, H10, H6, A11, E11, C11, D11",
+     "id": "DRONES",
+     "kind": "drone",
+     "start_year": 2029,
+     "financing": "cash"
+    },
+    {
+     "item": "Tank company F10:G11",
+     "id": "TKF10:G11",
+     "kind": "tank",
+     "start_year": 2027,
+     "financing": "instalments (+10%)"
+    },
+    {
+     "item": "Tank company H14:I15",
+     "id": "TKH14:I15",
+     "kind": "tank",
+     "start_year": 2028,
+     "financing": "cash"
+    },
+    {
+     "item": "Diplomacy 2028",
+     "id": "DIP2028",
+     "kind": "diplomacy",
+     "start_year": 2028,
+     "financing": "annual"
+    },
+    {
+     "item": "Tank company Q6:R7",
+     "id": "TKQ6:R7",
+     "kind": "tank",
+     "start_year": 2028,
+     "financing": "cash"
+    },
+    {
+     "item": "Radar E9:K15 (mountain site H12)",
+     "id": "RDE9:K15",
+     "kind": "radar",
+     "start_year": 2029,
+     "financing": "cash"
+    },
+    {
+     "item": "Tank company W6:X7",
+     "id": "TKW6:X7",
+     "kind": "tank",
+     "start_year": 2028,
+     "financing": "cash"
+    },
+    {
+     "item": "Diplomacy 2030",
+     "id": "DIP2030",
+     "kind": "diplomacy",
+     "start_year": 2030,
+     "financing": "annual"
+    },
+    {
+     "item": "Diplomacy 2031",
+     "id": "DIP2031",
+     "kind": "diplomacy",
+     "start_year": 2031,
+     "financing": "annual"
+    },
+    {
+     "item": "Tank company M3:N4",
+     "id": "TKM3:N4",
+     "kind": "tank",
+     "start_year": 2028,
+     "financing": "instalments (+10%)"
+    },
+    {
+     "item": "Tank company P11:Q12",
+     "id": "TKP11:Q12",
+     "kind": "tank",
+     "start_year": 2029,
+     "financing": "cash"
+    },
+    {
+     "item": "Tank company U6:V7",
+     "id": "TKU6:V7",
+     "kind": "tank",
+     "start_year": 2029,
+     "financing": "instalments (+10%)"
+    },
+    {
+     "item": "Tank company R4:S5",
+     "id": "TKR4:S5",
+     "kind": "tank",
+     "start_year": 2030,
+     "financing": "cash"
+    },
+    {
+     "item": "Hardening E10",
+     "id": "HE10",
+     "kind": "hardening",
+     "start_year": 2030,
+     "financing": "cash"
+    }
+   ]
+  },
+  "Intelligence Director": {
+   "start": "Designed on Intelligence Director",
+   "total": 51425.0,
+   "items": [
+    {
+     "item": "Drone factory (+ drones on best regions from operational year)",
+     "id": "FACTORY",
+     "kind": "factory",
+     "start_year": 2027,
+     "financing": "cash"
+    },
+    {
+     "item": "55 interceptor drones: P11, G11, F11, H14, F10, E10, I15, I14, A9, A10, N4, L4, M4, N6, M9, AC8, AC7, O8, AB7, K10, K9, J9, L9, N9, L3, N3, M3, O9, J10, N10, AD3, AB3, AC3, AC4, AB2, AC2, AA3, AB4, H13, B11, G13, K13, G16, J13, I16, K14, G15, G10, I10, H10, H6, A11, E11, C11, D11",
+     "id": "DRONES",
+     "kind": "drone",
+     "start_year": 2029,
+     "financing": "cash"
+    },
+    {
+     "item": "Fighter squadron Q3:Z12 (Capital Airport)",
+     "id": "FJQ3:Z12",
+     "kind": "fighter",
+     "start_year": 2027,
+     "financing": "cash"
+    },
+    {
+     "item": "Diplomacy 2031",
+     "id": "DIP2031",
+     "kind": "diplomacy",
+     "start_year": 2031,
+     "financing": "annual"
+    },
+    {
+     "item": "Diplomacy 2030",
+     "id": "DIP2030",
+     "kind": "diplomacy",
+     "start_year": 2030,
+     "financing": "annual"
+    },
+    {
+     "item": "Tank company F10:G11",
+     "id": "TKF10:G11",
+     "kind": "tank",
+     "start_year": 2027,
+     "financing": "instalments (+10%)"
+    },
+    {
+     "item": "Tank company H14:I15",
+     "id": "TKH14:I15",
+     "kind": "tank",
+     "start_year": 2028,
+     "financing": "cash"
+    },
+    {
+     "item": "Radar E9:K15 (mountain site H12)",
+     "id": "RDE9:K15",
+     "kind": "radar",
+     "start_year": 2029,
+     "financing": "cash"
+    },
+    {
+     "item": "Tank company Q6:R7",
+     "id": "TKQ6:R7",
+     "kind": "tank",
+     "start_year": 2028,
+     "financing": "cash"
+    },
+    {
+     "item": "Tank company W6:X7",
+     "id": "TKW6:X7",
+     "kind": "tank",
+     "start_year": 2028,
+     "financing": "cash"
+    },
+    {
+     "item": "Tank company P11:Q12",
+     "id": "TKP11:Q12",
+     "kind": "tank",
+     "start_year": 2028,
+     "financing": "cash"
+    },
+    {
+     "item": "Tank company M3:N4",
+     "id": "TKM3:N4",
+     "kind": "tank",
+     "start_year": 2028,
+     "financing": "cash"
+    },
+    {
+     "item": "Tank company U6:V7",
+     "id": "TKU6:V7",
+     "kind": "tank",
+     "start_year": 2028,
+     "financing": "cash"
+    },
+    {
+     "item": "Tank company R4:S5",
+     "id": "TKR4:S5",
+     "kind": "tank",
+     "start_year": 2028,
+     "financing": "instalments (+10%)"
+    },
+    {
+     "item": "Hardening E10",
+     "id": "HE10",
+     "kind": "hardening",
+     "start_year": 2028,
+     "financing": "instalments (+10%)"
+    },
+    {
+     "item": "Hardening A9",
+     "id": "HA9",
+     "kind": "hardening",
+     "start_year": 2029,
+     "financing": "cash"
+    }
+   ]
+  },
+  "Minister of Finance": {
+   "start": "Designed on Minister of Finance",
+   "total": 36537.4,
+   "items": [
+    {
+     "item": "Fighter squadron Q3:Z12 (Capital Airport)",
+     "id": "FJQ3:Z12",
+     "kind": "fighter",
+     "start_year": 2027,
+     "financing": "cash"
+    },
+    {
+     "item": "Drone factory (+ drones on best regions from operational year)",
+     "id": "FACTORY",
+     "kind": "factory",
+     "start_year": 2027,
+     "financing": "cash"
+    },
+    {
+     "item": "38 interceptor drones: P11, G11, F11, H14, F10, E10, I15, I14, A9, A10, N4, L4, M4, N6, M9, AC8, AC7, O8, AB7, K10, K9, J9, L9, N9, L3, N3, M3, O9, J10, N10, AD3, AB3, AC3, AC4, AB2, AC2, AA3, AB4",
+     "id": "DRONES",
+     "kind": "drone",
+     "start_year": 2029,
+     "financing": "cash"
+    },
+    {
+     "item": "Tank company F10:G11",
+     "id": "TKF10:G11",
+     "kind": "tank",
+     "start_year": 2027,
+     "financing": "instalments (+10%)"
+    },
+    {
+     "item": "Tank company H14:I15",
+     "id": "TKH14:I15",
+     "kind": "tank",
+     "start_year": 2028,
+     "financing": "cash"
+    },
+    {
+     "item": "Tank company Q6:R7",
+     "id": "TKQ6:R7",
+     "kind": "tank",
+     "start_year": 2028,
+     "financing": "cash"
+    },
+    {
+     "item": "Tank company W6:X7",
+     "id": "TKW6:X7",
+     "kind": "tank",
+     "start_year": 2028,
+     "financing": "cash"
+    },
+    {
+     "item": "Hardening P11",
+     "id": "HP11",
+     "kind": "hardening",
+     "start_year": 2028,
+     "financing": "cash"
+    },
+    {
+     "item": "Hardening E10",
+     "id": "HE10",
+     "kind": "hardening",
+     "start_year": 2028,
+     "financing": "cash"
+    },
+    {
+     "item": "Tank company M3:N4",
+     "id": "TKM3:N4",
+     "kind": "tank",
+     "start_year": 2028,
+     "financing": "cash"
+    }
+   ]
+  },
+  "The General": {
+   "start": "Designed on The General",
+   "total": 49207.0,
+   "items": [
+    {
+     "item": "Fighter squadron Q3:Z12 (Capital Airport)",
+     "id": "FJQ3:Z12",
+     "kind": "fighter",
+     "start_year": 2027,
+     "financing": "cash"
+    },
+    {
+     "item": "Drone factory (+ drones on best regions from operational year)",
+     "id": "FACTORY",
+     "kind": "factory",
+     "start_year": 2027,
+     "financing": "cash"
+    },
+    {
+     "item": "54 interceptor drones: P11, G11, F11, H14, F10, E10, I15, I14, A9, A10, N4, L4, M4, N6, M9, AC8, AC7, O8, AB7, K10, K9, J9, L9, N9, L3, N3, M3, O9, J10, N10, AD3, AB3, AC3, AC4, AB2, AC2, AA3, AB4, H13, B11, G13, K13, G16, J13, I16, K14, G15, I10, H10, H6, A11, E11, C11, D11",
+     "id": "DRONES",
+     "kind": "drone",
+     "start_year": 2029,
+     "financing": "cash"
+    },
+    {
+     "item": "Tank company F10:G11",
+     "id": "TKF10:G11",
+     "kind": "tank",
+     "start_year": 2027,
+     "financing": "instalments (+10%)"
+    },
+    {
+     "item": "Diplomacy 2028",
+     "id": "DIP2028",
+     "kind": "diplomacy",
+     "start_year": 2028,
+     "financing": "annual"
+    },
+    {
+     "item": "Tank company H14:I15",
+     "id": "TKH14:I15",
+     "kind": "tank",
+     "start_year": 2028,
+     "financing": "cash"
+    },
+    {
+     "item": "Tank company Q6:R7",
+     "id": "TKQ6:R7",
+     "kind": "tank",
+     "start_year": 2028,
+     "financing": "cash"
+    },
+    {
+     "item": "Tank company W6:X7",
+     "id": "TKW6:X7",
+     "kind": "tank",
+     "start_year": 2028,
+     "financing": "cash"
+    },
+    {
+     "item": "Tank company M3:N4",
+     "id": "TKM3:N4",
+     "kind": "tank",
+     "start_year": 2028,
+     "financing": "instalments (+10%)"
+    },
+    {
+     "item": "Radar E9:K15 (mountain site H12)",
+     "id": "RDE9:K15",
+     "kind": "radar",
+     "start_year": 2029,
+     "financing": "cash"
+    }
+   ]
+  },
+  "The Public": {
+   "start": "Designed on The Public",
+   "total": 12671.4,
+   "items": [
+    {
+     "item": "AD battery V5:X7",
+     "id": "ADV5:X7",
+     "kind": "ad",
+     "start_year": 2027,
+     "financing": "cash"
+    }
+   ]
+  },
+  "Pooled mean (equal weights)": {
+   "start": "Designed on Pooled mean (equal weights)",
+   "total": 55131.1,
+   "items": [
+    {
+     "item": "Fighter squadron Q3:Z12 (Capital Airport)",
+     "id": "FJQ3:Z12",
+     "kind": "fighter",
+     "start_year": 2027,
+     "financing": "cash"
+    },
+    {
+     "item": "Drone factory (+ drones on best regions from operational year)",
+     "id": "FACTORY",
+     "kind": "factory",
+     "start_year": 2027,
+     "financing": "cash"
+    },
+    {
+     "item": "55 interceptor drones: P11, G11, F11, H14, F10, E10, I15, I14, A9, A10, N4, L4, M4, N6, M9, AC8, AC7, O8, AB7, K10, K9, J9, L9, N9, L3, N3, M3, O9, J10, N10, AD3, AB3, AC3, AC4, AB2, AC2, AA3, AB4, H13, B11, G13, K13, G16, J13, I16, K14, G15, G10, I10, H10, H6, A11, E11, C11, D11",
+     "id": "DRONES",
+     "kind": "drone",
+     "start_year": 2029,
+     "financing": "cash"
+    },
+    {
+     "item": "Tank company F10:G11",
+     "id": "TKF10:G11",
+     "kind": "tank",
+     "start_year": 2027,
+     "financing": "instalments (+10%)"
+    },
+    {
+     "item": "Tank company H14:I15",
+     "id": "TKH14:I15",
+     "kind": "tank",
+     "start_year": 2028,
+     "financing": "cash"
+    },
+    {
+     "item": "Diplomacy 2028",
+     "id": "DIP2028",
+     "kind": "diplomacy",
+     "start_year": 2028,
+     "financing": "annual"
+    },
+    {
+     "item": "Tank company Q6:R7",
+     "id": "TKQ6:R7",
+     "kind": "tank",
+     "start_year": 2028,
+     "financing": "cash"
+    },
+    {
+     "item": "Radar E9:K15 (mountain site H12)",
+     "id": "RDE9:K15",
+     "kind": "radar",
+     "start_year": 2029,
+     "financing": "cash"
+    },
+    {
+     "item": "Tank company W6:X7",
+     "id": "TKW6:X7",
+     "kind": "tank",
+     "start_year": 2028,
+     "financing": "cash"
+    },
+    {
+     "item": "Diplomacy 2030",
+     "id": "DIP2030",
+     "kind": "diplomacy",
+     "start_year": 2030,
+     "financing": "annual"
+    },
+    {
+     "item": "Diplomacy 2031",
+     "id": "DIP2031",
+     "kind": "diplomacy",
+     "start_year": 2031,
+     "financing": "annual"
+    },
+    {
+     "item": "Tank company M3:N4",
+     "id": "TKM3:N4",
+     "kind": "tank",
+     "start_year": 2028,
+     "financing": "instalments (+10%)"
+    },
+    {
+     "item": "Tank company P11:Q12",
+     "id": "TKP11:Q12",
+     "kind": "tank",
+     "start_year": 2029,
+     "financing": "cash"
+    },
+    {
+     "item": "Tank company U6:V7",
+     "id": "TKU6:V7",
+     "kind": "tank",
+     "start_year": 2029,
+     "financing": "instalments (+10%)"
+    }
+   ]
+  }
+ },
+ "greedy_reproduction_pooled": {
+  "spend": 10880.0,
+  "expected_loss": 44251.1,
+  "total": 55131.1
+ },
+ "genes": {
+  "Defence Industry Executive": {
+   "genes": [
+    [
+     "FJQ3:Z12",
+     2027,
+     false
+    ],
+    [
+     "FACTORY",
+     2027,
+     false
+    ],
+    [
+     "WMP",
+     2028,
+     true
+    ],
+    [
+     "DIP2028",
+     2028,
+     false
+    ],
+    [
+     "DIP2030",
+     2030,
+     false
+    ],
+    [
+     "DIP2031",
+     2031,
+     false
+    ],
+    [
+     "RDE9:K15",
+     2031,
+     false
+    ],
+    [
+     "TKF10:G11",
+     2031,
+     false
+    ],
+    [
+     "TKH14:I15",
+     2031,
+     false
+    ]
+   ],
+   "drones": [
+    "P11",
+    "G11",
+    "F11",
+    "H14",
+    "F10",
+    "E10",
+    "I15",
+    "I14",
+    "A9",
+    "A10",
+    "N4",
+    "L4",
+    "M4",
+    "N6",
+    "M9",
+    "AC8",
+    "AC7",
+    "O8",
+    "AB7",
+    "K10",
+    "K9",
+    "J9",
+    "L9",
+    "N9",
+    "L3",
+    "N3",
+    "M3",
+    "O9",
+    "J10",
+    "N10",
+    "AD3",
+    "AB3",
+    "AC3",
+    "AC4",
+    "AB2",
+    "AC2",
+    "AA3",
+    "AB4",
+    "H13",
+    "B11",
+    "G13",
+    "K13",
+    "G16",
+    "J13",
+    "I16",
+    "K14",
+    "G15",
+    "G10",
+    "I10",
+    "H10",
+    "H6",
+    "A11",
+    "E11",
+    "C11",
+    "D11"
+   ]
+  },
+  "Intelligence Director": {
+   "genes": [
+    [
+     "FACTORY",
+     2027,
+     false
+    ],
+    [
+     "FJQ3:Z12",
+     2027,
+     false
+    ],
+    [
+     "DIP2031",
+     2031,
+     false
+    ],
+    [
+     "DIP2030",
+     2030,
+     false
+    ],
+    [
+     "TKF10:G11",
+     2027,
+     true
+    ],
+    [
+     "TKH14:I15",
+     2028,
+     false
+    ],
+    [
+     "RDE9:K15",
+     2029,
+     false
+    ],
+    [
+     "TKQ6:R7",
+     2028,
+     false
+    ],
+    [
+     "TKW6:X7",
+     2028,
+     false
+    ],
+    [
+     "TKP11:Q12",
+     2028,
+     false
+    ],
+    [
+     "TKM3:N4",
+     2028,
+     false
+    ],
+    [
+     "TKU6:V7",
+     2028,
+     false
+    ],
+    [
+     "TKR4:S5",
+     2028,
+     true
+    ],
+    [
+     "HE10",
+     2028,
+     true
+    ],
+    [
+     "HA9",
+     2029,
+     false
+    ]
+   ],
+   "drones": [
+    "P11",
+    "G11",
+    "F11",
+    "H14",
+    "F10",
+    "E10",
+    "I15",
+    "I14",
+    "A9",
+    "A10",
+    "N4",
+    "L4",
+    "M4",
+    "N6",
+    "M9",
+    "AC8",
+    "AC7",
+    "O8",
+    "AB7",
+    "K10",
+    "K9",
+    "J9",
+    "L9",
+    "N9",
+    "L3",
+    "N3",
+    "M3",
+    "O9",
+    "J10",
+    "N10",
+    "AD3",
+    "AB3",
+    "AC3",
+    "AC4",
+    "AB2",
+    "AC2",
+    "AA3",
+    "AB4",
+    "H13",
+    "B11",
+    "G13",
+    "K13",
+    "G16",
+    "J13",
+    "I16",
+    "K14",
+    "G15",
+    "G10",
+    "I10",
+    "H10",
+    "H6",
+    "A11",
+    "E11",
+    "C11",
+    "D11"
+   ]
+  },
+  "Minister of Finance": {
+   "genes": [
+    [
+     "FJQ3:Z12",
+     2027,
+     false
+    ],
+    [
+     "FACTORY",
+     2027,
+     false
+    ],
+    [
+     "TKF10:G11",
+     2027,
+     true
+    ],
+    [
+     "TKH14:I15",
+     2028,
+     false
+    ],
+    [
+     "TKQ6:R7",
+     2028,
+     false
+    ],
+    [
+     "TKW6:X7",
+     2028,
+     false
+    ],
+    [
+     "HP11",
+     2028,
+     false
+    ],
+    [
+     "HE10",
+     2028,
+     false
+    ],
+    [
+     "TKM3:N4",
+     2028,
+     false
+    ]
+   ],
+   "drones": [
+    "P11",
+    "G11",
+    "F11",
+    "H14",
+    "F10",
+    "E10",
+    "I15",
+    "I14",
+    "A9",
+    "A10",
+    "N4",
+    "L4",
+    "M4",
+    "N6",
+    "M9",
+    "AC8",
+    "AC7",
+    "O8",
+    "AB7",
+    "K10",
+    "K9",
+    "J9",
+    "L9",
+    "N9",
+    "L3",
+    "N3",
+    "M3",
+    "O9",
+    "J10",
+    "N10",
+    "AD3",
+    "AB3",
+    "AC3",
+    "AC4",
+    "AB2",
+    "AC2",
+    "AA3",
+    "AB4"
+   ]
+  },
+  "The General": {
+   "genes": [
+    [
+     "FJQ3:Z12",
+     2027,
+     false
+    ],
+    [
+     "FACTORY",
+     2027,
+     false
+    ],
+    [
+     "TKF10:G11",
+     2027,
+     true
+    ],
+    [
+     "DIP2028",
+     2028,
+     false
+    ],
+    [
+     "TKH14:I15",
+     2028,
+     false
+    ],
+    [
+     "TKQ6:R7",
+     2028,
+     false
+    ],
+    [
+     "TKW6:X7",
+     2028,
+     false
+    ],
+    [
+     "TKM3:N4",
+     2028,
+     true
+    ],
+    [
+     "RDE9:K15",
+     2029,
+     false
+    ]
+   ],
+   "drones": [
+    "P11",
+    "G11",
+    "F11",
+    "H14",
+    "F10",
+    "E10",
+    "I15",
+    "I14",
+    "A9",
+    "A10",
+    "N4",
+    "L4",
+    "M4",
+    "N6",
+    "M9",
+    "AC8",
+    "AC7",
+    "O8",
+    "AB7",
+    "K10",
+    "K9",
+    "J9",
+    "L9",
+    "N9",
+    "L3",
+    "N3",
+    "M3",
+    "O9",
+    "J10",
+    "N10",
+    "AD3",
+    "AB3",
+    "AC3",
+    "AC4",
+    "AB2",
+    "AC2",
+    "AA3",
+    "AB4",
+    "H13",
+    "B11",
+    "G13",
+    "K13",
+    "G16",
+    "J13",
+    "I16",
+    "K14",
+    "G15",
+    "I10",
+    "H10",
+    "H6",
+    "A11",
+    "E11",
+    "C11",
+    "D11"
+   ]
+  },
+  "The Public": {
+   "genes": [
+    [
+     "ADV5:X7",
+     2027,
+     false
+    ]
+   ],
+   "drones": []
+  },
+  "Pooled mean (equal weights)": {
+   "genes": [
+    [
+     "FJQ3:Z12",
+     2027,
+     false
+    ],
+    [
+     "FACTORY",
+     2027,
+     false
+    ],
+    [
+     "TKF10:G11",
+     2027,
+     true
+    ],
+    [
+     "TKH14:I15",
+     2028,
+     false
+    ],
+    [
+     "DIP2028",
+     2028,
+     false
+    ],
+    [
+     "TKQ6:R7",
+     2028,
+     false
+    ],
+    [
+     "RDE9:K15",
+     2029,
+     false
+    ],
+    [
+     "TKW6:X7",
+     2028,
+     false
+    ],
+    [
+     "DIP2030",
+     2030,
+     false
+    ],
+    [
+     "DIP2031",
+     2031,
+     false
+    ],
+    [
+     "TKM3:N4",
+     2028,
+     true
+    ],
+    [
+     "TKP11:Q12",
+     2029,
+     false
+    ],
+    [
+     "TKU6:V7",
+     2029,
+     true
+    ]
+   ],
+   "drones": [
+    "P11",
+    "G11",
+    "F11",
+    "H14",
+    "F10",
+    "E10",
+    "I15",
+    "I14",
+    "A9",
+    "A10",
+    "N4",
+    "L4",
+    "M4",
+    "N6",
+    "M9",
+    "AC8",
+    "AC7",
+    "O8",
+    "AB7",
+    "K10",
+    "K9",
+    "J9",
+    "L9",
+    "N9",
+    "L3",
+    "N3",
+    "M3",
+    "O9",
+    "J10",
+    "N10",
+    "AD3",
+    "AB3",
+    "AC3",
+    "AC4",
+    "AB2",
+    "AC2",
+    "AA3",
+    "AB4",
+    "H13",
+    "B11",
+    "G13",
+    "K13",
+    "G16",
+    "J13",
+    "I16",
+    "K14",
+    "G15",
+    "G10",
+    "I10",
+    "H10",
+    "H6",
+    "A11",
+    "E11",
+    "C11",
+    "D11"
+   ]
+  }
+ }
+}

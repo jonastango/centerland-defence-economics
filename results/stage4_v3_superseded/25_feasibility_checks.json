@@ -1,0 +1,33 @@
+{
+ "drone_factory_feasible_sites": 198,
+ "drone_factory_example_site": "R3+S3 (distance 1 steps)",
+ "fighter_runway_U9_V9_W9_in_central_4x4": true,
+ "fighter_central_4x4": [
+  "T6",
+  "T7",
+  "T8",
+  "T9",
+  "U6",
+  "U7",
+  "U8",
+  "U9",
+  "V6",
+  "V7",
+  "V8",
+  "V9",
+  "W6",
+  "W7",
+  "W8",
+  "W9"
+ ],
+ "radar_site": "H12",
+ "radar_site_contour_status": "Evidence-based interpretation",
+ "radar_site_contour_evidence": "4 genuine contour-line px inside cell beyond 3-px margin (v2",
+ "radar_alternative_source_confirmed_site": "Radar E10:K16 (mountain site H13)",
+ "radar_relocation_cost_change_$M": 54.2,
+ "no_radar_cost_change_$M": 291.4,
+ "identical_overlap": false,
+ "max_annual_spend_$M": 2486.0,
+ "cap_respected": true,
+ "tanks_cover_no_mountain_or_river": true
+}

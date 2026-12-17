@@ -1,0 +1,7 @@
+year,pooled war probability %,diplomacy,effective war probability %,conditional exposure without measures $M,conditional exposure with package $M,expected loss without measures $M,expected loss with package $M,package spend $M,total risk-adjusted cost $M,healthcare redirect needed $M
+2027,22.4,False,22.4,74970.0,56819.5,16793.3,12727.6,2486.0,15213.6,986.0
+2028,21.0,True,17.85,74970.0,51872.2,15743.7,9259.2,2448.5,11707.7,948.5
+2029,22.0,False,22.0,74970.0,39398.9,16493.4,8667.8,2448.5,11116.3,948.5
+2030,20.6,True,17.51,74970.0,39398.9,15443.8,6898.8,1748.5,8647.3,248.5
+2031,20.0,True,17.0,74970.0,39398.9,14994.0,6697.8,1748.5,8446.3,248.5
+2027-31 total,,,,,,79468.2,44251.200000000004,10880.0,55131.20000000001,3380.0

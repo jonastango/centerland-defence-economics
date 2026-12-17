@@ -1,0 +1,46 @@
+path,year,p %,EL avoided $M (no other measures),cost $M,net benefit $M,worthwhile alone
+Defence Industry Executive,2027,60.0,6747.3,1000,5747.3,True
+Defence Industry Executive,2028,55.0,6185.0,1000,5185.0,True
+Defence Industry Executive,2029,50.0,5622.8,1000,4622.8,True
+Defence Industry Executive,2030,45.0,5060.5,1000,4060.5,True
+Defence Industry Executive,2031,40.0,4498.2,1000,3498.2,True
+Intelligence Director,2027,7.0,787.2,1000,-212.8,False
+Intelligence Director,2028,10.0,1124.6,1000,124.5,True
+Intelligence Director,2029,27.0,3036.3,1000,2036.3,True
+Intelligence Director,2030,30.0,3373.6,1000,2373.6,True
+Intelligence Director,2031,37.0,4160.8,1000,3160.8,True
+Minister of Finance,2027,15.0,1686.8,1000,686.8,True
+Minister of Finance,2028,13.0,1461.9,1000,461.9,True
+Minister of Finance,2029,13.0,1461.9,1000,461.9,True
+Minister of Finance,2030,11.0,1237.0,1000,237.0,True
+Minister of Finance,2031,11.0,1237.0,1000,237.0,True
+The General,2027,25.0,2811.4,1000,1811.4,True
+The General,2028,22.0,2474.0,1000,1474.0,True
+The General,2029,17.0,1911.7,1000,911.7,True
+The General,2030,15.0,1686.8,1000,686.8,True
+The General,2031,10.0,1124.6,1000,124.5,True
+The Public,2027,5.0,562.3,1000,-437.7,False
+The Public,2028,5.0,562.3,1000,-437.7,False
+The Public,2029,3.0,337.4,1000,-662.6,False
+The Public,2030,2.0,224.9,1000,-775.1,False
+The Public,2031,2.0,224.9,1000,-775.1,False
+Pooled mean (equal weights),2027,22.4,2519.0,1000,1519.0,True
+Pooled mean (equal weights),2028,21.0,2361.6,1000,1361.6,True
+Pooled mean (equal weights),2029,22.0,2474.0,1000,1474.0,True
+Pooled mean (equal weights),2030,20.6,2316.6,1000,1316.6,True
+Pooled mean (equal weights),2031,20.0,2249.1,1000,1249.1,True
+Median of five,2027,15.0,1686.8,1000,686.8,True
+Median of five,2028,13.0,1461.9,1000,461.9,True
+Median of five,2029,17.0,1911.7,1000,911.7,True
+Median of five,2030,15.0,1686.8,1000,686.8,True
+Median of five,2031,11.0,1237.0,1000,237.0,True
+Low envelope (min),2027,5.0,562.3,1000,-437.7,False
+Low envelope (min),2028,5.0,562.3,1000,-437.7,False
+Low envelope (min),2029,3.0,337.4,1000,-662.6,False
+Low envelope (min),2030,2.0,224.9,1000,-775.1,False
+Low envelope (min),2031,2.0,224.9,1000,-775.1,False
+High envelope (max),2027,60.0,6747.3,1000,5747.3,True
+High envelope (max),2028,55.0,6185.0,1000,5185.0,True
+High envelope (max),2029,50.0,5622.8,1000,4622.8,True
+High envelope (max),2030,45.0,5060.5,1000,4060.5,True
+High envelope (max),2031,40.0,4498.2,1000,3498.2,True
