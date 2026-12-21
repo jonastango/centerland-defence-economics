@@ -1,0 +1,15 @@
+item,location,purchase_year,financing,purchase_cost_M,operating_cost_M_per_year,operating_years,notes
+Fighter squadron,Q3:Z12; Capital Airport (U9:W9 runway inside central 4x4),2027,Cash,1500,300,2027-2031,50% damage-probability reduction; coverage 10x10
+Drone factory,T3:T4 (two adjacent eligible regions),2027,Cash,600,0,N/A,Operational from 2029; within 8 non-diagonal steps of airport
+Interceptor drones (55),See drone deployment CSV,2029,Cash,1100,0,N/A,One per region; 30% protection; no duplicate aerial coverage
+Tank company 1,F10:G11,2027,Instalments (+10%),300,20,2027-2031,2x2 coverage; all cells non-mountainous and non-river
+Tank company 2,H14:I15,2028,Cash,300,20,2028-2031,2x2 coverage; all cells non-mountainous and non-river
+Tank company 3,W6:X7,2028,Cash,300,20,2028-2031,2x2 coverage; all cells non-mountainous and non-river
+Tank company 4,P11:Q12,2028,Instalments (+10%),300,20,2028-2031,2x2 coverage; all cells non-mountainous and non-river
+Tank company 5,Q6:R7,2029,Cash,300,20,2029-2031,2x2 coverage; all cells non-mountainous and non-river
+Tank company 6,L3:M4,2029,Instalments (+10%),300,20,2029-2031,2x2 coverage; all cells non-mountainous and non-river
+Radar network 1,M2:S8,2028,Cash,300,50,2028-2031,7x7; centre is mountainous; +10 percentage points aerial effectiveness in range
+Radar network 2,E10:K16,2029,Cash,300,50,2029-2031,7x7; centre is mountainous; +10 percentage points aerial effectiveness in range
+Diplomacy initiative,National / regional,2028,Annual programme,1000,0,2028,Reduces that year's original war probability by 15%
+Diplomacy initiative,National / regional,2030,Annual programme,1000,0,2030,Reduces that year's original war probability by 15%
+Diplomacy initiative,National / regional,2031,Annual programme,1000,0,2031,Reduces that year's original war probability by 15%

@@ -1,0 +1,28 @@
+{
+  "atlas": "user-authorised Atlas v5",
+  "records": 512,
+  "inside_partial": 333,
+  "conditional_exposure_given_war_M": 74875.0,
+  "radar_site_reselected": "H13",
+  "radar_site_score_exposure_M": 17835.0,
+  "drones_selected": 55,
+  "pooled_baseline_EL_M": 79367.5,
+  "pooled_portfolio_spend_M": 10970.0,
+  "pooled_portfolio_EL_M": 44218.9,
+  "pooled_portfolio_total_cost_M": 55188.9,
+  "tests_passed": "24/24",
+  "annual_spend_M": [
+    2486.0,
+    1796.0,
+    2696.0,
+    1996.0,
+    1996.0
+  ],
+  "healthcare_redirection_M": [
+    986.0,
+    296.0,
+    1000.0,
+    496.0,
+    496.0
+  ]
+}

@@ -1,0 +1,10 @@
+forecast,baseline_expected_loss_M,portfolio_spend_M,portfolio_expected_loss_M,portfolio_total_cost_M,loss_avoided_M,max_annual_spend_M
+Defence Industry Executive,187187.5,10970.0,106421.76,117391.76,80765.74,2696.0
+Intelligence Director,83111.25,10970.0,41449.5,52419.5,41661.75,2696.0
+Minister of Finance,47171.25,10970.0,26723.43,37693.43,20447.82,2696.0
+The General,66638.75,10970.0,38940.11,49910.11,27698.64,2696.0
+The Public,12728.75,10970.0,7559.68,18529.68,5169.07,2696.0
+Pooled mean (equal weights),79367.5,10970.0,44218.9,55188.9,35148.6,2696.0
+Median of five,53161.25,10970.0,29638.95,40608.95,23522.3,2696.0
+Low envelope (min),12728.75,10970.0,7559.68,18529.68,5169.07,2696.0
+High envelope (max),187187.5,10970.0,106421.76,117391.76,80765.74,2696.0

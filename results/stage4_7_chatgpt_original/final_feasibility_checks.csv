@@ -1,0 +1,25 @@
+check,passed,detail
+512 unique Atlas cells,True,512
+333 Inside/Partial regions,True,333
+Model rule tests,True,24/24
+Exactly 55 drones,True,55
+Drones operational only after 2-year factory lead,True,Factory 2027; drones from 2029
+Factory site two adjacent in-country non-mountainous/non-river cells,True,"['S3', 'S4']"
+Factory within 8 non-diagonal steps of airport,True,Factory site S3:S4 is one Manhattan step from existing airport T3
+Fighter runway within central 4x4 of 10x10 coverage,True,Q3:Z12; Capital Airport runway U9:W9
+Two radar networks sited on mountain cells,True,Radar centres P5 and H13
+Radar windows do not overlap,True,7x7 radar coverage windows are disjoint
+Tank coverage excludes mountains and rivers,True,All six 2x2 placements eligible
+No duplicate aerial protection overlap,True,Fighter and drones do not overlap; no repeated aerial coverage
+No duplicate tank coverage overlap,True,Six tank coverage windows are disjoint
+"Annual spend <= $2,500M",True,"[2486.0, 2478.5, 2478.5, 1778.5, 1778.5]"
+"Annual healthcare redirection <= $1,000M",True,"[986.0, 978.5, 978.5, 278.5, 278.5]"
+No unfunded gap with allowed healthcare redirect,True,"[0, 0, 0, 0, 0]"
+Five-year cash schedule reconciles to total,True,11000.0 vs 11000.0
+Annual spend equals itemised schedule,True,11000.0M
+Pooled expected loss equals average stakeholder EL,True,Linearity of expected loss; equal-weight pooled path
+Risk-adjusted total below do-nothing pooled baseline,True,54988.5 vs 79367.5
+H12 no longer used; radar centre moved to H13,True,Second radar 7x7 E10:K16 centred H13; H12 invalid under v5
+Diplomacy years match selected set,True,"[2028, 2030, 2031]"
+No WMP selected,True,Excluded by constrained greedy search
+Oil revenue excluded from base funding,True,Sensitivity only; base assumes rejection

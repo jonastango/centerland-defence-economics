@@ -1,0 +1,494 @@
+{
+  "status": "Complete analytical recommendation through Stage 7; heuristic, not proven global optimum",
+  "atlas": "user-authorised v5 working release",
+  "regions": 512,
+  "inside_partial": 333,
+  "conditional_exposure_given_war_M": 74875.0,
+  "pooled_baseline_EL_M": 79367.5,
+  "pooled_portfolio_EL_M": 43988.54749,
+  "portfolio_spend_M": 11000.0,
+  "portfolio_total_risk_adjusted_cost_M": 54988.54749,
+  "saving_vs_do_nothing_M": 24378.952510000003,
+  "saving_pct": 30.716543308029106,
+  "annual_spend_M": [
+    2486.0,
+    2478.5,
+    2478.5,
+    1778.5,
+    1778.5
+  ],
+  "annual_healthcare_redirection_M": [
+    986.0,
+    978.5,
+    978.5,
+    278.5,
+    278.5
+  ],
+  "total_healthcare_redirection_M": 3500.0,
+  "portfolio_items": [
+    {
+      "item": "Fighter squadron",
+      "location": "Q3:Z12; Capital Airport (U9:W9 runway inside central 4x4)",
+      "purchase_year": 2027,
+      "financing": "Cash",
+      "purchase_cost_M": 1500,
+      "operating_cost_M_per_year": 300,
+      "operating_years": "2027-2031",
+      "notes": "50% damage-probability reduction; coverage 10x10"
+    },
+    {
+      "item": "Drone factory",
+      "location": "T3:T4 (two adjacent eligible regions)",
+      "purchase_year": 2027,
+      "financing": "Cash",
+      "purchase_cost_M": 600,
+      "operating_cost_M_per_year": 0,
+      "operating_years": "N/A",
+      "notes": "Operational from 2029; within 8 non-diagonal steps of airport"
+    },
+    {
+      "item": "Interceptor drones (55)",
+      "location": "See drone deployment CSV",
+      "purchase_year": 2029,
+      "financing": "Cash",
+      "purchase_cost_M": 1100,
+      "operating_cost_M_per_year": 0,
+      "operating_years": "N/A",
+      "notes": "One per region; 30% protection; no duplicate aerial coverage"
+    },
+    {
+      "item": "Tank company 1",
+      "location": "F10:G11",
+      "purchase_year": 2027,
+      "financing": "Instalments (+10%)",
+      "purchase_cost_M": 300,
+      "operating_cost_M_per_year": 20,
+      "operating_years": "2027-2031",
+      "notes": "2x2 coverage; all cells non-mountainous and non-river"
+    },
+    {
+      "item": "Tank company 2",
+      "location": "H14:I15",
+      "purchase_year": 2028,
+      "financing": "Cash",
+      "purchase_cost_M": 300,
+      "operating_cost_M_per_year": 20,
+      "operating_years": "2028-2031",
+      "notes": "2x2 coverage; all cells non-mountainous and non-river"
+    },
+    {
+      "item": "Tank company 3",
+      "location": "W6:X7",
+      "purchase_year": 2028,
+      "financing": "Cash",
+      "purchase_cost_M": 300,
+      "operating_cost_M_per_year": 20,
+      "operating_years": "2028-2031",
+      "notes": "2x2 coverage; all cells non-mountainous and non-river"
+    },
+    {
+      "item": "Tank company 4",
+      "location": "P11:Q12",
+      "purchase_year": 2028,
+      "financing": "Instalments (+10%)",
+      "purchase_cost_M": 300,
+      "operating_cost_M_per_year": 20,
+      "operating_years": "2028-2031",
+      "notes": "2x2 coverage; all cells non-mountainous and non-river"
+    },
+    {
+      "item": "Tank company 5",
+      "location": "Q6:R7",
+      "purchase_year": 2029,
+      "financing": "Cash",
+      "purchase_cost_M": 300,
+      "operating_cost_M_per_year": 20,
+      "operating_years": "2029-2031",
+      "notes": "2x2 coverage; all cells non-mountainous and non-river"
+    },
+    {
+      "item": "Tank company 6",
+      "location": "L3:M4",
+      "purchase_year": 2029,
+      "financing": "Instalments (+10%)",
+      "purchase_cost_M": 300,
+      "operating_cost_M_per_year": 20,
+      "operating_years": "2029-2031",
+      "notes": "2x2 coverage; all cells non-mountainous and non-river"
+    },
+    {
+      "item": "Radar network 1",
+      "location": "M2:S8",
+      "purchase_year": 2028,
+      "financing": "Cash",
+      "purchase_cost_M": 300,
+      "operating_cost_M_per_year": 50,
+      "operating_years": "2028-2031",
+      "notes": "7x7; centre is mountainous; +10 percentage points aerial effectiveness in range"
+    },
+    {
+      "item": "Radar network 2",
+      "location": "E10:K16",
+      "purchase_year": 2029,
+      "financing": "Cash",
+      "purchase_cost_M": 300,
+      "operating_cost_M_per_year": 50,
+      "operating_years": "2029-2031",
+      "notes": "7x7; centre is mountainous; +10 percentage points aerial effectiveness in range"
+    },
+    {
+      "item": "Diplomacy initiative",
+      "location": "National / regional",
+      "purchase_year": 2028,
+      "financing": "Annual programme",
+      "purchase_cost_M": 1000,
+      "operating_cost_M_per_year": 0,
+      "operating_years": "2028",
+      "notes": "Reduces that year's original war probability by 15%"
+    },
+    {
+      "item": "Diplomacy initiative",
+      "location": "National / regional",
+      "purchase_year": 2030,
+      "financing": "Annual programme",
+      "purchase_cost_M": 1000,
+      "operating_cost_M_per_year": 0,
+      "operating_years": "2030",
+      "notes": "Reduces that year's original war probability by 15%"
+    },
+    {
+      "item": "Diplomacy initiative",
+      "location": "National / regional",
+      "purchase_year": 2031,
+      "financing": "Annual programme",
+      "purchase_cost_M": 1000,
+      "operating_cost_M_per_year": 0,
+      "operating_years": "2031",
+      "notes": "Reduces that year's original war probability by 15%"
+    }
+  ],
+  "diplomacy_years": [
+    2028,
+    2030,
+    2031
+  ],
+  "radar_centres": [
+    "P5",
+    "H13"
+  ],
+  "factory_site": [
+    "S3",
+    "S4"
+  ],
+  "drone_count": 55,
+  "checks_passed": 24,
+  "checks_total": 24,
+  "checks": [
+    {
+      "check": "512 unique Atlas cells",
+      "passed": true,
+      "detail": "512"
+    },
+    {
+      "check": "333 Inside/Partial regions",
+      "passed": true,
+      "detail": "333"
+    },
+    {
+      "check": "Model rule tests",
+      "passed": true,
+      "detail": "24/24"
+    },
+    {
+      "check": "Exactly 55 drones",
+      "passed": true,
+      "detail": "55"
+    },
+    {
+      "check": "Drones operational only after 2-year factory lead",
+      "passed": true,
+      "detail": "Factory 2027; drones from 2029"
+    },
+    {
+      "check": "Factory site two adjacent in-country non-mountainous/non-river cells",
+      "passed": true,
+      "detail": "['S3', 'S4']"
+    },
+    {
+      "check": "Factory within 8 non-diagonal steps of airport",
+      "passed": true,
+      "detail": "Factory site S3:S4 is one Manhattan step from existing airport T3"
+    },
+    {
+      "check": "Fighter runway within central 4x4 of 10x10 coverage",
+      "passed": true,
+      "detail": "Q3:Z12; Capital Airport runway U9:W9"
+    },
+    {
+      "check": "Two radar networks sited on mountain cells",
+      "passed": true,
+      "detail": "Radar centres P5 and H13"
+    },
+    {
+      "check": "Radar windows do not overlap",
+      "passed": true,
+      "detail": "7x7 radar coverage windows are disjoint"
+    },
+    {
+      "check": "Tank coverage excludes mountains and rivers",
+      "passed": true,
+      "detail": "All six 2x2 placements eligible"
+    },
+    {
+      "check": "No duplicate aerial protection overlap",
+      "passed": true,
+      "detail": "Fighter and drones do not overlap; no repeated aerial coverage"
+    },
+    {
+      "check": "No duplicate tank coverage overlap",
+      "passed": true,
+      "detail": "Six tank coverage windows are disjoint"
+    },
+    {
+      "check": "Annual spend <= $2,500M",
+      "passed": true,
+      "detail": "[2486.0, 2478.5, 2478.5, 1778.5, 1778.5]"
+    },
+    {
+      "check": "Annual healthcare redirection <= $1,000M",
+      "passed": true,
+      "detail": "[986.0, 978.5, 978.5, 278.5, 278.5]"
+    },
+    {
+      "check": "No unfunded gap with allowed healthcare redirect",
+      "passed": true,
+      "detail": "[0, 0, 0, 0, 0]"
+    },
+    {
+      "check": "Five-year cash schedule reconciles to total",
+      "passed": true,
+      "detail": "11000.0 vs 11000.0"
+    },
+    {
+      "check": "Annual spend equals itemised schedule",
+      "passed": true,
+      "detail": "11000.0M"
+    },
+    {
+      "check": "Pooled expected loss equals average stakeholder EL",
+      "passed": true,
+      "detail": "Linearity of expected loss; equal-weight pooled path"
+    },
+    {
+      "check": "Risk-adjusted total below do-nothing pooled baseline",
+      "passed": true,
+      "detail": "54988.5 vs 79367.5"
+    },
+    {
+      "check": "H12 no longer used; radar centre moved to H13",
+      "passed": true,
+      "detail": "Second radar 7x7 E10:K16 centred H13; H12 invalid under v5"
+    },
+    {
+      "check": "Diplomacy years match selected set",
+      "passed": true,
+      "detail": "[2028, 2030, 2031]"
+    },
+    {
+      "check": "No WMP selected",
+      "passed": true,
+      "detail": "Excluded by constrained greedy search"
+    },
+    {
+      "check": "Oil revenue excluded from base funding",
+      "passed": true,
+      "detail": "Sensitivity only; base assumes rejection"
+    }
+  ],
+  "greedy_steps": [
+    {
+      "step": 1,
+      "measure": "Fighter squadron Q3:Z12 (Capital Airport)",
+      "start_year": 2027,
+      "financing": "cash",
+      "total_cost_after": 65251.2,
+      "cid": "FJQ3:Z12",
+      "fin": false
+    },
+    {
+      "step": 2,
+      "measure": "Drone factory (+ drones on best regions from operational year) \u2014 55 drones",
+      "start_year": 2027,
+      "financing": "cash",
+      "total_cost_after": 59957.5,
+      "cid": "FACTORY",
+      "fin": false
+    },
+    {
+      "step": 3,
+      "measure": "Tank company F10:G11",
+      "start_year": 2027,
+      "financing": "instalments",
+      "total_cost_after": 58653.5,
+      "cid": "TKF10:G11",
+      "fin": true
+    },
+    {
+      "step": 4,
+      "measure": "Tank company H14:I15",
+      "start_year": 2028,
+      "financing": "cash",
+      "total_cost_after": 57757.8,
+      "cid": "TKH14:I15",
+      "fin": false
+    },
+    {
+      "step": 5,
+      "measure": "Diplomacy 2028",
+      "start_year": 2028,
+      "financing": "annual",
+      "total_cost_after": 57032.3,
+      "cid": "DIP2028",
+      "fin": false
+    },
+    {
+      "step": 6,
+      "measure": "Radar M2:S8 (mountain site P5)",
+      "start_year": 2028,
+      "financing": "cash",
+      "total_cost_after": 56472.8,
+      "cid": "RDM2:S8",
+      "fin": false
+    },
+    {
+      "step": 7,
+      "measure": "Tank company W6:X7",
+      "start_year": 2028,
+      "financing": "cash",
+      "total_cost_after": 56109.4,
+      "cid": "TKW6:X7",
+      "fin": false
+    },
+    {
+      "step": 8,
+      "measure": "Diplomacy 2030",
+      "start_year": 2030,
+      "financing": "annual",
+      "total_cost_after": 55798.0,
+      "cid": "DIP2030",
+      "fin": false
+    },
+    {
+      "step": 9,
+      "measure": "Radar E10:K16 (mountain site H13)",
+      "start_year": 2029,
+      "financing": "cash",
+      "total_cost_after": 55524.4,
+      "cid": "RDE10:K16",
+      "fin": false
+    },
+    {
+      "step": 10,
+      "measure": "Diplomacy 2031",
+      "start_year": 2031,
+      "financing": "annual",
+      "total_cost_after": 55287.6,
+      "cid": "DIP2031",
+      "fin": false
+    },
+    {
+      "step": 11,
+      "measure": "Tank company P11:Q12",
+      "start_year": 2028,
+      "financing": "instalments",
+      "total_cost_after": 55078.7,
+      "cid": "TKP11:Q12",
+      "fin": true
+    },
+    {
+      "step": 12,
+      "measure": "Tank company Q6:R7",
+      "start_year": 2029,
+      "financing": "cash",
+      "total_cost_after": 54999.7,
+      "cid": "TKQ6:R7",
+      "fin": false
+    },
+    {
+      "step": 13,
+      "measure": "Tank company L3:M4",
+      "start_year": 2029,
+      "financing": "instalments",
+      "total_cost_after": 54988.5,
+      "cid": "TKL3:M4",
+      "fin": true
+    }
+  ],
+  "path_specific_benchmarks": [
+    [
+      "Defence Industry Executive",
+      12020.0,
+      110704.325175,
+      122724.325175,
+      [
+        2400,
+        2400,
+        2500,
+        2400,
+        2320
+      ]
+    ],
+    [
+      "Intelligence Director",
+      11120.0,
+      40959.6171125,
+      52079.6171125,
+      [
+        2486,
+        2336,
+        2486,
+        2206,
+        1606
+      ]
+    ],
+    [
+      "Minister of Finance",
+      7030.0,
+      29440.975,
+      36470.975,
+      [
+        2486,
+        2296,
+        1256,
+        496,
+        496
+      ]
+    ],
+    [
+      "The General",
+      8170.0,
+      40948.2905,
+      49118.2905,
+      [
+        2486,
+        2458.5,
+        2008.5,
+        608.5,
+        608.5
+      ]
+    ],
+    [
+      "The Public",
+      650.0,
+      12005.23,
+      12655.23,
+      [
+        450,
+        50,
+        50,
+        50,
+        50
+      ]
+    ]
+  ]
+}
