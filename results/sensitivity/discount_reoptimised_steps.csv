@@ -1,0 +1,39 @@
+discount_rate,step,measure,cid,start_year,financing,total_cost_after_pv_M
+0.0,1,Fighter squadron Q3:Z12 (Capital Airport),FJQ3:Z12,2027,cash,65251.2
+0.0,2,Drone factory (+ drones on best regions from operational year) — 55 drones,FACTORY,2027,cash,59957.5
+0.0,3,Tank company F10:G11,TKF10:G11,2027,instalments,58653.5
+0.0,4,Tank company H14:I15,TKH14:I15,2028,cash,57757.8
+0.0,5,Diplomacy 2028,DIP2028,2028,annual,57032.3
+0.0,6,Radar M2:S8 (mountain site P5),RDM2:S8,2028,cash,56472.8
+0.0,7,Tank company W6:X7,TKW6:X7,2028,cash,56109.4
+0.0,8,Diplomacy 2030,DIP2030,2030,annual,55798.0
+0.0,9,Radar E10:K16 (mountain site H13),RDE10:K16,2029,cash,55524.4
+0.0,10,Diplomacy 2031,DIP2031,2031,annual,55287.6
+0.0,11,Tank company P11:Q12,TKP11:Q12,2028,instalments,55078.7
+0.0,12,Tank company Q6:R7,TKQ6:R7,2029,cash,54999.7
+0.0,13,Tank company L3:M4,TKL3:M4,2029,instalments,54988.5
+0.035,1,Fighter squadron Q3:Z12 (Capital Airport),FJQ3:Z12,2027,cash,61180.7
+0.035,2,Drone factory (+ drones on best regions from operational year) — 55 drones,FACTORY,2027,cash,56490.3
+0.035,3,Tank company F10:G11,TKF10:G11,2027,instalments,55256.6
+0.035,4,Tank company H14:I15,TKH14:I15,2028,cash,54441.6
+0.035,5,Diplomacy 2028,DIP2028,2028,annual,53740.6
+0.035,6,Radar M2:S8 (mountain site P5),RDM2:S8,2028,cash,53246.3
+0.035,7,Tank company W6:X7,TKW6:X7,2028,cash,52927.8
+0.035,8,Diplomacy 2030,DIP2030,2030,annual,52646.9
+0.035,9,Radar E10:K16 (mountain site H13),RDE10:K16,2029,cash,52408.6
+0.035,10,Tank company P11:Q12,TKP11:Q12,2028,instalments,52193.8
+0.035,11,Diplomacy 2031,DIP2031,2031,annual,52008.0
+0.035,12,Tank company Q6:R7,TKQ6:R7,2029,cash,51944.8
+0.035,13,Tank company L3:M4,TKL3:M4,2029,instalments,51933.7
+0.07,1,Fighter squadron Q3:Z12 (Capital Airport),FJQ3:Z12,2027,instalments,57565.8
+0.07,2,Drone factory (+ drones on best regions from operational year) — 55 drones,FACTORY,2027,instalments,53375.6
+0.07,3,Tank company F10:G11,TKF10:G11,2027,instalments,52203.7
+0.07,4,Tank company H14:I15,TKH14:I15,2027,instalments,51049.3
+0.07,5,Diplomacy 2027,DIP2027,2027,annual,50208.7
+0.07,6,Diplomacy 2028,DIP2028,2028,annual,49530.6
+0.07,7,Radar M2:S8 (mountain site P5),RDM2:S8,2027,instalments,48969.2
+0.07,8,AD battery E10:G12,ADE10:G12,2027,instalments,48436.3
+0.07,9,Tank company W6:X7,TKW6:X7,2027,instalments,48009.6
+0.07,10,Tank company L3:M4,TKL3:M4,2027,instalments,47632.8
+0.07,11,Diplomacy 2030,DIP2030,2030,annual,47411.8
+0.07,12,Diplomacy 2031,DIP2031,2031,annual,47233.5

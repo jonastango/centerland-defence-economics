@@ -1,0 +1,25 @@
+parameter,label,case_value,domain_low,domain_high,saving_at_domain_low_M,saving_at_domain_high_M,breakeven_value,breakeven_relative_to_case
+eff_ad,AD battery reduction (0.40),0.4,0.0,1.0,24378.952510000003,24378.952510000003,,
+eff_fighter,Fighter reduction (0.50),0.5,0.0,1.0,10231.962434999994,38525.942585,,
+eff_drone,Drone reduction (0.30),0.3,0.0,1.0,19024.516990000004,36872.635389999996,,
+radar_bonus,Radar bonus (+0.10),0.1,0.0,1.0,22859.357644999996,38055.306295,,
+tank_reduction,"Tank reduction (0.35, i.e. x0.65)",0.35,0.0,1.0,19737.807399999998,32998.221999999994,,
+hardening_reduction,Hardening reduction (0.50),0.5,0.0,1.0,24378.952510000003,24378.952510000003,,
+diplomacy_reduction,"Diplomacy reduction (0.15, i.e. x0.85)",0.15,0.0,1.0,20371.392099999997,47088.461500000005,,
+wmp_multiplier,WMP reductions (5/10/15%) multiplier,1.0,0.0,10.0,24378.952510000003,24378.952510000003,,
+q_very_low,Damage prob. very low zone (0.10),0.1,0.0,1.0,24228.93570999999,25729.103709999996,,
+q_low,Damage prob. low zone (0.15),0.15,0.0,1.0,23645.89594000001,28532.939739999994,,
+q_medium,Damage prob. medium zone (0.25),0.25,0.0,1.0,23517.676510000005,26962.780510000004,,
+q_high,Damage prob. high zone (0.40),0.4,0.0,1.0,7533.5821300000025,49647.008079999985,,
+q_very_high,Damage prob. very high zone (0.80),0.8,0.0,1.0,7589.719750000004,28576.26069999999,,
+v_mountain_50,Value tier mountain ($50M),1.0,0.0,10.0,24349.846510000003,24640.906510000015,,
+v_forest_100,Value tier forest ($100M),1.0,0.0,10.0,24159.388759999994,26355.02626,,
+v_rural_200,Value tier rural ($200M),1.0,0.0,10.0,21929.305530000005,46425.775330000004,,
+v_airport_1200,"Value tier airport ($1,200M)",1.0,0.0,10.0,22996.072510000005,36824.872510000016,,
+v_city_reservoir_1600,"Value tier city/reservoir ($1,600M)",1.0,0.0,10.0,19968.409790000005,64073.83698999998,,
+v_bridge_2100,"Value tier bridge ($2,100M)",1.0,0.0,10.0,21955.409710000007,46190.83771000001,,
+v_industrial_2300,"Value tier industrial ($2,300M)",1.0,0.0,10.0,8208.20865,169915.64724999998,,
+v_capital_3300,"Value tier capital ($3,300M)",1.0,0.0,10.0,16086.026110000006,99015.29011,,
+value_scale,All region values (scale),1.0,0.0,10.0,-11000.0,342789.5251000001,0.31091932404982325,0.31091932404982325
+cost_scale,All costs (scale),1.0,0.0,10.0,35378.95251,-74621.04749,3.21626841,3.21626841
+war_scale,War probability path (scale),1.0,0.0,10.0,-11000.0,157335.93875000003,0.3109193240498232,0.3109193240498232
