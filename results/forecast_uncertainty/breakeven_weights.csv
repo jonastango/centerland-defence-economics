@@ -1,0 +1,7 @@
+high_risk_side,saving_if_high_side_right_M,saving_if_Public_right_M,min_weight_on_high_side
+Executive,70253.88,-5807.63,0.0764
+Intelligence,31026.49,-5807.63,0.1577
+Finance,9575.74,-5807.63,0.3775
+General,16846.27,-5807.63,0.2564
+"Other four, equal split",31925.6,-5807.63,0.1539
+"{Executive, Intelligence} vs {Finance, General, Public}, equal within",50640.19,6871.46,0.0

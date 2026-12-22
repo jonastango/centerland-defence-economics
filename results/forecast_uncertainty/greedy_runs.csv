@@ -1,0 +1,46 @@
+run,seconds,spend_total_M,n_measures,n_drones
+Recommended (greedy on pooled),12.99,11000.0,13,55
+Greedy on Executive,8.29,12020.0,9,55
+Greedy on Intelligence,29.4,11120.0,14,80
+Greedy on Finance,8.69,7030.0,9,38
+Greedy on General,14.76,8170.0,9,55
+Greedy on Public,1.25,650.0,1,0
+Greedy on Median of five,22.48,8230.0,11,55
+Greedy on Low envelope (min),1.21,650.0,1,0
+Greedy on High envelope (max),18.43,12020.0,9,55
+Greedy on w~Dir(1) #1,20.0,7440.0,10,38
+Greedy on w~Dir(1) #2,16.65,11000.0,6,55
+Greedy on w~Dir(1) #3,13.39,11000.0,6,55
+Greedy on w~Dir(1) #4,17.24,8170.0,9,55
+Greedy on w~Dir(1) #5,8.75,11000.0,6,55
+Greedy on w~Dir(1) #6,8.78,11000.0,6,55
+Greedy on w~Dir(1) #7,10.7,11000.0,6,55
+Greedy on w~Dir(1) #8,29.39,11000.0,13,55
+Greedy on w~Dir(1) #9,13.56,11000.0,6,55
+Greedy on w~Dir(1) #10,23.83,11000.0,13,55
+Greedy on w~Dir(1) #11,12.06,10900.0,8,55
+Greedy on w~Dir(1) #12,10.69,6650.0,8,38
+Greedy on w~Dir(1) #13,33.46,10610.0,12,55
+Greedy on w~Dir(1) #14,29.58,10900.0,8,55
+Greedy on w~Dir(1) #15,19.67,11000.0,6,55
+Greedy on w~Dir(1) #16,18.63,11000.0,6,55
+Greedy on w~Dir(1) #17,13.04,6650.0,8,38
+Greedy on w~Dir(1) #18,15.43,8380.0,9,38
+Greedy on w~Dir(1) #19,18.95,7380.0,8,38
+Greedy on w~Dir(1) #20,20.98,11000.0,6,55
+Greedy on w~Dir(1) #21,25.65,10610.0,12,55
+Greedy on w~Dir(1) #22,19.79,9310.0,12,55
+Greedy on w~Dir(1) #23,8.34,9610.0,11,55
+Greedy on w~Dir(1) #24,10.9,10610.0,12,55
+Greedy on w~Dir(0.5) #1,14.3,11350.0,7,55
+Greedy on w~Dir(0.5) #2,19.89,8380.0,9,38
+Greedy on w~Dir(0.5) #3,22.25,7380.0,8,38
+Greedy on w~Dir(0.5) #4,35.0,10610.0,12,55
+Greedy on w~Dir(0.5) #5,15.37,11000.0,6,55
+Greedy on w~Dir(0.5) #6,3.91,4080.0,3,0
+Greedy on w~Dir(0.5) #7,9.45,5170.0,4,38
+Greedy on w~Dir(0.5) #8,26.97,8530.0,10,55
+Greedy on w~Dir(0.5) #9,18.63,7030.0,9,38
+Greedy on w~Dir(0.5) #10,27.21,8170.0,9,55
+Greedy on w~Dir(0.5) #11,46.37,11000.0,13,55
+Greedy on w~Dir(0.5) #12,36.77,10610.0,12,55
