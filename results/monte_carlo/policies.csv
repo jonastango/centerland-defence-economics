@@ -1,0 +1,6 @@
+policy,spend_M,annual_spend_M,fighter,ad_battery,drones,drone_factory,tank,radar,hardening,wmp,diplomacy_years
+Do nothing,0.0,"[0.0, 0.0, 0.0, 0.0, 0.0]",0,0,0,False,0,0,0,False,[]
+Recommended (pooled greedy),11000.0,"[2486.0, 2478.5, 2478.5, 1778.5, 1778.5]",1,0,55,True,6,2,0,False,"[2028, 2030, 2031]"
+Greedy for Defence Industry Executive,12020.0,"[2400.0, 2400.0, 2500.0, 2400.0, 2320.0]",1,0,55,True,1,2,0,True,"[2028, 2030, 2031]"
+Greedy for The General,8170.0,"[2486.0, 2458.5, 2008.5, 608.5, 608.5]",1,0,55,True,3,2,1,False,[2028]
+Greedy for The Public,650.0,"[450.0, 50.0, 50.0, 50.0, 50.0]",0,1,0,False,0,0,0,False,[]

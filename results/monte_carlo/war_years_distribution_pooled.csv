@@ -1,0 +1,31 @@
+policy,war_years,probability
+Do nothing,0,0.303734
+Do nothing,1,0.40882
+Do nothing,2,0.219951
+Do nothing,3,0.059127
+Do nothing,4,0.007942
+Do nothing,5,0.000426
+Recommended (pooled greedy),0,0.340442
+Recommended (pooled greedy),1,0.410261
+Recommended (pooled greedy),2,0.196627
+Recommended (pooled greedy),3,0.046855
+Recommended (pooled greedy),4,0.005553
+Recommended (pooled greedy),5,0.000262
+Greedy for Defence Industry Executive,0,0.340442
+Greedy for Defence Industry Executive,1,0.410261
+Greedy for Defence Industry Executive,2,0.196627
+Greedy for Defence Industry Executive,3,0.046855
+Greedy for Defence Industry Executive,4,0.005553
+Greedy for Defence Industry Executive,5,0.000262
+Greedy for The General,0,0.315845
+Greedy for The General,1,0.409791
+Greedy for The General,2,0.212162
+Greedy for The General,3,0.054785
+Greedy for The General,4,0.007055
+Greedy for The General,5,0.000362
+Greedy for The Public,0,0.303734
+Greedy for The Public,1,0.40882
+Greedy for The Public,2,0.219951
+Greedy for The Public,3,0.059127
+Greedy for The Public,4,0.007942
+Greedy for The Public,5,0.000426
