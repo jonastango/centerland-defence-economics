@@ -1,52 +1,68 @@
 # Centerland: computational economics of a national defence budget
 
-A five-year (2027–2031) defence-investment model for **Centerland**, the fictional country in the final-round case of the **Economics World Cup 2026**. The objective is to choose the portfolio of protective measures that minimises **total risk-adjusted expected economic cost** (spending plus expected war damage) under a $2,500M annual budget cap.
+A five-year (2027–2031) defence-investment model for **Centerland**, the fictional country in the final-round case of the **Economics World Cup 2026**. The task: choose the portfolio of protective measures that minimises **total risk-adjusted expected economic cost** (spending plus expected war damage) under a $2,500M annual budget cap.
 
-> **Status (22 Dec 2026): analysis complete and independently audited.** The full analysis reproduces from the atlas with one command (`python run.py`): 18/18 checks pass. Earlier v3-based results are kept in `results/stage4_v3_superseded/` as an audit trail only.
+> **Status (22 Dec 2026): technical analysis complete.** `python run.py` reproduces the headline result from the raw data (19/19 checks), and **248 automated tests** run on every change (GitHub Actions).
 >
 > This project was **not** submitted to the competition: the submission deadline was missed. It is published as an independent technical case study.
 
 ---
 
-## What is in here
+## Result in one paragraph
 
-| Stage | What it does | Status |
+The **proven-optimal portfolio** (mixed-integer linear programming, optimality gap 0) costs **$51,207.7M** over five years: **$12,450M** of spend plus **$38,757.7M** of expected war loss. That is **35.5% below doing nothing** ($79,367.5M) and **6.9% below** the portfolio found by the original greedy heuristic ($54,988.6M). It buys a fighter squadron, six air-defence batteries, seven tank companies, two radar networks and hardening of three high-value regions, all in 2027 and all on instalments. It also has the **lowest worst-case cost (CVaR95)** of every portfolio tested, under every stakeholder forecast. Its weaknesses are stated openly: it is the wrong choice if war is very unlikely (The Public's forecast), and it redirects 99% of the available healthcare money.
+
+## Headline numbers
+
+| Quantity | Value | Where it comes from |
 |---|---|---|
-| 1–2 | Case extraction: 25 stakeholder war forecasts, 10 procurement items, every case rule | Complete |
-| 3 | **512-region Regional Atlas** built from the case maps by image analysis, independently re-verified, then adjudicated by the project owner | **Complete: v5 authoritative** |
-| 4 | Expected-loss engine, budget-constrained optimiser, break-evens, five-forecast robustness and regret | **Complete on v5, audited** |
-| 5–7 | Strategy decision, portfolio justification, fiscal plan | **Complete on v5, audited** |
-| 8 | Independent technical audit: 34/34 checks, 3 issues found and fixed | **Complete** |
+| Regions / in-country regions | 512 / 333 | Atlas v5 (`data/atlas/`) |
+| Conditional exposure given war (Σ V·h) | $74,875M | Atlas v5, recomputed engine-free in `run.py` |
+| Do nothing: 5-year expected loss (pooled forecast) | $79,367.5M | `run.py` |
+| **Recommended (MILP optimum): spend + expected loss** | **$12,450M + $38,757.7M = $51,207.7M** | `run.py`, `results/milp/` |
+| Greedy benchmark (original method) | $54,988.6M | `run.py` |
+| Saving vs doing nothing | **$28,159.8M (35.5%)** | `run.py` |
+| Annual spend (cap $2,500M) | $2,490M every year | `results/stage4_7_v5/fiscal_plan.csv` |
 
 ## The core model
 
 For each year *t*, stakeholder forecast *s* and region *i*:
 
 ```
-Expected loss  =  Σ_t  p_war(s,t) · d_t · Σ_i  V_i · h_i · q_i,t
+Expected loss  =  Σ_t  p_war(s,t) · d_t · Σ_i  V_i · h_i · r_i,t
 Total cost     =  procurement + financing + operating costs  +  expected loss
 ```
 
-- `p_war`: annual war probability, from five separate stakeholder forecasts that are never silently averaged.
-- `V_i`: region value from the case table (Capital $3,300M … Mountain $50M; River $0).
-- `h_i`: conditional damage probability for the region's threat zone (Very Low 10% … Very High 80%).
-- `q_i,t`: residual damage factor after protective measures (stacking and timing rules from the case).
-- `d_t`: diplomacy factor (×0.85 in years it is funded).
+- `p_war`: annual war probability from five conflicting stakeholder forecasts.
+- `V_i`: region value from the case table.
+- `h_i`: conditional damage probability for the region's threat zone (10–80%).
+- `r_i,t`: residual damage after protection. The strongest aerial system counts (not additive); radar adds 10 points; tanks multiply by 0.65; hardening halves the damage.
+- `d_t`: 0.85 in years diplomacy is funded.
 
-Annual war probability and regional damage probability are kept as two separate levels throughout, as the case requires.
+War probability and regional damage probability are kept as separate levels throughout.
 
-## Headline numbers (atlas v5)
+## Analysis
 
-| Quantity | Value | Source |
-|---|---|---|
-| Regions in grid | 512 (32 × 16) | case maps |
-| In-country regions (Inside or Partial) | 333 | atlas v5 |
-| Total economic value | **$168,750M** | atlas v5 |
-| Conditional exposure given war (Σ V·h) | **$74,875M** | atlas v5 |
-| Baseline 5-year expected loss (do nothing, pooled forecast) | **$79,367.5M** | `run.py` |
-| Selected portfolio: spend + expected loss | **$11,000M + $43,988.5M = $54,988.5M** | `run.py` |
-| Saving vs doing nothing | **$24,379.0M (30.7%)** | `run.py` |
-| Peak annual spend (cap $2,500M) | $2,486M | `run.py` |
+Each analysis has a plain-English maths explainer in `docs/maths/`.
+
+| Analysis | Question | Key result | Explainer |
+|---|---|---|---|
+| **Exact optimisation (MILP)** | Is the portfolio the best possible? | The greedy result was only a local optimum. The MILP proves $51,207.7M optimal (gap 0, 10,349 binaries) | [`milp.md`](docs/maths/milp.md) |
+| **Forecast uncertainty** | What if we don't know which stakeholder to believe? | Best in about **74.5%** of random stakeholder weightings. Worst-case regret is $6.0bn (if The Public is right). A minimax-regret MILP cuts that to about $5.0bn for $1.2bn more expected cost. Perfect information would be worth about **$1.8bn** | [`forecast_uncertainty.md`](docs/maths/forecast_uncertainty.md) |
+| **Monte Carlo risk** | How bad can it get, not just on average? | **CVaR95 $133bn**, against $155bn for the greedy portfolio and $244bn for doing nothing. The portfolio costs more than doing nothing only in worlds where war causes no damage (30%) | [`monte_carlo.md`](docs/maths/monte_carlo.md) |
+| **Sensitivity** | Which assumptions drive the answer? | The war forecast explains about **90%** of the variance (Sobol). The result holds at every discount rate, and fails only if war risk falls below 0.31× the pooled forecast, effectiveness falls below 0.28×, or costs rise 3.3× | [`sensitivity.md`](docs/maths/sensitivity.md) |
+| **Defence vs healthcare** | Is redirecting healthcare money worth it? | Each $1 redirected avoids **$1.50–$2.45** of expected war loss on every segment. Full redirection stays optimal unless $1 of healthcare is valued above about **$1.25–1.50** | [`healthcare_tradeoff.md`](docs/maths/healthcare_tradeoff.md) |
+| **Testing** | Does the code implement the case rules? | 248 tests: case-rule unit tests, data integrity, property-based tests, regression, CI | [`testing.md`](docs/maths/testing.md) |
+
+## Reproduce
+
+```bash
+pip install -r requirements.txt
+python run.py          # about 15 s: recomputes the headline figures from the atlas, 19 checks
+python -m pytest -q    # full test suite (about 3 min)
+```
+
+Each analysis has its own runner in `src/analysis/<name>/`. The MILP solves take minutes each; their saved solutions and solver logs are in `results/`.
 
 ## Atlas version history (nothing overwritten)
 
@@ -55,64 +71,43 @@ Annual war probability and regional damage probability are kept as two separate 
 | v2 | First calibrated machine-assisted pass | $74,980M |
 | v3 | Owner's shading clarification and 25 field observations reconciled | $74,970M |
 | v4 | Independent pixel-level re-verification: 15 corrections, 13 cells flagged unresolved | $74,910M |
-| **v5** | **Owner adjudicated all 13 unresolved cells** (see `data/atlas/adjudication/`) | **$74,875M** |
-
-## Reproduce everything
-
-```bash
-pip install -r requirements.txt
-python run.py          # about 10 s; recomputes every headline figure from the atlas and runs 18 checks
-python -m pytest       # same, as a test
-```
-
-Outputs go to `results/stage4_7_v5/`: summary, optimiser steps, robustness by forecast, fiscal plan, and checks.
-
-## The recommended portfolio (2027–2031)
-
-Fighter squadron, drone factory plus 55 interceptor drones, six tank companies, two radar networks and diplomacy in 2028, 2030 and 2031. Found by greedy search under the $2,500M annual cap, then confirmed as a local optimum by local search (no add, drop, swap or retiming move improves it). It is **not** a proven global optimum. Under the most optimistic forecast (The Public), it costs more than doing nothing. That trade-off is shown in `results/stage4_7_v5/robustness_by_forecast.csv`.
+| **v5** | **Owner adjudicated all 13 unresolved cells** | **$74,875M** |
 
 ## Repository layout
 
 ```
-data/case_inputs/        forecasts, procurement catalogue, case-rule audit
-data/atlas/              atlas_v5_512.csv (authoritative) + model input
-data/atlas/history/      v3, v4 (preserved unchanged)
-data/atlas/adjudication/ decision register, change logs, verification tables, unresolved-cell evidence
-src/atlas_pipeline/      map calibration, boundary, feature and land classification (Stage 3)
-src/atlas_verification/  independent re-verification: lattice fit, cross-map contour differencing, colour unmixing
-src/model/               expected-loss engine and optimiser (v5)
-src/model_v3_superseded/ the original Stage 4 scripts on atlas v3 (history; paths not maintained)
-data/model_inputs/       model inputs + original ewc26_model.py (unchanged, SHA-256 3da064f8…)
-run.py                   one-command reproduction
-tests/                   engine tests, Stage 3 and Stage 4 validators
-results/stage4_7_v5/     outputs of run.py
-results/stage4_7_chatgpt_original/  the 21 Dec package as delivered (unchanged)
-results/stage4_7_audit_corrections/ corrected files from the audit (factory site)
-docs/                    methodology, verification, AI-assisted workflow
+run.py                     one-command reproduction of the headline result
+data/atlas/                atlas v5 (authoritative), history v3/v4, adjudication evidence
+data/model_inputs/         model inputs + original ewc26_model.py (unchanged, SHA-256 3da064f8…)
+data/portfolios/           the recommended portfolio (MILP optimum) as plain rows
+src/atlas_pipeline/        map → data: grid calibration, boundary, land classification
+src/atlas_verification/    independent re-verification (lattice fit, contour differencing, colour unmixing)
+src/model/                 expected-loss engine + greedy/local-search optimiser
+src/portfolios/            canonical portfolio definitions shared by all analyses
+src/analysis/milp/         exact optimisation (PuLP + HiGHS)
+src/analysis/forecast_uncertainty/  weight space, regret, minimax regret, EVPI
+src/analysis/monte_carlo/  loss-distribution simulation, VaR/CVaR, correlated damage
+src/analysis/sensitivity/  tornado, Sobol, discounting, break-evens
+src/analysis/healthcare_tradeoff/   efficient frontier, shadow prices
+tests/                     248 tests (+ CI in .github/workflows/)
+results/                   every output, including superseded results kept for audit
+docs/maths/                explainers;  docs/ methodology, audit, AI workflow
 ```
 
-## Methods worth looking at
+## Limitations (stated, not hidden)
 
-- **Map-to-data extraction:** detected the grid lines, fitted a regular lattice (worst residual 0.54 px), and classified every cell against the legend palette.
-- **Contours by cross-map differencing:** contour lines appear on one map but not the other, so subtracting the maps isolates them, with a depth-from-edge test to reject edge noise.
-- **Colour unmixing:** a translucent elevation overlay hides land type, so each pixel was solved as base colour + α·shade to recover Forest vs Rural underneath.
-- **Optimisation:** greedy construction plus local search under an annual cash cap, including special instalment financing for the Western Mountain Pass.
-- **Robustness:** every candidate portfolio is scored against all five stakeholder forecasts, and the reported metric is worst-case regret, not a single average.
-
-## Data integrity rules followed
-
-- No original dataset is overwritten. Each version is kept and every change is logged with evidence.
-- The original model's verified-only gate is kept byte-identical.
-- Provisional results are labelled as provisional.
-- Ambiguous cells were flagged as unresolved, never guessed, until the owner decided them.
+- "Optimal" means optimal within the modelled choice set, on the pooled (equal-weight) forecast, under the case's rules. Two per-forecast solves and the minimax solve stopped at time limits; their gaps are reported.
+- The model is risk-neutral and undiscounted, and damages are independent across regions, as the case specifies. Monte Carlo and sensitivity analysis test what happens when these assumptions change.
+- Healthcare money has no price in the case objective. The trade-off analysis shows when that matters.
+- Atlas v5 rests on the project owner's adjudication of 13 ambiguous cells, not on third-party verification.
 
 ## How this was built
 
-The project was built with AI assistance: ChatGPT and Claude, including parallel coding agents. Human judgement was required at every data decision. See [`docs/AI_ASSISTED_WORKFLOW.md`](docs/AI_ASSISTED_WORKFLOW.md) for what worked, what failed and what was checked by hand.
+Built with AI assistance (ChatGPT, then Claude as technical lead using parallel coding agents, each on its own Git branch). Every agent result was independently re-verified before merging, and every data judgement call was made by the author. See [`docs/AI_ASSISTED_WORKFLOW.md`](docs/AI_ASSISTED_WORKFLOW.md) for what worked and what failed, including the missed deadline.
 
 ## Source material
 
-The case study belongs to the Economics World Cup organisers and is not redistributed here. The map-processing scripts expect the two map pages (pp.15 and 18) extracted from the case PDF.
+The case study belongs to the Economics World Cup organisers and is not redistributed. The map-processing scripts expect the two map pages (pp.15 and 18) extracted from the case PDF.
 
 ---
 *Author: Jonas Tang. Year 13 student (Maths, Further Maths, Physics, Design & Technology).*
