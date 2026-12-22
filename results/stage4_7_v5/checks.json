@@ -55,6 +55,11 @@
     "detail": "54988.55"
   },
   {
+    "check": "Local search finds no cheaper portfolio (local optimum)",
+    "passed": true,
+    "detail": "local search best $54,988.5M"
+  },
+  {
     "check": "Annual spend within $2,500M every year",
     "passed": true,
     "detail": "[2486.0, 2478.5, 2478.5, 1778.5, 1778.5]"

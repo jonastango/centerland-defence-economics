@@ -27,7 +27,6 @@
     278.5,
     278.5
   ],
-  "local_search_best_M": null,
-  "checks_passed": "17/17",
-  "runtime_s": 10.6
+  "local_search_best_M": 54988.54749,
+  "checks_passed": "18/18"
 }

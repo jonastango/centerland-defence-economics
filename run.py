@@ -15,8 +15,7 @@ import numpy as np
 import pandas as pd
 from ewc26_stage4 import (load_grid, forecast_paths, evaluate, greedy, run_tests, COLS, YEARS)
 
-OUT = ROOT / "results" / "stage4_7_v5"
-OUT.mkdir(parents=True, exist_ok=True)
+DEFAULT_OUT = ROOT / "results" / "stage4_7_v5"
 ATLAS = ROOT / "data" / "atlas" / "atlas_v5_512.csv"
 THREAT_P = {"Very Low": .10, "Low": .15, "Medium": .25, "High": .40, "Very High": .80}   # case table
 DEFENCE_BUDGET, HEALTH_CAP, ANNUAL_CAP = 1500.0, 1000.0, 2500.0
@@ -33,7 +32,12 @@ def cell(s):
     return int(s[i:]) - 1, COLS.index(s[:i])
 
 
-def main(quick=False):
+def main(quick=False, out=None):
+    """Run the full reproduction. `out` overrides the output folder (tests use a temporary folder)."""
+    global OUT
+    OUT = Path(out) if out else DEFAULT_OUT
+    OUT.mkdir(parents=True, exist_ok=True)
+    checks.clear()
     t0 = time.time()
     # 1. Engine-free recomputation from the raw atlas (independent of the model code)
     a = pd.read_csv(ATLAS)
@@ -118,8 +122,8 @@ def main(quick=False):
         "portfolio_total_cost_M": round(e["total_cost"], 2),
         "saving_vs_do_nothing_M": round(base["Pooled mean (equal weights)"]["total_el"] - e["total_cost"], 2),
         "annual_spend_M": spend.round(2).tolist(), "healthcare_redirection_M": health.round(2).tolist(),
-        "local_search_best_M": ls_total, "checks_passed": f"{sum(c['passed'] for c in checks)}/{len(checks)}",
-        "runtime_s": round(time.time() - t0, 1)}
+        "local_search_best_M": ls_total, "checks_passed": f"{sum(c['passed'] for c in checks)}/{len(checks)}"}
+    runtime = round(time.time() - t0, 1)
     json.dump(summary, open(OUT / "summary.json", "w"), indent=2)
     json.dump(checks, open(OUT / "checks.json", "w"), indent=2)
 
@@ -127,7 +131,7 @@ def main(quick=False):
         print(("PASS " if c["passed"] else "FAIL ") + c["check"] + (f"  [{c['detail']}]" if c["detail"] else ""))
     print(f"\nSaving vs doing nothing: ${summary['saving_vs_do_nothing_M']:,.1f}M "
           f"({summary['saving_vs_do_nothing_M'] / summary['pooled_baseline_expected_loss_M']:.1%})")
-    print(f"{summary['checks_passed']} checks passed in {summary['runtime_s']}s -> {OUT.relative_to(ROOT)}/")
+    print(f"{summary['checks_passed']} checks passed in {runtime}s -> {OUT}")
     return all(c["passed"] for c in checks)
 
 
