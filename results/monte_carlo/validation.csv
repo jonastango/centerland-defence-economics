@@ -1,0 +1,31 @@
+forecast,policy,analytic_expected_loss_M,mc_mean_loss_M,mc_standard_error_M,ci99_low_M,ci99_high_M,z_score,analytic_in_ci99,within_4se,analytic_sd_M,mc_sd_M,analytic_p_zero_war_years,mc_p_zero_war_loss
+Pooled mean (equal weights),Do nothing,79367.5,79494.28,68.88,79316.85,79671.72,1.841,True,True,68915.97,68883.97,0.30373,0.30268
+Pooled mean (equal weights),Recommended (pooled greedy),43988.55,44074.85,41.24,43968.61,44181.09,2.092,True,True,41238.3,41244.46,0.34044,0.33952
+Pooled mean (equal weights),Greedy for Defence Industry Executive,45869.6,45961.51,43.02,45850.69,46072.32,2.136,True,True,43015.15,43022.03,0.34044,0.33952
+Pooled mean (equal weights),Greedy for The General,47390.85,47478.15,42.75,47368.04,47588.26,2.042,True,True,42742.61,42747.47,0.31585,0.31489
+Pooled mean (equal weights),Greedy for The Public,74856.14,74974.28,64.99,74806.88,75141.68,1.818,True,True,65016.21,64989.8,0.30373,0.30268
+Defence Industry Executive,Do nothing,187187.5,187291.04,83.75,187075.31,187506.76,1.236,True,True,83844.84,83751.34,0.0297,0.02943
+Defence Industry Executive,Recommended (pooled greedy),105933.62,105975.32,51.36,105843.03,106107.6,0.812,True,True,51438.91,51355.76,0.0434,0.04299
+Defence Industry Executive,Greedy for Defence Industry Executive,110704.33,110747.77,53.54,110609.85,110885.69,0.811,True,True,53627.54,53544.07,0.0434,0.04299
+Defence Industry Executive,Greedy for The General,113126.39,113184.81,52.76,113048.91,113320.72,1.107,True,True,52833.15,52761.68,0.03515,0.03481
+Defence Industry Executive,Greedy for The Public,176547.5,176642.56,79.02,176439.01,176846.1,1.203,True,True,79112.95,79020.59,0.0297,0.02943
+Intelligence Director,Do nothing,83111.25,83176.76,67.3,83003.4,83350.13,0.973,True,True,67310.59,67303.97,0.26946,0.26866
+Intelligence Director,Recommended (pooled greedy),41084.76,41108.03,37.26,41012.05,41204.0,0.625,True,True,37222.96,37259.29,0.31724,0.31714
+Intelligence Director,Greedy for Defence Industry Executive,42301.53,42324.81,38.56,42225.49,42424.13,0.604,True,True,38515.26,38557.22,0.31724,0.31714
+Intelligence Director,Greedy for The General,46535.44,46575.92,39.15,46475.07,46676.77,1.034,True,True,39139.89,39152.11,0.27395,0.2733
+Intelligence Director,Greedy for The Public,78387.09,78446.72,63.49,78283.18,78610.26,0.939,True,True,63503.35,63490.93,0.26946,0.26866
+Minister of Finance,Do nothing,47171.25,47239.86,55.89,47095.88,47383.83,1.227,True,True,55870.72,55893.38,0.50961,0.50894
+Minister of Finance,Recommended (pooled greedy),26595.51,26658.07,33.71,26571.23,26744.9,1.856,True,True,33696.55,33710.45,0.54053,0.53947
+Minister of Finance,Greedy for Defence Industry Executive,27761.62,27826.11,35.2,27735.44,27916.78,1.832,True,True,35182.62,35199.34,0.54053,0.53947
+Minister of Finance,Greedy for The General,28457.5,28510.75,34.91,28420.84,28600.66,1.525,True,True,34898.49,34906.21,0.52103,0.52008
+Minister of Finance,Greedy for The Public,44489.97,44554.86,52.73,44419.05,44690.68,1.231,True,True,52707.8,52726.47,0.50961,0.50894
+The General,Do nothing,66638.75,66789.83,63.93,66625.15,66954.5,2.363,True,True,63885.75,63930.53,0.37145,0.37046
+The General,Recommended (pooled greedy),38792.48,38857.84,39.5,38756.1,38959.59,1.655,True,True,39485.13,39500.75,0.40403,0.40331
+The General,Greedy for Defence Industry Executive,40675.64,40745.89,41.38,40639.32,40852.47,1.698,True,True,41359.88,41375.59,0.40403,0.40331
+The General,Greedy for The General,40948.29,41026.29,40.65,40921.57,41131.01,1.919,True,True,40643.07,40653.38,0.38716,0.38628
+The General,Greedy for The Public,62850.91,62992.27,60.31,62836.92,63147.62,2.344,True,True,60270.27,60310.71,0.37145,0.37046
+The Public,Do nothing,12728.75,12723.94,30.44,12645.54,12802.35,-0.158,True,True,30439.09,30438.16,0.84076,0.84085
+The Public,Recommended (pooled greedy),7536.38,7532.4,19.12,7483.13,7581.66,-0.208,True,True,19133.09,19124.65,0.85259,0.85273
+The Public,Greedy for Defence Industry Executive,7904.87,7900.26,20.05,7848.61,7951.91,-0.23,True,True,20059.69,20052.09,0.85259,0.85273
+The Public,Greedy for The General,7886.61,7881.74,19.6,7831.26,7932.22,-0.249,True,True,19603.08,19598.21,0.8474,0.84759
+The Public,Greedy for The Public,12005.23,12000.31,28.71,11926.36,12074.27,-0.171,True,True,28715.25,28711.19,0.84076,0.84085
