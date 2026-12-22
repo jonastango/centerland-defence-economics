@@ -1,0 +1,4 @@
+discount_rate,n_measures,do_nothing_pv_M,reoptimised_total_pv_M,reoptimised_saving_pv_M,recommended_portfolio_saving_pv_M,reoptimised_nominal_spend_M,reoptimised_nominal_total_M,reoptimised_undiscounted_saving_M,undiscounted_improvement_vs_recommended_M,reoptimised_post2031_M,reoptimised_identical_overlap,same_measures_as_recommended,same_measures_and_years,peak_annual_spend_M,runtime_s
+0.0,13,79367.5,54988.54749,24378.952510000003,24378.952510000003,11000.0,54988.54749,24378.952510000003,0.0,0.0,False,True,True,2486.0,11.0
+0.035,13,74302.92113497894,51933.66724453971,22369.253890439228,22369.253890439228,11000.0,54988.54749,24378.952510000003,0.0,0.0,False,True,True,2486.0,9.4
+0.07,12,69869.95123746982,47233.47500677791,22636.476230691915,20619.450667103592,11900.0,53395.64018,25971.859819999998,1592.907309999995,0.0,False,False,False,2460.0,8.8
