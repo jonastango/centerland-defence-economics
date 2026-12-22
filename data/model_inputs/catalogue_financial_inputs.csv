@@ -1,0 +1,11 @@
+asset,asset_type,purchase_cost_m,annual_operating_cost_m,lead_time_years,source_pages,financing_rules,record_status
+Air-defence battery,Equipment,400,50,0,"23, 31–32",Purchase may be financed in equal instalments to 2031 with one-time 10% interest; operating costs paid annually from purchase year.,Case fact
+Fighter jet squadron,Equipment,1500,300,0,"23, 25, 31–32",Same general instalment rule; operating costs cannot be financed.,Case fact
+Tank company,Equipment,300,20,0,"24, 31–32",Same general instalment rule; operating costs cannot be financed.,Case fact
+Interceptor drone,Equipment,20,0,0,"24, 27, 31–32",Same general instalment rule applies to purchase cost if elected.,Case fact
+Military runway construction,Infrastructure,1000,0,0,"25, 31–32",Runway cost financing subject to general instalment rule.,Case fact
+Radar network,Infrastructure,300,50,0,"26, 31–32",Same general instalment rule; operating costs cannot be financed.,Case fact
+Drone factory,Infrastructure,600,0,2,"27, 31–32",Same general instalment rule if elected.,Case fact
+Site hardening,Damage mitigation,300,0,0,"27, 30",Same general instalment rule if elected.,Case fact
+Regional diplomacy initiative,Diplomacy,1000,0,0,13,"$1,000M cost for each year implemented; reduces that year's original war probability by 15% multiplicatively.",Case fact
+Western Mountain Pass fortification,Infrastructure,3000,0,3,20,"Three equal annual instalments; one-time $300M interest fee; total financing amount $3,300M.",Case fact

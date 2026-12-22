@@ -1,0 +1,33 @@
+{
+  "atlas": "Atlas v5 (project-owner adjudicated)",
+  "conditional_exposure_given_war_M": 74875.0,
+  "pooled_war_probability": [
+    0.224,
+    0.21,
+    0.22,
+    0.206,
+    0.2
+  ],
+  "pooled_baseline_expected_loss_M": 79367.5,
+  "portfolio_spend_M": 11000.0,
+  "portfolio_expected_loss_M": 43988.55,
+  "portfolio_total_cost_M": 54988.55,
+  "saving_vs_do_nothing_M": 24378.95,
+  "annual_spend_M": [
+    2486.0,
+    2478.5,
+    2478.5,
+    1778.5,
+    1778.5
+  ],
+  "healthcare_redirection_M": [
+    986.0,
+    978.5,
+    978.5,
+    278.5,
+    278.5
+  ],
+  "local_search_best_M": null,
+  "checks_passed": "17/17",
+  "runtime_s": 10.6
+}

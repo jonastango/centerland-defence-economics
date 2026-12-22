@@ -1,0 +1,14 @@
+step,measure,start_year,financing,total_cost_after,cid
+1,Fighter squadron Q3:Z12 (Capital Airport),2027,cash,65251.2,FJQ3:Z12
+2,Drone factory (+ drones on best regions from operational year) — 55 drones,2027,cash,59957.5,FACTORY
+3,Tank company F10:G11,2027,instalments,58653.5,TKF10:G11
+4,Tank company H14:I15,2028,cash,57757.8,TKH14:I15
+5,Diplomacy 2028,2028,annual,57032.3,DIP2028
+6,Radar M2:S8 (mountain site P5),2028,cash,56472.8,RDM2:S8
+7,Tank company W6:X7,2028,cash,56109.4,TKW6:X7
+8,Diplomacy 2030,2030,annual,55798.0,DIP2030
+9,Radar E10:K16 (mountain site H13),2029,cash,55524.4,RDE10:K16
+10,Diplomacy 2031,2031,annual,55287.6,DIP2031
+11,Tank company P11:Q12,2028,instalments,55078.7,TKP11:Q12
+12,Tank company Q6:R7,2029,cash,54999.7,TKQ6:R7
+13,Tank company L3:M4,2029,instalments,54988.5,TKL3:M4

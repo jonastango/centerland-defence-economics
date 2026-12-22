@@ -1,0 +1,9 @@
+asset,case_coverage_or_rule,case_effect,purchase_cost_m,annual_operating_cost_m,source_page
+Air-defence battery,3x3,40,400,50.0,p.23
+Fighter jet squadron,10x10,50,1500,300.0,p.23
+Tank company,2x2,35,300,20.0,p.24
+Interceptor drone,1 region,30,20,0.0,p.24
+Military runway,3 adjacent regions in straight line,,1000,,p.25
+Radar network,7x7,adds 10 percentage points to eligible systems,300,50.0,p.26
+Drone factory,2 adjacent non-mountainous regions; 2-year lead,,600,0.0,p.27
+Site hardening,1 region,reduces economic damage by 50%,300,0.0,p.27

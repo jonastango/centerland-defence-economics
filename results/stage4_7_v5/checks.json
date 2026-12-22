@@ -1,0 +1,87 @@
+[
+  {
+    "check": "Atlas v5: 512 regions, 333 Inside/Partial",
+    "passed": true,
+    "detail": "333 in-country"
+  },
+  {
+    "check": "Atlas v5: total value $168,750M",
+    "passed": true,
+    "detail": "168750.0"
+  },
+  {
+    "check": "Conditional exposure given war $74,875M (engine-free)",
+    "passed": true,
+    "detail": "74875.0"
+  },
+  {
+    "check": "Baseline pooled expected loss $79,367.5M; engine = engine-free",
+    "passed": true,
+    "detail": "79367.5"
+  },
+  {
+    "check": "Baseline Defence Industry Executive: engine = engine-free",
+    "passed": true,
+    "detail": "187187.5"
+  },
+  {
+    "check": "Baseline Intelligence Director: engine = engine-free",
+    "passed": true,
+    "detail": "83111.2"
+  },
+  {
+    "check": "Baseline Minister of Finance: engine = engine-free",
+    "passed": true,
+    "detail": "47171.2"
+  },
+  {
+    "check": "Baseline The General: engine = engine-free",
+    "passed": true,
+    "detail": "66638.8"
+  },
+  {
+    "check": "Baseline The Public: engine = engine-free",
+    "passed": true,
+    "detail": "12728.8"
+  },
+  {
+    "check": "Engine case-rule tests",
+    "passed": true,
+    "detail": "24/24"
+  },
+  {
+    "check": "Selected portfolio: spend $11,000M, total $54,988.5M",
+    "passed": true,
+    "detail": "54988.55"
+  },
+  {
+    "check": "Annual spend within $2,500M every year",
+    "passed": true,
+    "detail": "[2486.0, 2478.5, 2478.5, 1778.5, 1778.5]"
+  },
+  {
+    "check": "Healthcare redirection within $1,000M every year",
+    "passed": true,
+    "detail": "[986.0, 978.5, 978.5, 278.5, 278.5]"
+  },
+  {
+    "check": "No payments after 2031",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "Drone factory S3:S4 adjacent, non-mountainous, within 8 steps of an airstrip",
+    "passed": true,
+    "detail": "1 step(s)"
+  },
+  {
+    "check": "Radar centre P5 is mountainous",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "Radar centre H13 is mountainous",
+    "passed": true,
+    "detail": ""
+  }
+]
