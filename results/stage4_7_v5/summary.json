@@ -9,24 +9,26 @@
     0.2
   ],
   "pooled_baseline_expected_loss_M": 79367.5,
-  "portfolio_spend_M": 11000.0,
-  "portfolio_expected_loss_M": 43988.55,
-  "portfolio_total_cost_M": 54988.55,
-  "saving_vs_do_nothing_M": 24378.95,
+  "recommended": "MILP-proven optimum (data/portfolios/recommended_milp_optimum.csv)",
+  "portfolio_spend_M": 12450.0,
+  "portfolio_expected_loss_M": 38757.71,
+  "portfolio_total_cost_M": 51207.71,
+  "greedy_benchmark_total_M": 54988.55,
+  "saving_vs_do_nothing_M": 28159.79,
   "annual_spend_M": [
-    2486.0,
-    2478.5,
-    2478.5,
-    1778.5,
-    1778.5
+    2490.0,
+    2490.0,
+    2490.0,
+    2490.0,
+    2490.0
   ],
   "healthcare_redirection_M": [
-    986.0,
-    978.5,
-    978.5,
-    278.5,
-    278.5
+    990.0,
+    990.0,
+    990.0,
+    990.0,
+    990.0
   ],
   "local_search_best_M": 54988.54749,
-  "checks_passed": "18/18"
+  "checks_passed": "19/19"
 }

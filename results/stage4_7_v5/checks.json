@@ -50,42 +50,47 @@
     "detail": "24/24"
   },
   {
-    "check": "Selected portfolio: spend $11,000M, total $54,988.5M",
+    "check": "Greedy benchmark reproduces: spend $11,000M, total $54,988.55M",
     "passed": true,
     "detail": "54988.55"
   },
   {
-    "check": "Local search finds no cheaper portfolio (local optimum)",
+    "check": "Local search cannot improve the greedy benchmark (it is a local optimum only)",
     "passed": true,
-    "detail": "local search best $54,988.5M"
+    "detail": "$54,988.5M"
+  },
+  {
+    "check": "Recommended (MILP optimum): spend $12,450M, total $51,207.71M",
+    "passed": true,
+    "detail": "51207.71"
+  },
+  {
+    "check": "Recommended is cheaper than the greedy benchmark",
+    "passed": true,
+    "detail": "$3,780.8M cheaper"
+  },
+  {
+    "check": "Recommended: no identical protection overlaps",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "Recommended: every placement rule satisfied (tank terrain, radar on mountain, AD centre, fighter runway, hardening)",
+    "passed": true,
+    "detail": "19 items checked"
   },
   {
     "check": "Annual spend within $2,500M every year",
     "passed": true,
-    "detail": "[2486.0, 2478.5, 2478.5, 1778.5, 1778.5]"
+    "detail": "[2490.0, 2490.0, 2490.0, 2490.0, 2490.0]"
   },
   {
     "check": "Healthcare redirection within $1,000M every year",
     "passed": true,
-    "detail": "[986.0, 978.5, 978.5, 278.5, 278.5]"
+    "detail": "[990.0, 990.0, 990.0, 990.0, 990.0]"
   },
   {
     "check": "No payments after 2031",
-    "passed": true,
-    "detail": ""
-  },
-  {
-    "check": "Drone factory S3:S4 adjacent, non-mountainous, within 8 steps of an airstrip",
-    "passed": true,
-    "detail": "1 step(s)"
-  },
-  {
-    "check": "Radar centre P5 is mountainous",
-    "passed": true,
-    "detail": ""
-  },
-  {
-    "check": "Radar centre H13 is mountainous",
     "passed": true,
     "detail": ""
   }

@@ -1,10 +1,10 @@
-forecast,do_nothing_M,portfolio_expected_loss_M,portfolio_spend_M,portfolio_total_M,saving_vs_do_nothing_M
-Defence Industry Executive,187187.5,105933.6,11000.0,116933.6,70253.9
-Intelligence Director,83111.2,41084.8,11000.0,52084.8,31026.5
-Minister of Finance,47171.2,26595.5,11000.0,37595.5,9575.7
-The General,66638.8,38792.5,11000.0,49792.5,16846.3
-The Public,12728.8,7536.4,11000.0,18536.4,-5807.6
-Pooled mean (equal weights),79367.5,43988.5,11000.0,54988.5,24379.0
-Median of five,53161.2,29477.9,11000.0,40477.9,12683.3
-Low envelope (min),12728.8,7536.4,11000.0,18536.4,-5807.6
-High envelope (max),187187.5,105933.6,11000.0,116933.6,70253.9
+forecast,do_nothing_M,recommended_total_M,greedy_benchmark_total_M,recommended_saving_vs_do_nothing_M
+Defence Industry Executive,187187.5,103859.7,116933.6,83327.8
+Intelligence Director,83111.2,53035.9,52084.8,30075.3
+Minister of Finance,47171.2,35485.2,37595.5,11686.0
+The General,66638.8,44991.8,49792.5,21646.9
+The Public,12728.8,18665.9,18536.4,-5937.1
+Pooled mean (equal weights),79367.5,51207.7,54988.5,28159.8
+Median of five,53161.2,38410.4,40477.9,14750.9
+Low envelope (min),12728.8,18665.9,18536.4,-5937.1
+High envelope (max),187187.5,103859.7,116933.6,83327.8

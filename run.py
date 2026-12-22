@@ -11,9 +11,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "src" / "model"))
+sys.path.insert(0, str(ROOT / "src"))
 import numpy as np
 import pandas as pd
-from ewc26_stage4 import (load_grid, forecast_paths, evaluate, greedy, run_tests, COLS, YEARS)
+from ewc26_stage4 import (load_grid, forecast_paths, evaluate, greedy, run_tests, identical_overlap, COLS, YEARS)
+from portfolios import recommended, recommended_rows, placement_problems
 
 DEFAULT_OUT = ROOT / "results" / "stage4_7_v5"
 ATLAS = ROOT / "data" / "atlas" / "atlas_v5_512.csv"
@@ -67,31 +69,44 @@ def main(quick=False, out=None):
     tests = run_tests(G)
     check("Engine case-rule tests", all(t["passed"] for t in tests), f"{sum(t['passed'] for t in tests)}/{len(tests)}")
 
-    # 3. Optimiser: greedy under the annual cap, then local search
-    pkg, steps = greedy(pooled, G, cap=ANNUAL_CAP)
-    e = evaluate(pkg, pooled, G)
-    pd.DataFrame(steps).drop(columns=["fin"], errors="ignore").to_csv(OUT / "optimiser_steps.csv", index=False)
-    check("Selected portfolio: spend $11,000M, total $54,988.5M",
-          abs(e["total_spend"] - 11000) < 1e-6 and abs(e["total_cost"] - 54988.55) < 0.01, round(e["total_cost"], 2))
+    # 3. Benchmark: greedy under the annual cap, then local search (the original method)
+    gpkg, steps = greedy(pooled, G, cap=ANNUAL_CAP)
+    g = evaluate(gpkg, pooled, G)
+    pd.DataFrame(steps).drop(columns=["fin"], errors="ignore").to_csv(OUT / "greedy_benchmark_steps.csv", index=False)
+    check("Greedy benchmark reproduces: spend $11,000M, total $54,988.55M",
+          abs(g["total_spend"] - 11000) < 1e-6 and abs(g["total_cost"] - 54988.55) < 0.01, round(g["total_cost"], 2))
     ls_total = None
     if not quick:
         import optimise_stage4 as opt
         genes = [(s["cid"], s["start_year"], s["fin"]) for s in steps]
         _, _, ls_total = opt.local_search(genes, pooled, ANNUAL_CAP)
-        check("Local search finds no cheaper portfolio (local optimum)", ls_total >= e["total_cost"] - 1e-6,
-              f"local search best ${ls_total:,.1f}M")
+        check("Local search cannot improve the greedy benchmark (it is a local optimum only)",
+              ls_total >= g["total_cost"] - 1e-6, f"${ls_total:,.1f}M")
 
-    # 4. Robustness across every forecast
+    # 4. Recommended portfolio: MILP-proven optimum (results/milp, gap 0), re-evaluated by the engine
+    pkg = recommended(G)
+    rows = recommended_rows()
+    rows.to_csv(OUT / "recommended_portfolio.csv", index=False)
+    e = evaluate(pkg, pooled, G)
+    check("Recommended (MILP optimum): spend $12,450M, total $51,207.71M",
+          abs(e["total_spend"] - 12450) < 1e-6 and abs(e["total_cost"] - 51207.71) < 0.01, round(e["total_cost"], 2))
+    check("Recommended is cheaper than the greedy benchmark", e["total_cost"] < g["total_cost"],
+          f"${g['total_cost'] - e['total_cost']:,.1f}M cheaper")
+    check("Recommended: no identical protection overlaps", not identical_overlap(pkg))
+    probs = placement_problems(rows, G)
+    check("Recommended: every placement rule satisfied (tank terrain, radar on mountain, AD centre, fighter runway, hardening)",
+          not probs, "; ".join(probs) or f"{len(rows)} items checked")
+
+    # 5. Robustness across every forecast (recommended and benchmark)
     rob = []
     for n, p in ALLP.items():
-        ev = evaluate(pkg, p, G)
+        ev, gv = evaluate(pkg, p, G), evaluate(gpkg, p, G)
         rob.append({"forecast": n, "do_nothing_M": round(base[n]["total_el"], 1),
-                    "portfolio_expected_loss_M": round(ev["total_el"], 1), "portfolio_spend_M": round(ev["total_spend"], 1),
-                    "portfolio_total_M": round(ev["total_cost"], 1),
-                    "saving_vs_do_nothing_M": round(base[n]["total_el"] - ev["total_cost"], 1)})
+                    "recommended_total_M": round(ev["total_cost"], 1), "greedy_benchmark_total_M": round(gv["total_cost"], 1),
+                    "recommended_saving_vs_do_nothing_M": round(base[n]["total_el"] - ev["total_cost"], 1)})
     pd.DataFrame(rob).to_csv(OUT / "robustness_by_forecast.csv", index=False)
 
-    # 5. Fiscal plan
+    # 6. Fiscal plan (recommended)
     spend = e["spend"]
     health = np.clip(spend - DEFENCE_BUDGET, 0, None)
     fiscal = pd.DataFrame({"year": YEARS, "portfolio_cash_M": spend.round(1), "defence_budget_M": DEFENCE_BUDGET,
@@ -103,23 +118,13 @@ def main(quick=False, out=None):
     check("Healthcare redirection within $1,000M every year", (health <= HEALTH_CAP + 1e-9).all(), health.round(1).tolist())
     check("No payments after 2031", e.get("post2031", 0) == 0)
 
-    # 6. Placement feasibility, computed from the atlas (no hard-coded passes)
-    A = a.set_index("Region")
-    mountain = lambda s: A.loc[s, "FINAL Mountain contours"] == "Yes" or A.loc[s, "FINAL Land type"] == "Mountain area"
-    (r1, c1), (r2, c2) = cell("S3"), cell("S4")
-    airports = ["T3", "U3", "U9", "V9", "W9"]
-    dist = min(abs(cell(f)[0] - cell(x)[0]) + abs(cell(f)[1] - cell(x)[1]) for f in ["S3", "S4"] for x in airports)
-    check("Drone factory S3:S4 adjacent, non-mountainous, within 8 steps of an airstrip",
-          abs(r1 - r2) + abs(c1 - c2) == 1 and not mountain("S3") and not mountain("S4") and dist <= 8, f"{dist} step(s)")
-    for s in ["P5", "H13"]:
-        check(f"Radar centre {s} is mountainous", mountain(s))
-
     summary = {
         "atlas": "Atlas v5 (project-owner adjudicated)", "conditional_exposure_given_war_M": exposure,
         "pooled_war_probability": pooled_p.round(3).tolist(),
         "pooled_baseline_expected_loss_M": round(base["Pooled mean (equal weights)"]["total_el"], 2),
+        "recommended": "MILP-proven optimum (data/portfolios/recommended_milp_optimum.csv)",
         "portfolio_spend_M": round(e["total_spend"], 2), "portfolio_expected_loss_M": round(e["total_el"], 2),
-        "portfolio_total_cost_M": round(e["total_cost"], 2),
+        "portfolio_total_cost_M": round(e["total_cost"], 2), "greedy_benchmark_total_M": round(g["total_cost"], 2),
         "saving_vs_do_nothing_M": round(base["Pooled mean (equal weights)"]["total_el"] - e["total_cost"], 2),
         "annual_spend_M": spend.round(2).tolist(), "healthcare_redirection_M": health.round(2).tolist(),
         "local_search_best_M": ls_total, "checks_passed": f"{sum(c['passed'] for c in checks)}/{len(checks)}"}
