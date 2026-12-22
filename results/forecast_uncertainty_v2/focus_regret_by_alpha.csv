@@ -1,0 +1,9 @@
+portfolio,alpha,n_draws,p_best,p_best_se,mean_regret_M,mean_regret_se_M,median_regret_M,p95_regret_M,max_regret_sampled_M,p_beats_do_nothing,most_often_best,most_often_best_share
+"Recommended (MILP optimum, pooled)",1.0,200000,0.744935,0.0009746969933651175,92.3,0.6,0.0,538.3,4870.2,0.99912,"Recommended (MILP optimum, pooled)",0.744935
+"Recommended (MILP optimum, pooled)",0.5,200000,0.611485,0.00108988782628076,252.9,1.4,0.0,1560.7,5889.1,0.98872,"Recommended (MILP optimum, pooled)",0.611485
+"Recommended (MILP optimum, pooled)",2.0,200000,0.85995,0.0007760025692612107,26.6,0.2,0.0,197.7,3440.5,0.99998,"Recommended (MILP optimum, pooled)",0.85995
+"Recommended (MILP optimum, pooled)",5.0,200000,0.96482,0.00041196096659756485,2.9,0.0,0.0,0.0,468.2,1.0,"Recommended (MILP optimum, pooled)",0.96482
+Greedy benchmark (old recommendation),1.0,200000,0.0,0.0,3868.2,4.4,3471.3,7692.3,12426.5,0.998735,"Recommended (MILP optimum, pooled)",0.744935
+Greedy benchmark (old recommendation),0.5,200000,0.0,0.0,4036.1,5.5,3340.3,9223.9,13039.6,0.98618,"Recommended (MILP optimum, pooled)",0.611485
+Greedy benchmark (old recommendation),2.0,200000,0.0,0.0,3797.5,3.3,3607.5,6543.5,11217.1,0.999975,"Recommended (MILP optimum, pooled)",0.85995
+Greedy benchmark (old recommendation),5.0,200000,0.0,0.0,3783.7,2.2,3714.2,5528.5,8539.7,1.0,"Recommended (MILP optimum, pooled)",0.96482

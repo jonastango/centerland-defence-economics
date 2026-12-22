@@ -1,0 +1,30 @@
+metric,v1_old_greedy_focus,v2_new_recommended_focus
+"P(focus best), alpha=1",0.469495,0.744935
+"mean regret $M, alpha=1",248.9,92.3
+"95th-pct regret $M, alpha=1",1180.6,538.3
+"P(focus best), alpha=0.5",0.43134,0.611485
+"mean regret $M, alpha=0.5",421.0,252.9
+"95th-pct regret $M, alpha=0.5",1971.8,1560.7
+"P(focus best), alpha=2",0.50593,0.85995
+"mean regret $M, alpha=2",136.5,26.6
+"95th-pct regret $M, alpha=2",682.4,197.7
+"P(focus best), alpha=5",0.55794,0.96482
+"mean regret $M, alpha=5",51.8,2.9
+"95th-pct regret $M, alpha=5",311.6,0.0
+focus pooled cost $M,54988.55,51207.71
+focus max regret $M,5881.15,6010.63
+minimax portfolio max regret $M,3706.99,4961.75
+mixed minimax max regret $M,3696.8,4849.31
+EVPI (equal prior) $M,1542.96,1773.25
+scaling lambda vs do nothing,0.3109,0.3066
+lowest lambda where focus is best in set,0.9723,0.6988399560046261
+number of distinct candidates,21.0,27.0
+benchmark cost at Executive vertex $M,116933.62,103849.69
+benchmark cost at Intelligence vertex $M,52079.62,50308.39
+benchmark cost at Finance vertex $M,36470.97,35367.13
+benchmark cost at General vertex $M,49088.48,44991.85
+benchmark cost at Public vertex $M,12655.23,12655.23
+EVPI Dirichlet alpha=1 $M,279.9,119.1
+EVPI Dirichlet alpha=0.5 $M,383.4,220.5
+EVPI Dirichlet alpha=2 $M,135.1,26.4
+EVPI Dirichlet alpha=5 $M,54.7,7.1

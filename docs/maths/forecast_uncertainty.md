@@ -1,5 +1,139 @@
 # Workstream B: forecast uncertainty and decision theory
 
+## Refresh after the MILP optimum (22 Dec)
+
+**Why this refresh exists.** Workstream A's MILP proved that the best portfolio on the pooled forecast costs **$51,207.71M** (spend $12,450M, optimality gap 0). That portfolio is now the recommendation (`portfolios.recommended(G)`), and the old greedy portfolio ($54,988.55M) is only a benchmark. The original analysis further down this page used the greedy portfolio as its focus, and it measured every regret against 21 portfolios that greedy search had produced. None of those 21 was a proven optimum for any forecast. This section redoes the analysis properly.
+
+**Code:** `src/analysis/forecast_uncertainty/milp_candidates.py` (per-forecast MILP solves) and `run_forecast_uncertainty_v2.py` (decision analysis; it reuses `fu_decision.py` unchanged). **Outputs:** `results/forecast_uncertainty_v2/`. **Tests:** `tests/test_forecast_uncertainty_v2.py`. The original outputs in `results/forecast_uncertainty/` are kept unchanged as history.
+**Reproduce:** `python3 -I src/analysis/forecast_uncertainty/milp_candidates.py` (six solves, up to 10 min each), then `... milp_candidates.py --minimax` (optional, about 10 min), then `python3 -I src/analysis/forecast_uncertainty/run_forecast_uncertainty_v2.py` (about 2 min).
+
+### R1. What was done
+
+1. **A proven optimum for each forecast.** Workstream A's tier-2 MILP (every window, drones from factory year + 2) was solved again with each stakeholder's forecast in place of the pooled one, and once with the median envelope. The MILP code is unchanged; only the probability path passed to it changes. (The min and max envelopes equal The Public's and the Executive's paths year by year, so they need no separate solve.) Each solve was warm-started from the cheapest portfolio already known for that forecast, run on one thread with a 600 s limit, decoded, re-scored with the engine's `evaluate()` and checked against every placement rule, the $2,500M cap and the no-payments-after-2031 rule.
+2. **A bigger candidate set.** The set is: do nothing, the new recommended portfolio, the greedy benchmark, the six MILP optima, Workstream B's 21 greedy candidates, and the tier-2 minimax-regret portfolio from R5. Removing duplicates leaves **27 distinct portfolios**. Two of the duplicates are worth knowing about. The MILP optimum for **The General has exactly the recommended portfolio's costs** (same spend, same exposure every year; one AD battery and one radar sit one cell over, with identical effect), and the optimum for **The Public is a single air-defence battery** (Workstream B's old P06).
+3. **The decision analysis was rerun** with the new recommended portfolio as the focus, using the same seeds and the same 200,000 Dirichlet draws per α as the original.
+
+### R2. The solves (`milp_per_forecast_solves.csv`, `milp/*_summary.json`)
+
+| Forecast | Optimum ($M) | Dual bound ($M) | Gap ($M) | Status, time | Recommended costs ($M) | Recommended excess ($M) |
+|---|---|---|---|---|---|---|
+| Executive | 103,849.69 | 103,849.69 | 0 | proven, 207 s | 103,859.69 | 10.00 |
+| Intelligence | 50,308.39 | 50,183.54 | **124.84** (0.25%) | time limit, 601 s | 53,035.90 | 2,727.52 |
+| Finance | 35,367.13 | 35,367.13 | 0 | proven, 404 s | 35,485.24 | 118.11 |
+| General | 44,991.85 | 44,991.85 | 0 | proven, 126 s | 44,991.85 | **0** |
+| Public | 12,655.23 | 12,655.23 | 0 | proven, 5 s | 18,665.86 | 6,010.63 |
+| Median of five | 38,309.37 | 38,275.03 | 34.34 (0.09%) | time limit, 601 s | 38,410.35 | 100.98 |
+
+How to read this table:
+- **Objective vs bound.** The solver gives two numbers. The objective is the cost of the best portfolio it has actually found. The dual bound is a proven floor: no portfolio in the choice set can be cheaper. When they are equal (gap 0), the portfolio is a proven optimum. Four of the five stakeholder forecasts are proven. For Intelligence, the best portfolio found may still be up to $124.84M above the true optimum. A first 600 s attempt (kept in `milp/attempt1/`) stopped at $50,419.99M with a $236.52M gap. A second 600 s attempt, warm-started from that result, improved the incumbent but could not close the gap.
+- **Every solution agrees with the engine.** The largest |MILP − `evaluate()`| difference is about 2 × 10⁻⁹ $M, and every solution passes every feasibility check.
+- **The recommended portfolio is almost optimal for three forecasters.** It is exactly optimal for The General (cost-identical to that solve's optimum), $10M from optimal for the Executive (whose optimum swaps the A9/A10 site hardening for a seventh AD battery), and $118M from optimal for Finance. It is far from optimal for Intelligence ($2,728M; that optimum uses diplomacy in 2030–31, a drone factory with 59 drones and staggered purchases) and for The Public ($6,011M; there the best plan is to buy almost nothing).
+- **The greedy benchmark is far from optimal for every forecaster except The Public.** On the Executive's forecast it costs $116,933.62M, $13,083.93M more than the optimum.
+
+### R3. What this does to the regret benchmark (the key change)
+
+Regret is cost minus the **best available** cost: R_k(w) = C_k(w) − min_j C_j(w). If the "best available" improves, every regret gets bigger. The original analysis compared each portfolio with the best of 21 greedy portfolios. Here, **at the five stakeholder vertices (the "one forecaster is exactly right" points) the comparison is against the proven tier-2 optimum** (within the Intelligence gap of $124.84M). The benchmark moved a lot:
+
+| Vertex benchmark | Original (best of 21 greedy) | Refresh (MILP optimum) |
+|---|---|---|
+| Executive | $116,933.62M | **$103,849.69M** |
+| Intelligence | $52,079.62M | **$50,308.39M** |
+| Finance | $36,470.97M | **$35,367.13M** |
+| General | $49,088.48M | **$44,991.85M** |
+| Public | $12,655.23M | $12,655.23M (unchanged) |
+
+This makes some results **exact** that were only approximate before:
+- **Maximum regret over all weightings.** Regret is convex in w, so its maximum over the simplex is reached at a vertex (section 6 below). Every vertex now has a proven benchmark. So each portfolio's maximum regret is its true maximum regret against the whole tier-2 choice set, not just against the candidates. At Intelligence it may be understated by up to $124.84M.
+- **Expected regret ranking.** By linearity, E[R_k] = (pooled cost of k) − (a constant shared by all portfolios). The recommended portfolio has the lowest pooled cost of *any* tier-2 portfolio, so it has the lowest expected regret of any tier-2 portfolio, under every symmetric Dirichlet prior. Before, this was only guaranteed within the 21.
+- **EVPI with the discrete prior.** Both terms in the formula now use proven optima (section R6).
+
+Some results remain **approximate**. Inside the simplex (blended weightings) the best portfolio is still only the best of the 27. Interior regrets and the Dirichlet EVPI are therefore **lower bounds**, and P(best) is an **upper bound** on the chance of being truly optimal.
+
+### R4. Probability best and regret under Dirichlet weights (`focus_regret_by_alpha.csv`, `weight_space_shares.csv`)
+
+| Weight prior | P(recommended best), new | old (greedy focus) | Mean regret, new | old | 95th-pct regret, new | old |
+|---|---|---|---|---|---|---|
+| Dirichlet(1) | **74.5%** (±0.1%) | 47.0% | **$92.3M** | $248.9M | **$538.3M** | $1,180.6M |
+| Dirichlet(0.5) | 61.1% | 43.1% | $252.9M | $421.0M | $1,560.7M | $1,971.8M |
+| Dirichlet(2) | 86.0% | 50.6% | $26.6M | $136.5M | $197.7M | $682.4M |
+| Dirichlet(5) | 96.5% | 55.8% | $2.9M | $51.8M | $0.0M | $311.6M |
+
+The median regret of the recommended portfolio is $0 under every prior, because it is the best of the set in more than half of all weightings. It beats doing nothing in 99.91% of uniform weightings (98.87% for α = 0.5).
+
+**The runners-up are now MILP optima, not greedy variants.** Under uniform weights they are the median optimum (12.1%), the Finance optimum (6.4%), the Intelligence optimum (3.7%) and the Executive optimum (1.6%). Old greedy candidates are best in only about 1.7% of weightings in total. The greedy benchmark is never best: its mean regret is $3,872.1M under uniform weights.
+
+**Why P(best) jumped from 47% to 74%.** Two effects combine. The real one is that the focus portfolio is now genuinely better: it is the proven pooled optimum, so a large region around the centre of the simplex belongs to it. The other is a caution: the set still holds proven optima only at the vertices and the median, not for blended weightings. A dedicated MILP solve at an interior weighting could find a portfolio that beats the recommended one there. **Read 74.5% as an upper bound** on the share of weightings where the recommended portfolio is truly optimal.
+
+### R5. Minimax regret (`minimax_regret_ranking.csv`, `minimax_regret_milp_summary.json`)
+
+| Portfolio | Max regret | Worst case | Pooled cost | Spend |
+|---|---|---|---|---|
+| **MILP minimax-regret (tier 2)** | **$4,961.75M** | The Public | $52,415.87M | $10,970M |
+| MILP optimum on Median | $5,273.96M | The Public | $51,704.15M | $11,298M |
+| **Recommended** | **$6,010.63M** (3rd of 27) | The Public | $51,207.71M | $12,450M |
+| MILP optimum on Executive | $6,037.91M | The Public | $51,220.75M | $12,480M |
+| Greedy benchmark | $13,083.93M | Executive | $54,988.55M | $11,000M |
+| Old minimax choice (v1 P20) | $16,757.75M | Executive | $55,434.44M | $8,530M |
+| Do nothing | $83,337.81M | Executive | $79,367.50M | 0 |
+
+The recommended portfolio's regrets by vertex are: Executive $10.00M, Intelligence $2,727.52M, Finance $118.11M, General $0, **Public $6,010.63M**. Its only large exposure is the scenario "The Public is right and almost nothing was needed".
+
+**A true minimax-regret search, not just the best of a list.** Because regret's maximum sits at the five vertices and the vertex optima are known, "minimise the worst regret" can be written as one more MILP. The decision variables are Workstream A's, and the objective becomes: minimise t subject to (cost under forecast s) − OPT_s ≤ t for each stakeholder s. This search used the whole tier-2 choice set. Within 600 s it found the portfolio in the first row: max regret $4,961.75M, with a dual bound of $4,439.65M. The solve stopped at the time limit (gap $522.10M), so **the true minimax regret over tier 2 lies between $4,439.65M and $4,961.75M**. This portfolio is the recommended one with five AD batteries instead of six, six tank companies, one radar shifted (D9:J15, bought for cash) and no P11 hardening. It gives up $1,208M of pooled expected cost to cut the worst-case regret by about $1,049M. Its worst regrets are roughly balanced between The Public ($4,961.75M) and the Executive ($4,870.00M). That balance is what minimax regret aims for.
+
+*Footnote (mixed strategies).* The LP over mixtures of the 27 candidates reaches $4,849.31M with 25.7% recommended and 74.3% Finance optimum. You cannot buy a fraction of a portfolio, so this only shows that the pure tier-2 minimax portfolio is within about $112M of what any lottery over the listed portfolios could achieve.
+
+**Why minimax regret got *worse* (from $3,707M to $4,962M), and why that is the honest number.** The old minimax choice P20 looked good because its regrets were measured against weak greedy alternatives. Against the proven Executive optimum, P20's regret is $16,757.75M, not $3,674M. With a stronger benchmark everyone's regret rises. The old $3,707M was flattering, not achievable.
+
+### R6. Value of information (`value_of_information_by_accuracy.csv`)
+
+**EVPI (equal prior over "which stakeholder is right") = $1,773.25M** (old: $1,542.96M). Without information the best choice is the recommended portfolio, with expected cost $51,207.71M (its pooled cost, by linearity). With perfect information you would pick each stakeholder's MILP optimum, with expected cost $49,434.46M. Both terms are now tier-2 optima, so this EVPI is exact over the whole choice set up to the Intelligence gap. Using the dual bound instead of the incumbent gives an upper limit of $1,798.22M. EVPI went **up** because perfect information now leads to better portfolios than the greedy ones counted before.
+
+| Signal accuracy q | 0.2–0.4 | 0.5 | 0.6 | 0.7 | 0.8 | 0.9 | 1.0 |
+|---|---|---|---|---|---|---|---|
+| Value ($M), new | 0.00 | 0.84 | 102.21 | 291.44 | 678.12 | 1,138.37 | 1,773.25 |
+| Value ($M), old | 0.00–65.31 | — | 310.88 | — | 742.46 | 1,061.86 | 1,542.96 |
+
+A signal now has to be **better than 50% accurate** before it changes the decision at all. Below that, the posterior still points to the recommended portfolio. This is a lower bound for q < 1, because after a signal the best choice is still restricted to the 27 candidates.
+
+**Blended-truth framing** (learn the exact w ~ Dirichlet(α) before choosing): $119.1M (±26.4) for α = 1, $220.5M for α = 0.5, $26.4M for α = 2, $7.1M for α = 5 (old: $279.9M, $383.4M, $135.1M, $54.7M). These fell because the no-information choice is now much better. They are lower bounds, since the interior benchmark is only the best of 27.
+
+### R7. Break-evens (`breakeven_weights.csv`, `scaling_envelope.csv`)
+
+The recommended portfolio's saving over doing nothing, by stakeholder: Executive +$83,327.81M, Intelligence +$30,075.35M, Finance +$11,686.01M, General +$21,646.90M, **Public −$5,937.11M**.
+
+| Weight placed against the Public on | Minimum weight h | Public may have up to |
+|---|---|---|
+| Executive only | 6.65% | 93.35% |
+| Intelligence only | 16.49% | 83.51% |
+| General only | 21.52% | 78.48% |
+| Finance only | 33.69% | 66.31% |
+| The other four equally | 13.93% | 86.07% |
+
+So the recommended portfolio beats doing nothing unless the Public gets more than about **66–93%** of the weight (old: 62–92%).
+
+**Pooled scaling factor λ** (multiply the pooled path by λ):
+- It **stops beating doing nothing below λ = 0.3066**, a mean annual war probability of 6.50% against the pooled 21.2% (old greedy portfolio: λ = 0.3109). The forecasts would have to be about 3.3 times too high.
+- It is **the best portfolio in the set for λ ∈ [0.6988, 1.7689]**, i.e. mean annual war probability 14.8%–37.5%. Below 0.6988 the median optimum, the Finance optimum and then progressively leaner portfolios take over, down to the single AD battery for λ ∈ [0.1441, 0.1908] and doing nothing below 0.1441. Above 1.7689 the Executive optimum takes over. (Old: the greedy portfolio was best only for λ ≥ 0.9723.) Only λ = 1 is a proven optimum. At other λ the set was not optimised for that scaled path, so this range is an upper bound on where the recommended portfolio is truly optimal.
+
+### R8. What changed, in one paragraph
+
+The new recommended portfolio is better on the pooled forecast by $3,780.84M, and close to optimal for three of the five forecasters. It is therefore best in a much larger share of weightings (74.5% vs 47.0% under uniform weights) and its typical regret is less than half the old one ($92M mean vs $249M). The headline robustness numbers got **harsher**, not softer, where they are measured against proven optima. Worst-case regret is now $6,010.63M for the recommended portfolio and $4,961.75M for the best minimax portfolio found (old: $5,881M and $3,707M), and EVPI is $1,773M (old: $1,543M). That is because the benchmark is honest now, not because the decision got worse. The one real weakness is unchanged: if The Public is right, any substantial portfolio is money wasted. The choice between the recommended portfolio (lowest expected cost and expected regret) and the minimax portfolio (lowest worst-case regret, $1,208M dearer on the pooled forecast) is a choice of decision criterion, not of maths.
+
+### R9. Limitations of the refresh
+
+1. **Intelligence vertex not closed.** After two 600 s attempts the gap is $124.84M. Regrets at that vertex may be understated by up to that amount, and EVPI may be up to $24.97M higher (≤ $1,798.22M).
+2. **The minimax-regret MILP hit its time limit.** The true tier-2 minimax regret is in [$4,439.65M, $4,961.75M].
+3. **Interior weightings are not optimised.** P(best) is an upper bound; interior regrets, EVSI (q < 1) and the Dirichlet EVPI are lower bounds.
+4. **"Optimal" means optimal within tier 2.** That is every window, with drones from factory year + 2, as in Workstream A. The engine-permissive drone timing (tier2_early_drones) was not used.
+5. **The Public's solve used a 20 s limit** (it was the smoke test). It proved optimality in 5 s, so this changes nothing.
+6. Everything else in section 9 below (risk-neutral, undiscounted, linear pools only, Dirichlet as a modelling choice) still applies.
+
+---
+
+## Original analysis (Workstream B, 22 Dec, greedy portfolio as focus; kept as history)
+
+The text below is the original Workstream B write-up. Its "recommended portfolio" is the old greedy portfolio ($54,988.55M), and its regrets are measured against 21 greedy-generated portfolios. The refresh above supersedes its numbers.
+
 **Question.** The case gives five stakeholder forecasts of the annual war probability, and they disagree by an order of magnitude. The recommended portfolio was chosen using the equal-weight average of the five. How much does that choice matter, and how would the decision look under other reasonable ways of handling the disagreement?
 
 **Code:** `src/analysis/forecast_uncertainty/`. **Outputs:** `results/forecast_uncertainty/`. **Tests:** `tests/test_forecast_uncertainty.py`.

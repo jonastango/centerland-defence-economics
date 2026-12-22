@@ -1,0 +1,9 @@
+lambda_from,lambda_to,best_portfolio,mean_annual_war_prob_from,mean_annual_war_prob_to
+0.0,0.1441,Do nothing,0.0,0.0305
+0.1441,0.1908,MILP optimum on Public,0.0305,0.0404
+0.1908,0.264,v1 P18,0.0404,0.056
+0.264,0.4737,v1 P19,0.056,0.1004
+0.4737,0.6317,MILP optimum on Finance,0.1004,0.1339
+0.6317,0.6988,MILP optimum on Median of five,0.1339,0.1482
+0.6988,1.7689,"Recommended (MILP optimum, pooled)",0.1482,0.375
+1.7689,3.0,MILP optimum on Executive,0.375,0.636

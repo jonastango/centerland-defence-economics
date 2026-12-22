@@ -1,0 +1,4 @@
+[Intelligence Director] built in 34s; warm start = MILP optimum intelligence_director ($50,419.99M); solving <= 600s
+[Intelligence Director] obj $50,308.39M bound $50,183.54M gap $124.84M (HighsModelStatus.kTimeLimit, 601s); engine diff -3.64e-11; feasible=True
+[minimax] built in 17s; warm start = MILP optimum median_of_five (max regret $5,273.96M)
+[minimax] obj $4,961.75M bound $4,439.65M (HighsModelStatus.kTimeLimit, 602s); engine max regret $4,961.75M

@@ -1,0 +1,613 @@
+{
+  "n_candidates_unique": 27,
+  "candidate_members": {
+    "Do nothing": [
+      "Do nothing"
+    ],
+    "Recommended (MILP optimum, pooled)": [
+      "Recommended (MILP optimum, pooled)",
+      "MILP optimum on General"
+    ],
+    "Greedy benchmark (old recommendation)": [
+      "Greedy benchmark (old recommendation)",
+      "v1 greedy on pooled"
+    ],
+    "MILP optimum on Executive": [
+      "MILP optimum on Executive"
+    ],
+    "MILP optimum on Intelligence": [
+      "MILP optimum on Intelligence"
+    ],
+    "MILP optimum on Median of five": [
+      "MILP optimum on Median of five"
+    ],
+    "MILP optimum on Finance": [
+      "MILP optimum on Finance"
+    ],
+    "MILP optimum on Public": [
+      "MILP optimum on Public",
+      "v1 P06"
+    ],
+    "MILP minimax-regret (tier 2)": [
+      "MILP minimax-regret (tier 2)"
+    ],
+    "v1 P02": [
+      "v1 P02"
+    ],
+    "v1 P03": [
+      "v1 P03"
+    ],
+    "v1 P04": [
+      "v1 P04"
+    ],
+    "v1 P05": [
+      "v1 P05"
+    ],
+    "v1 P07": [
+      "v1 P07"
+    ],
+    "v1 P08": [
+      "v1 P08"
+    ],
+    "v1 P09": [
+      "v1 P09"
+    ],
+    "v1 P10": [
+      "v1 P10"
+    ],
+    "v1 P11": [
+      "v1 P11"
+    ],
+    "v1 P12": [
+      "v1 P12"
+    ],
+    "v1 P13": [
+      "v1 P13"
+    ],
+    "v1 P14": [
+      "v1 P14"
+    ],
+    "v1 P15": [
+      "v1 P15"
+    ],
+    "v1 P16": [
+      "v1 P16"
+    ],
+    "v1 P17": [
+      "v1 P17"
+    ],
+    "v1 P18": [
+      "v1 P18"
+    ],
+    "v1 P19": [
+      "v1 P19"
+    ],
+    "v1 P20": [
+      "v1 P20"
+    ]
+  },
+  "focus": "Recommended (MILP optimum, pooled)",
+  "benchmark": "Greedy benchmark (old recommendation)",
+  "milp_per_forecast": [
+    {
+      "forecast": "Defence Industry Executive",
+      "status": "Optimal",
+      "objective_M": 103849.6875,
+      "dual_bound_M": 103849.6875,
+      "gap_abs_M": 0.0,
+      "gap_rel": 1.401247859158642e-16,
+      "proven_optimal": true,
+      "solve_seconds": 207.1,
+      "nodes": 11,
+      "build_and_tighten_seconds": 29.6,
+      "time_limit_s": 600.0,
+      "warm_start": "Recommended (MILP optimum, pooled)",
+      "warm_start_total_M": 103859.69,
+      "engine_total_M": 103849.6875,
+      "milp_minus_engine_M": -3.346940502524376e-10,
+      "agrees_with_engine": true,
+      "feasible": true,
+      "optimum_spend_M": 12480.0,
+      "recommended_total_M": 103859.69,
+      "recommended_excess_M": 10.0,
+      "greedy_benchmark_total_M": 116933.62,
+      "do_nothing_M": 187187.5,
+      "optimum_measures": "ad E10:G12@2027i; ad G13:I15@2027i; ad L2:N4@2027i; ad M8:O10@2027i; ad J8:L10@2027i; ad A9:C11@2027i; ad AA2:AC4@2027i; fighter Q3:Z12@2027i; tank F10:G11@2027i; tank H14:I15@2027i; tank Q6:R7@2027i; tank V5:W6@2027i; tank V7:W8@2027i; tank P11:Q12@2027i; tank X6:Y7@2027i; radar D9:J15@2027i; radar M2:S8@2027i; hardening P11@2027i"
+    },
+    {
+      "forecast": "Intelligence Director",
+      "status": "TimeLimit",
+      "objective_M": 50308.3856,
+      "dual_bound_M": 50183.545,
+      "gap_abs_M": 124.8407,
+      "gap_rel": 0.002481508663390444,
+      "proven_optimal": false,
+      "solve_seconds": 600.8,
+      "nodes": 6853,
+      "build_and_tighten_seconds": 34.3,
+      "time_limit_s": 600.0,
+      "warm_start": "MILP optimum intelligence_director",
+      "warm_start_total_M": 50419.99,
+      "engine_total_M": 50308.3856,
+      "milp_minus_engine_M": -3.637978807091713e-11,
+      "agrees_with_engine": true,
+      "feasible": true,
+      "optimum_spend_M": 12428.0,
+      "recommended_total_M": 53035.9,
+      "recommended_excess_M": 2727.52,
+      "greedy_benchmark_total_M": 52084.76,
+      "do_nothing_M": 83111.25,
+      "optimum_measures": "fighter Q3:Z12@2027i; tank F10:G11@2027; tank H14:I15@2027i; tank Q6:R7@2027; tank L3:M4@2027i; tank V5:W6@2028; tank V7:W8@2028i; tank X6:Y7@2028; tank J9:K10@2028i; radar N2:T8@2028; radar E10:K16@2029i; hardening A10@2027; hardening E10@2027; hardening P11@2027; hardening A9@2028; factory (site S3:S4)@2027i; 59 drones; diplomacy 2030,2031"
+    },
+    {
+      "forecast": "Median of five",
+      "status": "TimeLimit",
+      "objective_M": 38309.368,
+      "dual_bound_M": 38275.0325,
+      "gap_abs_M": 34.3355,
+      "gap_rel": 0.000896270242777443,
+      "proven_optimal": false,
+      "solve_seconds": 600.9,
+      "nodes": 1773,
+      "build_and_tighten_seconds": 44.9,
+      "time_limit_s": 600.0,
+      "warm_start": "MILP optimum minister_of_finance",
+      "warm_start_total_M": 38371.98,
+      "engine_total_M": 38309.368,
+      "milp_minus_engine_M": -6.693881005048752e-10,
+      "agrees_with_engine": true,
+      "feasible": true,
+      "optimum_spend_M": 11298.0,
+      "recommended_total_M": 38410.35,
+      "recommended_excess_M": 100.98,
+      "greedy_benchmark_total_M": 40477.94,
+      "do_nothing_M": 53161.25,
+      "optimum_measures": "ad E10:G12@2027i; ad G14:I16@2027i; ad L2:N4@2027i; fighter Q3:Z12@2027i; tank F10:G11@2027; tank H14:I15@2027i; tank Q6:R7@2027i; tank W6:X7@2027i; tank U5:V6@2027i; tank J9:K10@2027i; radar E10:K16@2027i; radar M2:S8@2027i; hardening A9@2027i; hardening A10@2027i; hardening P11@2027i; factory (site S3:S4)@2027i; 34 drones"
+    },
+    {
+      "forecast": "Minister of Finance",
+      "status": "Optimal",
+      "objective_M": 35367.13,
+      "dual_bound_M": 35367.13,
+      "gap_abs_M": 0.0,
+      "gap_rel": 2.0572654931807833e-16,
+      "proven_optimal": true,
+      "solve_seconds": 404.2,
+      "nodes": 2886,
+      "build_and_tighten_seconds": 20.6,
+      "time_limit_s": 600.0,
+      "warm_start": "Recommended (MILP optimum, pooled)",
+      "warm_start_total_M": 35485.24,
+      "engine_total_M": 35367.13,
+      "milp_minus_engine_M": -2.2482709027826786e-09,
+      "agrees_with_engine": true,
+      "feasible": true,
+      "optimum_spend_M": 10170.0,
+      "recommended_total_M": 35485.24,
+      "recommended_excess_M": 118.11,
+      "greedy_benchmark_total_M": 37595.51,
+      "do_nothing_M": 47171.25,
+      "optimum_measures": "ad E10:G12@2027i; ad G14:I16@2027i; ad L2:N4@2027; fighter Q3:Z12@2027i; tank F10:G11@2027i; tank H14:I15@2027i; tank Q6:R7@2027i; tank V5:W6@2027i; tank J9:K10@2027i; radar E10:K16@2027i; radar M2:S8@2027; hardening P11@2027i; factory (site S3:S4)@2027i; 36 drones"
+    },
+    {
+      "forecast": "The General",
+      "status": "Optimal",
+      "objective_M": 44991.8487,
+      "dual_bound_M": 44991.8487,
+      "gap_abs_M": 0.0,
+      "gap_rel": 1.6171724026306948e-16,
+      "proven_optimal": true,
+      "solve_seconds": 126.4,
+      "nodes": 1,
+      "build_and_tighten_seconds": 18.6,
+      "time_limit_s": 600.0,
+      "warm_start": "Recommended (MILP optimum, pooled)",
+      "warm_start_total_M": 44991.85,
+      "engine_total_M": 44991.8487,
+      "milp_minus_engine_M": -3.637978807091713e-11,
+      "agrees_with_engine": true,
+      "feasible": true,
+      "optimum_spend_M": 12450.0,
+      "recommended_total_M": 44991.85,
+      "recommended_excess_M": 0.0,
+      "greedy_benchmark_total_M": 49792.48,
+      "do_nothing_M": 66638.75,
+      "optimum_measures": "ad E10:G12@2027i; ad G13:I15@2027i; ad L2:N4@2027i; ad M8:O10@2027i; ad J8:L10@2027i; ad AA2:AC4@2027i; fighter Q3:Z12@2027i; tank F10:G11@2027i; tank H14:I15@2027i; tank Q6:R7@2027i; tank V5:W6@2027i; tank V7:W8@2027i; tank P11:Q12@2027i; tank X6:Y7@2027i; radar D9:J15@2027i; radar M2:S8@2027i; hardening A9@2027i; hardening A10@2027i; hardening P11@2027i"
+    },
+    {
+      "forecast": "The Public",
+      "status": "Optimal",
+      "objective_M": 12655.23,
+      "dual_bound_M": 12655.23,
+      "gap_abs_M": -0.0,
+      "gap_rel": -1.4373420345152612e-16,
+      "proven_optimal": true,
+      "solve_seconds": 4.8,
+      "nodes": 1,
+      "build_and_tighten_seconds": 24.7,
+      "time_limit_s": 20.0,
+      "warm_start": "v1 P06",
+      "warm_start_total_M": 12655.23,
+      "engine_total_M": 12655.23,
+      "milp_minus_engine_M": -7.275957614183426e-12,
+      "agrees_with_engine": true,
+      "feasible": true,
+      "optimum_spend_M": 650.0,
+      "recommended_total_M": 18665.86,
+      "recommended_excess_M": 6010.63,
+      "greedy_benchmark_total_M": 18536.38,
+      "do_nothing_M": 12728.75,
+      "optimum_measures": "ad V5:X7@2027"
+    }
+  ],
+  "vertex_benchmark_M": {
+    "Defence Industry Executive": 103849.69,
+    "Intelligence Director": 50308.39,
+    "Minister of Finance": 35367.13,
+    "The General": 44991.85,
+    "The Public": 12655.23
+  },
+  "vertex_dual_bound_M": {
+    "Defence Industry Executive": 103849.69,
+    "Intelligence Director": 50183.54,
+    "Minister of Finance": 35367.13,
+    "The General": 44991.85,
+    "The Public": 12655.23
+  },
+  "vertex_max_regret_understatement_M": {
+    "Defence Industry Executive": 0.0,
+    "Intelligence Director": 124.8407,
+    "Minister of Finance": 0.0,
+    "The General": 0.0,
+    "The Public": 0.0
+  },
+  "best_in_set_by_stakeholder": {
+    "Defence Industry Executive": {
+      "portfolio": "MILP optimum on Executive",
+      "cost_M": 103849.69
+    },
+    "Intelligence Director": {
+      "portfolio": "MILP optimum on Intelligence",
+      "cost_M": 50308.39
+    },
+    "Minister of Finance": {
+      "portfolio": "MILP optimum on Finance",
+      "cost_M": 35367.13
+    },
+    "The General": {
+      "portfolio": "Recommended (MILP optimum, pooled)",
+      "cost_M": 44991.85
+    },
+    "The Public": {
+      "portfolio": "MILP optimum on Public",
+      "cost_M": 12655.23
+    }
+  },
+  "recommended_cost_by_stakeholder_M": {
+    "Defence Industry Executive": 103859.69,
+    "Intelligence Director": 53035.9,
+    "Minister of Finance": 35485.24,
+    "The General": 44991.85,
+    "The Public": 18665.86
+  },
+  "greedy_benchmark_cost_by_stakeholder_M": {
+    "Defence Industry Executive": 116933.62,
+    "Intelligence Director": 52084.76,
+    "Minister of Finance": 37595.51,
+    "The General": 49792.48,
+    "The Public": 18536.38
+  },
+  "do_nothing_cost_by_stakeholder_M": {
+    "Defence Industry Executive": 187187.5,
+    "Intelligence Director": 83111.25,
+    "Minister of Finance": 47171.25,
+    "The General": 66638.75,
+    "The Public": 12728.75
+  },
+  "uniform_dirichlet": {
+    "p_recommended_best": 0.7449,
+    "p_recommended_best_se": 0.001,
+    "mean_regret_M": 92.3,
+    "p95_regret_M": 538.3,
+    "p_beats_do_nothing": 0.9991
+  },
+  "dirichlet_recommended": [
+    {
+      "portfolio": "Recommended (MILP optimum, pooled)",
+      "alpha": 1.0,
+      "n_draws": 200000,
+      "p_best": 0.744935,
+      "p_best_se": 0.0009746969933651175,
+      "mean_regret_M": 92.3,
+      "mean_regret_se_M": 0.6,
+      "median_regret_M": 0.0,
+      "p95_regret_M": 538.3,
+      "max_regret_sampled_M": 4870.2,
+      "p_beats_do_nothing": 0.99912,
+      "most_often_best": "Recommended (MILP optimum, pooled)",
+      "most_often_best_share": 0.744935
+    },
+    {
+      "portfolio": "Recommended (MILP optimum, pooled)",
+      "alpha": 0.5,
+      "n_draws": 200000,
+      "p_best": 0.611485,
+      "p_best_se": 0.00108988782628076,
+      "mean_regret_M": 252.9,
+      "mean_regret_se_M": 1.4,
+      "median_regret_M": 0.0,
+      "p95_regret_M": 1560.7,
+      "max_regret_sampled_M": 5889.1,
+      "p_beats_do_nothing": 0.98872,
+      "most_often_best": "Recommended (MILP optimum, pooled)",
+      "most_often_best_share": 0.611485
+    },
+    {
+      "portfolio": "Recommended (MILP optimum, pooled)",
+      "alpha": 2.0,
+      "n_draws": 200000,
+      "p_best": 0.85995,
+      "p_best_se": 0.0007760025692612107,
+      "mean_regret_M": 26.6,
+      "mean_regret_se_M": 0.2,
+      "median_regret_M": 0.0,
+      "p95_regret_M": 197.7,
+      "max_regret_sampled_M": 3440.5,
+      "p_beats_do_nothing": 0.99998,
+      "most_often_best": "Recommended (MILP optimum, pooled)",
+      "most_often_best_share": 0.85995
+    },
+    {
+      "portfolio": "Recommended (MILP optimum, pooled)",
+      "alpha": 5.0,
+      "n_draws": 200000,
+      "p_best": 0.96482,
+      "p_best_se": 0.00041196096659756485,
+      "mean_regret_M": 2.9,
+      "mean_regret_se_M": 0.0,
+      "median_regret_M": 0.0,
+      "p95_regret_M": 0.0,
+      "max_regret_sampled_M": 468.2,
+      "p_beats_do_nothing": 1.0,
+      "most_often_best": "Recommended (MILP optimum, pooled)",
+      "most_often_best_share": 0.96482
+    }
+  ],
+  "dirichlet_greedy_benchmark": [
+    {
+      "portfolio": "Greedy benchmark (old recommendation)",
+      "alpha": 1.0,
+      "n_draws": 200000,
+      "p_best": 0.0,
+      "p_best_se": 0.0,
+      "mean_regret_M": 3868.2,
+      "mean_regret_se_M": 4.4,
+      "median_regret_M": 3471.3,
+      "p95_regret_M": 7692.3,
+      "max_regret_sampled_M": 12426.5,
+      "p_beats_do_nothing": 0.998735,
+      "most_often_best": "Recommended (MILP optimum, pooled)",
+      "most_often_best_share": 0.744935
+    },
+    {
+      "portfolio": "Greedy benchmark (old recommendation)",
+      "alpha": 0.5,
+      "n_draws": 200000,
+      "p_best": 0.0,
+      "p_best_se": 0.0,
+      "mean_regret_M": 4036.1,
+      "mean_regret_se_M": 5.5,
+      "median_regret_M": 3340.3,
+      "p95_regret_M": 9223.9,
+      "max_regret_sampled_M": 13039.6,
+      "p_beats_do_nothing": 0.98618,
+      "most_often_best": "Recommended (MILP optimum, pooled)",
+      "most_often_best_share": 0.611485
+    },
+    {
+      "portfolio": "Greedy benchmark (old recommendation)",
+      "alpha": 2.0,
+      "n_draws": 200000,
+      "p_best": 0.0,
+      "p_best_se": 0.0,
+      "mean_regret_M": 3797.5,
+      "mean_regret_se_M": 3.3,
+      "median_regret_M": 3607.5,
+      "p95_regret_M": 6543.5,
+      "max_regret_sampled_M": 11217.1,
+      "p_beats_do_nothing": 0.999975,
+      "most_often_best": "Recommended (MILP optimum, pooled)",
+      "most_often_best_share": 0.85995
+    },
+    {
+      "portfolio": "Greedy benchmark (old recommendation)",
+      "alpha": 5.0,
+      "n_draws": 200000,
+      "p_best": 0.0,
+      "p_best_se": 0.0,
+      "mean_regret_M": 3783.7,
+      "mean_regret_se_M": 2.2,
+      "median_regret_M": 3714.2,
+      "p95_regret_M": 5528.5,
+      "max_regret_sampled_M": 8539.7,
+      "p_beats_do_nothing": 1.0,
+      "most_often_best": "Recommended (MILP optimum, pooled)",
+      "most_often_best_share": 0.96482
+    }
+  ],
+  "minimax_regret": {
+    "pure_minimax_portfolio": "MILP minimax-regret (tier 2)",
+    "pure_minimax_max_regret_M": 4961.75,
+    "pure_minimax_regret_by_stakeholder_M": {
+      "Defence Industry Executive": 4870.0,
+      "Intelligence Director": 4062.48,
+      "Minister of Finance": 235.79,
+      "The General": 777.04,
+      "The Public": 4961.75
+    },
+    "pure_minimax_worst_stakeholder": "The Public",
+    "pure_minimax_measures": "ad E10:G12@2027i; ad G13:I15@2027i; ad L2:N4@2027i; ad M8:O10@2027i; ad AA2:AC4@2027i; fighter Q3:Z12@2027i; tank F10:G11@2027i; tank H14:I15@2027i; tank Q6:R7@2027i; tank V5:W6@2027i; tank P11:Q12@2027i; tank J9:K10@2027i; radar D9:J15@2027; radar M2:S8@2027i; hardening A9@2027i; hardening A10@2027i",
+    "pure_minimax_spend_M": 10970.0,
+    "pure_minimax_cost_by_stakeholder_M": {
+      "Defence Industry Executive": 108719.69,
+      "Intelligence Director": 54370.86,
+      "Minister of Finance": 35602.92,
+      "The General": 45768.89,
+      "The Public": 17616.98
+    },
+    "pure_minimax_cost_pooled_M": 52415.87,
+    "recommended_max_regret_M": 6010.63,
+    "recommended_regret_by_stakeholder_M": {
+      "Defence Industry Executive": 10.0,
+      "Intelligence Director": 2727.52,
+      "Minister of Finance": 118.11,
+      "The General": 0.0,
+      "The Public": 6010.63
+    },
+    "recommended_worst_stakeholder": "The Public",
+    "recommended_max_regret_rank": 3,
+    "greedy_benchmark_max_regret_M": 13083.93,
+    "do_nothing_max_regret_M": 83337.81,
+    "mixed_minimax_max_regret_M": 4849.31,
+    "mixed_minimax_weights": {
+      "Recommended (MILP optimum, pooled)": 0.2569,
+      "MILP optimum on Finance": 0.7431
+    },
+    "note": "Max regret over the simplex equals the max over the five stakeholder vertices (regret is convex in w). At the vertices the benchmark is the tier-2 MILP optimum, so each candidate's max regret is exact (within the solves' gaps); the minimax choice is the best of the candidate set, not of all portfolios."
+  },
+  "value_of_information": {
+    "prior": "equal (1/5 each) over 'which stakeholder is right'",
+    "best_without_info": "Recommended (MILP optimum, pooled)",
+    "expected_cost_without_info_M": 51207.71,
+    "expected_cost_with_perfect_info_M": 49434.46,
+    "evpi_M": 1773.25,
+    "evpi_upper_bound_from_dual_bounds_M": 1798.22,
+    "best_given_each_stakeholder": {
+      "Defence Industry Executive": "MILP optimum on Executive",
+      "Intelligence Director": "MILP optimum on Intelligence",
+      "Minister of Finance": "MILP optimum on Finance",
+      "The General": "Recommended (MILP optimum, pooled)",
+      "The Public": "MILP optimum on Public"
+    },
+    "recommended_expected_regret_equal_prior_M": 1773.25,
+    "evpi_if_weights_dirichlet_M": {
+      "alpha=1": {
+        "evpi": 119.1,
+        "se": 26.4,
+        "best_without_info": "Recommended (MILP optimum, pooled)"
+      },
+      "alpha=0.5": {
+        "evpi": 220.5,
+        "se": 34.8,
+        "best_without_info": "Recommended (MILP optimum, pooled)"
+      },
+      "alpha=2": {
+        "evpi": 26.4,
+        "se": 19.4,
+        "best_without_info": "Recommended (MILP optimum, pooled)"
+      },
+      "alpha=5": {
+        "evpi": 7.1,
+        "se": 12.6,
+        "best_without_info": "Recommended (MILP optimum, pooled)"
+      }
+    },
+    "imperfect_signal_value_M": [
+      {
+        "signal_accuracy": 0.2,
+        "value_M": -0.0
+      },
+      {
+        "signal_accuracy": 0.3,
+        "value_M": 0.0
+      },
+      {
+        "signal_accuracy": 0.4,
+        "value_M": 0.0
+      },
+      {
+        "signal_accuracy": 0.5,
+        "value_M": 0.84
+      },
+      {
+        "signal_accuracy": 0.6,
+        "value_M": 102.21
+      },
+      {
+        "signal_accuracy": 0.7,
+        "value_M": 291.44
+      },
+      {
+        "signal_accuracy": 0.8,
+        "value_M": 678.12
+      },
+      {
+        "signal_accuracy": 0.9,
+        "value_M": 1138.37
+      },
+      {
+        "signal_accuracy": 1.0,
+        "value_M": 1773.25
+      }
+    ]
+  },
+  "breakeven": {
+    "savings_by_stakeholder_M": {
+      "Defence Industry Executive": 83327.81,
+      "Intelligence Director": 30075.35,
+      "Minister of Finance": 11686.01,
+      "The General": 21646.9,
+      "The Public": -5937.11
+    },
+    "min_weight_high_side": {
+      "Executive": 0.0665,
+      "Intelligence": 0.1649,
+      "Finance": 0.3369,
+      "General": 0.2152,
+      "Other four, equal split": 0.1393
+    },
+    "max_Public_weight_for_benefit": {
+      "Executive": 0.9335,
+      "Intelligence": 0.8351,
+      "Finance": 0.6631,
+      "General": 0.7848,
+      "Other four, equal split": 0.8607
+    },
+    "scaling_lambda_breakeven_vs_do_nothing": 0.3066,
+    "scaling_mean_annual_war_prob_at_breakeven": 0.065,
+    "greedy_benchmark_scaling_lambda_vs_do_nothing": 0.3109,
+    "pooled_mean_annual_war_prob": 0.212,
+    "lambda_ranges_where_recommended_is_best_in_set": [
+      [
+        0.6988,
+        1.7689
+      ]
+    ],
+    "lambda_range_scanned": [
+      0,
+      3.0
+    ]
+  },
+  "checks": {
+    "affine_vs_evaluate_max_abs_diff_M": 2.9103830456733704e-11,
+    "affine_matches_evaluate_to_0.01M": true,
+    "recommended_pooled_total_M": 51207.71,
+    "recommended_pooled_total_matches_51207.71": true,
+    "recommended_spend_12450": true,
+    "greedy_benchmark_pooled_matches_54988.55": true,
+    "recommended_best_in_set_at_pooled": true,
+    "all_candidates_within_cap": true,
+    "no_payments_after_2031": true,
+    "all_milp_solutions_agree_with_engine": true,
+    "all_milp_solutions_feasible": true,
+    "vertex_best_in_set_equals_milp_incumbent": true,
+    "vertex_best_in_set_not_below_dual_bound": true,
+    "all_regrets_nonnegative": true,
+    "pooled_equals_equal_weights": true,
+    "sampled_regret_never_exceeds_vertex_max": true,
+    "each_vertex_best_has_zero_regret": true
+  },
+  "all_checks_pass": true,
+  "seed": 20261222,
+  "runtime_s": 130.3
+}

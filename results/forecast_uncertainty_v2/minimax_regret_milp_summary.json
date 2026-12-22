@@ -1,0 +1,55 @@
+{
+  "objective_M": 4961.748749999999,
+  "dual_bound_M": 4439.645424169193,
+  "gap_abs_M": 522.1033258308062,
+  "status": "HighsModelStatus.kTimeLimit",
+  "solve_seconds": 602.0510954856873,
+  "nodes": 1106,
+  "time_limit_s": 600.0,
+  "build_seconds": 17.4,
+  "warm_start": "MILP optimum median_of_five",
+  "warm_start_max_regret_M": 5273.962000000007,
+  "engine_regret_by_stakeholder_M": {
+    "Defence Industry Executive": 4870.000000000335,
+    "Intelligence Director": 4062.4756000000416,
+    "Minister of Finance": 235.79125000224303,
+    "The General": 777.0400000000373,
+    "The Public": 4961.748750000006
+  },
+  "engine_max_regret_M": 4961.748750000006,
+  "opt_used_M": {
+    "Defence Industry Executive": 103849.68749999967,
+    "Intelligence Director": 50308.38564999996,
+    "Minister of Finance": 35367.12999999776,
+    "The General": 44991.84874999996,
+    "The Public": 12655.229999999996
+  },
+  "engine_pooled_total_M": 52415.8675,
+  "engine_spend_M": 10970.0,
+  "feasibility": {
+    "no_identical_overlap": true,
+    "cap_holds": true,
+    "no_post_2031": true,
+    "fighter_capital_airport": true,
+    "tank_not_mountain_or_river": true,
+    "radar_on_mountain": true,
+    "ad_centre_in_country": true,
+    "drones_have_factory": true,
+    "drones_bought_once_factory_operational": true,
+    "factory_year_2027_2029": true,
+    "wmp_start_2027_2029": true,
+    "one_drone_per_cell": true,
+    "placement_problems": [],
+    "placement_ok": true,
+    "identical_overlap_free": true,
+    "annual_spend": [
+      2434.0,
+      2134.0,
+      2134.0,
+      2134.0,
+      2134.0
+    ],
+    "post2031": 0.0,
+    "all_ok": true
+  }
+}
