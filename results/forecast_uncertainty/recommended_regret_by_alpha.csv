@@ -1,0 +1,5 @@
+alpha,n_draws,p_recommended_best,mean_regret_M,mean_regret_se_M,median_regret_M,p95_regret_M,max_regret_sampled_M,p_beats_do_nothing,most_often_best,most_often_best_share
+1.0,200000,0.469495,248.9,1.0,12.3,1180.6,4839.9,0.998735,Recommended (greedy on pooled),0.469495
+0.5,200000,0.43134,421.0,1.6,55.2,1971.8,5776.2,0.98618,Recommended (greedy on pooled),0.43134
+2.0,200000,0.50593,136.5,0.6,0.0,682.4,3905.0,0.999975,Recommended (greedy on pooled),0.50593
+5.0,200000,0.55794,51.8,0.3,0.0,311.6,1525.9,1.0,Recommended (greedy on pooled),0.55794

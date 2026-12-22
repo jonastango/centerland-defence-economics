@@ -1,0 +1,258 @@
+{
+  "n_candidates_unique": 21,
+  "n_greedy_runs": 45,
+  "recommended_is_best_in_set_at_pooled": true,
+  "best_in_set_at_pooled": "Recommended (greedy on pooled)",
+  "best_in_set_at_pooled_cost_M": 54988.55,
+  "recommended_cost_by_stakeholder_M": {
+    "Defence Industry Executive": 116933.62,
+    "Intelligence Director": 52084.76,
+    "Minister of Finance": 37595.51,
+    "The General": 49792.48,
+    "The Public": 18536.38
+  },
+  "do_nothing_cost_by_stakeholder_M": {
+    "Defence Industry Executive": 187187.5,
+    "Intelligence Director": 83111.25,
+    "Minister of Finance": 47171.25,
+    "The General": 66638.75,
+    "The Public": 12728.75
+  },
+  "best_in_set_by_stakeholder": {
+    "Defence Industry Executive": {
+      "portfolio": "Recommended (greedy on pooled)",
+      "cost_M": 116933.62,
+      "greedy_on_this_forecast_cost_M": 122724.33
+    },
+    "Intelligence Director": {
+      "portfolio": "P03",
+      "cost_M": 52079.62,
+      "greedy_on_this_forecast_cost_M": 52079.62
+    },
+    "Minister of Finance": {
+      "portfolio": "P04",
+      "cost_M": 36470.97,
+      "greedy_on_this_forecast_cost_M": 36470.97
+    },
+    "The General": {
+      "portfolio": "P13",
+      "cost_M": 49088.48,
+      "greedy_on_this_forecast_cost_M": 49118.29
+    },
+    "The Public": {
+      "portfolio": "P06",
+      "cost_M": 12655.23,
+      "greedy_on_this_forecast_cost_M": 12655.23
+    }
+  },
+  "uniform_dirichlet": {
+    "p_recommended_best": 0.4695,
+    "p_recommended_best_se": 0.0011,
+    "mean_regret_M": 248.9,
+    "p95_regret_M": 1180.6,
+    "p_beats_do_nothing": 0.9987
+  },
+  "dirichlet_sensitivity": [
+    {
+      "alpha": 1.0,
+      "n_draws": 200000,
+      "p_recommended_best": 0.469495,
+      "mean_regret_M": 248.9,
+      "mean_regret_se_M": 1.0,
+      "median_regret_M": 12.3,
+      "p95_regret_M": 1180.6,
+      "max_regret_sampled_M": 4839.9,
+      "p_beats_do_nothing": 0.998735,
+      "most_often_best": "Recommended (greedy on pooled)",
+      "most_often_best_share": 0.469495
+    },
+    {
+      "alpha": 0.5,
+      "n_draws": 200000,
+      "p_recommended_best": 0.43134,
+      "mean_regret_M": 421.0,
+      "mean_regret_se_M": 1.6,
+      "median_regret_M": 55.2,
+      "p95_regret_M": 1971.8,
+      "max_regret_sampled_M": 5776.2,
+      "p_beats_do_nothing": 0.98618,
+      "most_often_best": "Recommended (greedy on pooled)",
+      "most_often_best_share": 0.43134
+    },
+    {
+      "alpha": 2.0,
+      "n_draws": 200000,
+      "p_recommended_best": 0.50593,
+      "mean_regret_M": 136.5,
+      "mean_regret_se_M": 0.6,
+      "median_regret_M": 0.0,
+      "p95_regret_M": 682.4,
+      "max_regret_sampled_M": 3905.0,
+      "p_beats_do_nothing": 0.999975,
+      "most_often_best": "Recommended (greedy on pooled)",
+      "most_often_best_share": 0.50593
+    },
+    {
+      "alpha": 5.0,
+      "n_draws": 200000,
+      "p_recommended_best": 0.55794,
+      "mean_regret_M": 51.8,
+      "mean_regret_se_M": 0.3,
+      "median_regret_M": 0.0,
+      "p95_regret_M": 311.6,
+      "max_regret_sampled_M": 1525.9,
+      "p_beats_do_nothing": 1.0,
+      "most_often_best": "Recommended (greedy on pooled)",
+      "most_often_best_share": 0.55794
+    }
+  ],
+  "minimax_regret": {
+    "pure_minimax_portfolio": "P20",
+    "pure_minimax_max_regret_M": 3706.99,
+    "pure_minimax_worst_stakeholder": "The Public",
+    "pure_minimax_measures": "FJQ3:Z12@2027; FACTORY@2027; TKF10:G11@2027i; TKH14:I15@2028; RDM2:S8@2028; DIP2028@2028; TKW6:X7@2028; RDE10:K16@2029; HP11@2028i; TKQ6:R7@2029; 55 drones@2029",
+    "pure_minimax_cost_by_stakeholder_M": {
+      "Defence Industry Executive": 120607.44,
+      "Intelligence Director": 54335.06,
+      "Minister of Finance": 36715.55,
+      "The General": 49151.95,
+      "The Public": 16362.22
+    },
+    "pure_minimax_cost_pooled_M": 55434.44,
+    "recommended_max_regret_M": 5881.15,
+    "recommended_worst_stakeholder": "The Public",
+    "do_nothing_max_regret_M": 70253.88,
+    "mixed_minimax_max_regret_M": 3696.8,
+    "mixed_minimax_weights": {
+      "P05": 0.0334,
+      "P20": 0.9666
+    },
+    "note": "Max regret over the simplex equals max over the five stakeholders (regret is convex in w). Regret is measured against the best portfolio in the candidate set."
+  },
+  "value_of_information": {
+    "prior": "equal (1/5 each) over 'which stakeholder is right'",
+    "best_without_info": "Recommended (greedy on pooled)",
+    "expected_cost_without_info_M": 54988.55,
+    "expected_cost_with_perfect_info_M": 53445.58,
+    "evpi_M": 1542.96,
+    "best_given_each_stakeholder": {
+      "Defence Industry Executive": "Recommended (greedy on pooled)",
+      "Intelligence Director": "P03",
+      "Minister of Finance": "P04",
+      "The General": "P13",
+      "The Public": "P06"
+    },
+    "recommended_expected_regret_equal_prior_M": 1542.96,
+    "evpi_if_weights_dirichlet_M": {
+      "alpha=1": {
+        "evpi": 279.9,
+        "se": 31.0,
+        "best_without_info": "Recommended (greedy on pooled)"
+      },
+      "alpha=0.5": {
+        "evpi": 383.4,
+        "se": 40.7,
+        "best_without_info": "Recommended (greedy on pooled)"
+      },
+      "alpha=2": {
+        "evpi": 135.1,
+        "se": 22.8,
+        "best_without_info": "Recommended (greedy on pooled)"
+      },
+      "alpha=5": {
+        "evpi": 54.7,
+        "se": 14.7,
+        "best_without_info": "Recommended (greedy on pooled)"
+      }
+    },
+    "imperfect_signal_value_M": [
+      {
+        "signal_accuracy": 0.2,
+        "value_M": -0.0
+      },
+      {
+        "signal_accuracy": 0.3,
+        "value_M": 9.87
+      },
+      {
+        "signal_accuracy": 0.4,
+        "value_M": 65.31
+      },
+      {
+        "signal_accuracy": 0.5,
+        "value_M": 158.46
+      },
+      {
+        "signal_accuracy": 0.6,
+        "value_M": 310.88
+      },
+      {
+        "signal_accuracy": 0.7,
+        "value_M": 496.37
+      },
+      {
+        "signal_accuracy": 0.8,
+        "value_M": 742.46
+      },
+      {
+        "signal_accuracy": 0.9,
+        "value_M": 1061.86
+      },
+      {
+        "signal_accuracy": 1.0,
+        "value_M": 1542.96
+      }
+    ]
+  },
+  "breakeven": {
+    "savings_by_stakeholder_M": {
+      "Defence Industry Executive": 70253.88,
+      "Intelligence Director": 31026.49,
+      "Minister of Finance": 9575.74,
+      "The General": 16846.27,
+      "The Public": -5807.63
+    },
+    "max_Public_weight_for_benefit": {
+      "Executive": 0.9236,
+      "Intelligence": 0.8423,
+      "Finance": 0.6225,
+      "General": 0.7436,
+      "Other four, equal split": 0.8461
+    },
+    "min_weight_high_side": {
+      "Executive": 0.0764,
+      "Intelligence": 0.1577,
+      "Finance": 0.3775,
+      "General": 0.2564,
+      "Other four, equal split": 0.1539,
+      "{Executive, Intelligence} vs {Finance, General, Public}, equal within": 0.0
+    },
+    "scaling_lambda_breakeven_vs_do_nothing": 0.3109,
+    "scaling_mean_annual_war_prob_at_breakeven": 0.0659,
+    "pooled_mean_annual_war_prob": 0.212,
+    "lambda_ranges_where_recommended_is_best_in_set": [
+      [
+        0.9723,
+        3.0
+      ]
+    ],
+    "lambda_range_scanned": [
+      0,
+      3.0
+    ]
+  },
+  "checks": {
+    "affine_vs_evaluate_max_abs_diff_M": 2.9103830456733704e-11,
+    "affine_matches_evaluate_to_0.01M": true,
+    "recommended_pooled_total_M": 54988.55,
+    "recommended_pooled_total_matches_54988.55": true,
+    "recommended_spend_11000": true,
+    "all_candidates_within_cap": true,
+    "pooled_equals_equal_weights": true,
+    "sampled_regret_never_exceeds_vertex_max": true,
+    "all_regrets_nonnegative": true
+  },
+  "all_checks_pass": true,
+  "seed": 20261222,
+  "runtime_s": 6.4
+}
