@@ -1,0 +1,2 @@
+{"label": "H=1000", "tier": "tier1", "objective": 52064.5523, "bound": 52064.5523, "gap": 0.0, "secs": 73.2, "status": "HighsModelStatus.kOptimal", "healthcare": 3700.0, "diff": -5.093170329928398e-11, "ok": true, "warm": "greedy benchmark"}
+{"label": "H=900", "tier": "tier1", "objective": 52362.2292, "bound": 52320.371, "gap": 41.8582, "secs": 600.1, "status": "HighsModelStatus.kTimeLimit", "healthcare": 3170.0, "diff": -2.270098775625229e-09, "ok": true, "warm": "tier1 H=1000 (repaired)"}

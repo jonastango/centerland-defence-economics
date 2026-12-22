@@ -1,0 +1,169 @@
+{
+  "label": "H=700",
+  "H": 700.0,
+  "v": 1.0,
+  "cap": 2200.0,
+  "tier": "tier2",
+  "assignment": {
+    "b": [
+      [
+        "ad",
+        4,
+        2027,
+        true
+      ],
+      [
+        "ad",
+        12,
+        2027,
+        true
+      ],
+      [
+        "ad",
+        28,
+        2027,
+        true
+      ],
+      [
+        "ad",
+        60,
+        2027,
+        true
+      ],
+      [
+        "ad",
+        61,
+        2027,
+        true
+      ],
+      [
+        "ad",
+        80,
+        2027,
+        true
+      ],
+      [
+        "fighter",
+        0,
+        2027,
+        true
+      ],
+      [
+        "hardening",
+        202,
+        2027,
+        true
+      ],
+      [
+        "hardening",
+        241,
+        2027,
+        true
+      ],
+      [
+        "radar",
+        1,
+        2027,
+        true
+      ],
+      [
+        "radar",
+        5,
+        2027,
+        true
+      ],
+      [
+        "tank",
+        0,
+        2027,
+        true
+      ],
+      [
+        "tank",
+        1,
+        2027,
+        true
+      ],
+      [
+        "tank",
+        2,
+        2027,
+        true
+      ],
+      [
+        "tank",
+        4,
+        2027,
+        true
+      ]
+    ],
+    "fac": null,
+    "wmp": null,
+    "dip": []
+  },
+  "solver": {
+    "status": "TimeLimit",
+    "pulp_best_bound": 51997.42726421599,
+    "highs_model_status": "HighsModelStatus.kTimeLimit",
+    "objective": 52372.45999999988,
+    "dual_bound": 51997.42726421599,
+    "gap_abs": 375.03273578389053,
+    "gap_rel": 0.007160876838397344,
+    "highs_mip_gap": 0.007160876838397206,
+    "nodes": 304,
+    "wall_seconds": 604.2759749889374,
+    "time_limit": 600.0,
+    "warm_start_objective": 52372.460000000014
+  },
+  "engine": {
+    "total_cost": 52372.46000000001,
+    "total_spend": 10830.0,
+    "total_el": 41542.46000000001,
+    "annual_spend": [
+      2166.0,
+      2166.0,
+      2166.0,
+      2166.0,
+      2166.0
+    ],
+    "annual_el": [
+      8778.784,
+      8230.11,
+      8622.02,
+      8073.3460000000005,
+      7838.200000000001
+    ],
+    "annual_healthcare": [
+      666.0,
+      666.0,
+      666.0,
+      666.0,
+      666.0
+    ],
+    "healthcare_total": 3330.0,
+    "defence_budget_used": 7500.0,
+    "post2031": 0.0,
+    "valued_objective": 52372.46000000001
+  },
+  "feasibility": {
+    "no_identical_overlap": true,
+    "cap_holds": true,
+    "no_post_2031": true,
+    "fighter_capital_airport": true,
+    "tank_not_mountain_or_river": true,
+    "radar_on_mountain": true,
+    "ad_centre_in_country": true,
+    "drones_have_factory": true,
+    "drones_bought_once_factory_operational": true,
+    "factory_year_2027_2029": true,
+    "wmp_start_2027_2029": true,
+    "one_drone_per_cell": true,
+    "placement_problems": [],
+    "placement_ok": true,
+    "all_ok": true
+  },
+  "milp_minus_engine": -1.2369127944111824e-10,
+  "warm_start": "recommended (MILP H=1000) (repaired)",
+  "warm_objective": 52372.46000000001,
+  "build_seconds": 23.688395500183105
+}

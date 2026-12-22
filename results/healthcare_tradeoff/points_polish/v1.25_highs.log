@@ -1,0 +1,69 @@
+MIP has 6094 rows; 5962 cols; 47226 nonzeros; 657 integer variables (657 binary)
+Coefficient ranges:
+  Matrix  [8e-01, 7e+04]
+  Cost    [3e-02, 3e+03]
+  Bound   [1e+00, 1e+03] (continuous)
+  Bound   [1e+00, 1e+00] (non-continuous)
+  RHS     [1e+00, 7e+04]
+Assessing feasibility of MIP solution using primal feasibility and integrality tolerances of 1e-06: feasible
+Presolving model
+6094 rows, 5962 cols, 47226 nonzeros 0s
+4863 rows, 4890 cols, 44347 nonzeros 0s
+4531 rows, 4825 cols, 39011 nonzeros 0s
+Presolve reductions: rows 4531(-1563); columns 4825(-1137); nonzeros 39011(-8215) 
+
+Solving MIP model with:
+   4531 rows
+   4825 cols (623 binary, 0 integer, 1 implied int., 4201 continuous, 0 domain fixed)
+   39011 nonzeros
+   Thread count: 2 available cores, 2 logical processors, using up to 1 workers across 1 threads.
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   -11905.125      52445.2075       122.70%        0      0      0         0     0.2s
+         0       0         0   0.00%   51381.778734    52445.2075         2.03%        0      0      0      2392     0.4s
+         0       0         0   0.00%   51420.453502    52445.2075         1.95%     1224     19      0      2533     5.6s
+         0       0         0   0.00%   51427.118834    52445.2075         1.94%     1312     14      0     14491    22.4s
+
+1.0% inactive integer columns, restarting
+Model after restart has 4521 rows, 4814 cols (617 bin., 0 int., 1 impl., 4196 cont., 0 dom.fix.), and 36089 nonzeros
+
+         0       0         0   0.00%   51427.118834    52445.2075         1.94%       14      0      0     14491    22.5s
+         0       0         0   0.00%   51427.118834    52445.2075         1.94%       14     13      0     14600    22.5s
+
+Symmetry detection completed in 0.0s
+Found 26 generator(s)
+
+        11       0         6 100.00%   52445.2075      52445.2075         0.00%       50     15    419     19463    26.6s
+
+Solving report
+  Status            Optimal
+  Primal bound      52445.2075
+  Dual bound        52445.2075
+  Gap               0% (tolerance: 1e-05%)
+  P-D integral      0.88
+  Solution status   feasible
+                    52445.2075 (objective)
+  Timing            26.57
+                    0.58 (Presolve)
+                        MIP    time [calls] = 0.13 [1]
+                        subMIP time [calls] = 0.45 [13]
+                    25.99 (Solve)
+                        MIP    time [calls] = 10.95 [1]
+                        subMIP time [calls] = 15.04 [13]
+                    0.00 (Postsolve)
+                        MIP    time [calls] = 0.00 [1]
+                        subMIP time [calls] = 0.00 [13]
+  Max sub-MIP depth 10
+  Nodes             11
+  Repair LPs        0
+  LP iterations     19463
+                    4116 (strong br.)
+                    193 (separation)
+                    11924 (heuristics)

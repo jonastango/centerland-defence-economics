@@ -1,0 +1,1 @@
+{"label": "v=1.25", "tier": "tier2", "objective": 52445.2075, "bound": 52445.2075, "gap": 0.0, "secs": 241.3, "status": "HighsModelStatus.kOptimal", "healthcare": 4950.0, "diff": 7.275957614183426e-12, "ok": true, "warm": "recommended (MILP H=1000)"}

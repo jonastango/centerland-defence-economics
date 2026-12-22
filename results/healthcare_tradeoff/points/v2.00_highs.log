@@ -1,0 +1,212 @@
+MIP has 20488 rows; 34539 cols; 649482 nonzeros; 10349 integer variables (10349 binary)
+Coefficient ranges:
+  Matrix  [8e-01, 7e+04]
+  Cost    [3e-02, 3e+03]
+  Bound   [1e+00, 1e+03] (continuous)
+  Bound   [1e+00, 1e+00] (non-continuous)
+  RHS     [1e+00, 7e+04]
+Assessing feasibility of MIP solution using primal feasibility and integrality tolerances of 1e-06: feasible
+Presolving model
+20488 rows, 34539 cols, 649482 nonzeros 0s
+17603 rows, 32422 cols, 526459 nonzeros 1s
+Presolve reductions: rows 17603(-2885); columns 32422(-2117); nonzeros 526459(-123023) 
+
+Solving MIP model with:
+   17603 rows
+   32422 cols (9308 binary, 0 integer, 1 implied int., 23113 continuous, 0 domain fixed)
+   526459 nonzeros
+   Thread count: 2 available cores, 2 logical processors, using up to 1 workers across 1 threads.
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   -11905.125      54849.568        121.71%        0      0      0         0     3.4s
+         0       0         0   0.00%   53483.097632    54849.568          2.49%        0      0      0     15452     8.6s
+         0       0         0   0.00%   53507.780956    54849.568          2.45%      159      6      0     15468    14.3s
+         0       0         0   0.00%   53516.68191     54849.568          2.43%      264      9      0     15478    20.0s
+         0       0         0   0.00%   53521.696555    54849.568          2.42%      296     10      0     15482    37.7s
+         0       0         0   0.00%   53538.868247    54849.568          2.39%      358     12      0     15492    43.8s
+         0       0         0   0.00%   53551.341369    54849.568          2.37%      416     14      0     15500    50.0s
+         0       0         0   0.00%   53565.256968    54849.568          2.34%      476     16      0     15522    55.8s
+         0       0         0   0.00%   53579.768212    54849.568          2.32%      584     21      0     15542    61.6s
+         0       0         0   0.00%   53583.084504    54849.568          2.31%      751     25      0     15573    67.5s
+         0       0         0   0.00%   53591.632241    54849.568          2.29%      843     27      0     15584    73.2s
+         0       0         0   0.00%   53598.686615    54849.568          2.28%      939     29      0     15642    79.2s
+         0       0         0   0.00%   53598.686615    54849.568          2.28%      948     35      0     15655    85.8s
+         0       0         0   0.00%   53599.027387    54849.568          2.28%      995     39      0     15696    94.1s
+         0       0         0   0.00%   53600.063542    54849.568          2.28%     1002     42      0     15728   100.4s
+         0       0         0   0.00%   53600.063542    54849.568          2.28%     1009     42      0     15735   107.3s
+         0       0         0   0.00%   53600.063542    54849.568          2.28%      862     31      0     34789   191.1s
+
+2.5% inactive integer columns, restarting
+Model after restart has 17464 rows, 32014 cols (9076 bin., 0 int., 1 impl., 22937 cont., 0 dom.fix.), and 493893 nonzeros
+
+         0       0         0   0.00%   53600.063542    54849.568          2.28%       31      0      0     34789   192.4s
+         0       0         0   0.00%   53600.063542    54849.568          2.28%       31     25      0     34881   192.7s
+         0       0         0   0.00%   53600.063542    54849.568          2.28%       35     28      0     34887   198.0s
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   53600.063542    54849.568          2.28%       40     32      0     34896   204.0s
+         0       0         0   0.00%   53600.063542    54849.568          2.28%       43     35      0     34904   210.2s
+         4       0         1  12.50%   53600.063542    54849.568          2.28%       46     30      3     38404   220.4s
+         6       0         2  18.75%   53600.063542    54849.568          2.28%       54     30     15     40978   226.4s
+        15       0         4  18.85%   53600.063542    54849.568          2.28%       75     30    175     42237   232.1s
+        18       0         6  19.04%   53600.063542    54849.568          2.28%      104     30    500     44077   238.4s
+        24       0        10  19.53%   53600.063542    54849.568          2.28%      132     30    586     45391   244.8s
+        28       0        12  19.92%   53600.063542    54849.568          2.28%      149     30    708     47280   250.7s
+        41       0        17  20.73%   53600.063542    54849.568          2.28%      170     30    824     49516   258.3s
+        54       0        24  21.14%   53600.063542    54849.568          2.28%      197     30   1074     51012   263.5s
+        64       0        31  21.88%   53600.063542    54849.568          2.28%      230     30   1363     52681   268.7s
+        82       0        38  22.34%   53600.063542    54849.568          2.28%      248     30   1486     54897   273.8s
+       104       7        48  47.78%   54234.709141    54849.568          1.12%      749     40   1650     56925   283.9s
+       126       7        59  48.37%   54234.709141    54849.568          1.12%      780     40   1833     59346   289.6s
+       163       7        76  48.58%   54234.709141    54849.568          1.12%      810     40   2055     60961   295.3s
+ B     171       7        79  48.59%   54234.709141    54848.928          1.12%      817     40   2236     61240   296.9s
+ T     183       7        85  48.59%   54234.709141    54848.928          1.12%      828     40   2525     61502   298.6s
+       211      13        98  48.84%   54234.709141    54848.928          1.12%      791     41   2851     62921   303.9s
+       254      13       120  49.08%   54234.709141    54848.928          1.12%      828     41   3044     64122   309.2s
+       280      12       133  49.42%   54234.709141    54848.928          1.12%      962     44   3237     65591   315.9s
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+       323      11       156  49.58%   54234.709141    54848.928          1.12%     1074     46   3371     66102   321.0s
+       345       9       164  49.66%   54234.709141    54848.928          1.12%     1097     35   3521     66683   326.3s
+       413       9       198  49.66%   54234.709141    54848.928          1.12%     1134     35   3783     67985   331.5s
+       463      15       218  49.69%   54234.709141    54848.928          1.12%     1097     39   4304     68771   336.7s
+
+Restarting search from the root node
+Model after restart has 15471 rows, 25249 cols (6012 bin., 0 int., 1 impl., 19236 cont., 0 dom.fix.), and 275703 nonzeros
+
+       525       0         0   0.00%   54234.709141    54848.928          1.12%       39      0      0     69746   343.4s
+
+31.1% inactive integer columns, restarting
+Model after restart has 14751 rows, 20428 cols (4136 bin., 0 int., 1 impl., 16291 cont., 0 dom.fix.), and 229596 nonzeros
+
+       525       0         0   0.00%   54298.00664     54848.928          1.00%       24      0      0     71221   345.5s
+       525       0         0   0.00%   54298.00664     54848.928          1.00%       24     24      0     71684   345.8s
+       525       0         0   0.00%   54358.168563    54848.928          0.89%      426     33      0     71733   352.0s
+
+12.1% inactive integer columns, restarting
+Model after restart has 14326 rows, 18924 cols (3634 bin., 0 int., 1 impl., 15289 cont., 0 dom.fix.), and 205331 nonzeros
+
+       525       0         0   0.00%   54358.168563    54848.928          0.89%       32      0      0     71733   353.7s
+       525       0         0   0.00%   54358.168563    54848.928          0.89%       32     31      0     71946   354.0s
+       525       0         0   0.00%   54386.291576    54848.928          0.84%      309     39      0     72041   360.1s
+       525       0         0   0.00%   54394.12273     54848.928          0.83%      460     45      0     72078   365.1s
+       525       0         0   0.00%   54401.011654    54848.928          0.82%      666     50      0     72160   371.6s
+       525       0         0   0.00%   54401.318683    54848.928          0.82%      758     65      0     72229   377.3s
+
+6.7% inactive integer columns, restarting
+Model after restart has 14056 rows, 18016 cols (3391 bin., 0 int., 1 impl., 14624 cont., 0 dom.fix.), and 187492 nonzeros
+
+       525       0         0   0.00%   54401.318683    54848.928          0.82%       46      0      0     72232   379.6s
+       525       0         0   0.00%   54401.318683    54848.928          0.82%       46     38      0     72676   379.9s
+       525       0         0   0.00%   54401.318683    54848.928          0.82%      100     47      0     72702   385.1s
+       532       0         1   1.56%   54401.318683    54848.928          0.82%      130     43    204     74681   390.7s
+       624       0        47  18.46%   54401.318683    54848.928          0.82%      185     43   1406     78030   395.7s
+       675       3        71  30.27%   54811.072318    54848.928          0.07%      338     47   2136     80953   400.8s
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+       770       7       114  36.66%   54811.665906    54848.928          0.07%      499     51   2895     83287   405.8s
+ T     785       7       121  36.78%   54811.665906    54848.928          0.07%      505     51   2983     83418   406.4s
+
+Restarting search from the root node
+Model after restart has 8795 rows, 7772 cols (1080 bin., 0 int., 1 impl., 6691 cont., 0 dom.fix.), and 49589 nonzeros
+
+       825       0         0   0.00%   54812.639564    54848.928          0.07%       51      0      0     84337   408.8s
+       825       0         0   0.00%   54812.639564    54848.928          0.07%       51     35     34     85823   409.1s
+
+16.3% inactive integer columns, restarting
+Model after restart has 8260 rows, 7237 cols (904 bin., 0 int., 1 impl., 6332 cont., 0 dom.fix.), and 45503 nonzeros
+
+       825       0         0   0.00%   54814.158891    54848.928          0.06%       38      0      0     85858   411.5s
+       825       0         0   0.00%   54814.158891    54848.928          0.06%       38     35      0     86234   411.7s
+
+12.7% inactive integer columns, restarting
+Model after restart has 7989 rows, 7032 cols (789 bin., 0 int., 1 impl., 6242 cont., 0 dom.fix.), and 43263 nonzeros
+
+       825       0         0   0.00%   54817.169708    54848.928          0.06%       39      0      0     86271   413.8s
+       825       0         0   0.00%   54817.169708    54848.928          0.06%       39     37      0     86573   414.0s
+
+17.0% inactive integer columns, restarting
+Model after restart has 7347 rows, 6643 cols (655 bin., 0 int., 1 impl., 5987 cont., 0 dom.fix.), and 40325 nonzeros
+
+       825       0         0   0.00%   54820.005548    54848.928          0.05%       41      0      0     86605   417.5s
+       825       0         0   0.00%   54820.005548    54848.928          0.05%       41     39      0     86896   417.7s
+
+13.1% inactive integer columns, restarting
+Model after restart has 6392 rows, 6004 cols (569 bin., 0 int., 1 impl., 5434 cont., 0 dom.fix.), and 36110 nonzeros
+
+       825       0         0   0.00%   54820.703695    54848.928          0.05%       44      0      0     86968   419.8s
+       825       0         0   0.00%   54820.703695    54848.928          0.05%       44     42      0     87326   420.0s
+
+13.7% inactive integer columns, restarting
+Model after restart has 6027 rows, 5732 cols (491 bin., 0 int., 1 impl., 5240 cont., 0 dom.fix.), and 34134 nonzeros
+
+       825       0         0   0.00%   54821.779558    54848.928          0.05%       44      0      0     87348   420.7s
+       825       0         0   0.00%   54821.779558    54848.928          0.05%       44     43      0     87634   420.9s
+
+11.0% inactive integer columns, restarting
+Model after restart has 5675 rows, 5523 cols (431 bin., 0 int., 1 impl., 5091 cont., 0 dom.fix.), and 31708 nonzeros
+
+       825       0         0   0.00%   54823.219876    54848.928          0.05%       43      0      0     87651   421.3s
+       825       0         0   0.00%   54823.219876    54848.928          0.05%       43     43      0     87938   421.4s
+
+3.7% inactive integer columns, restarting
+Model after restart has 5595 rows, 5473 cols (415 bin., 0 int., 1 impl., 5057 cont., 0 dom.fix.), and 31424 nonzeros
+
+       825       0         0   0.00%   54823.828194    54848.928          0.05%       49      0      0     88028   424.9s
+       825       0         0   0.00%   54823.828194    54848.928          0.05%       49     45      0     88263   425.0s
+
+7.0% inactive integer columns, restarting
+Model after restart has 5215 rows, 5137 cols (386 bin., 0 int., 1 impl., 4750 cont., 0 dom.fix.), and 29604 nonzeros
+
+       825       0         0   0.00%   54823.961111    54848.928          0.05%       51      0      0     88366   430.0s
+       825       0         0   0.00%   54823.961111    54848.928          0.05%       51     48      0     88762   430.1s
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+       825       0         0   0.00%   54824.074078    54848.928          0.05%      677     62      0     88835   435.4s
+ T     982       5        73  34.38%   54824.127639    54848.928          0.05%      836     56    990     90747   437.8s
+      1323      17       228  61.19%   54824.203258    54848.928          0.05%     1523     55   4486     96024   442.8s
+      1503      16       316  73.30%   54824.481862    54848.928          0.04%     2790     61   7059    101445   448.4s
+      1805      13       462  89.10%   54824.481862    54848.928          0.04%     3239     57   9679    106348   453.4s
+      2187       0       656 100.00%   54848.928       54848.928          0.00%     3154     63   9898    112758   458.3s
+
+Solving report
+  Status            Optimal
+  Primal bound      54848.928
+  Dual bound        54848.928
+  Gap               0% (tolerance: 9e-06%)
+  P-D integral      15.85
+  Solution status   feasible
+                    54848.928 (objective)
+                    1.75718524392e-13 (integrality violation)
+  Timing            458.34
+                    7.50 (Presolve)
+                        MIP    time [calls] = 2.13 [1]
+                        subMIP time [calls] = 5.37 [35]
+                    450.82 (Solve)
+                        MIP    time [calls] = 377.12 [1]
+                        subMIP time [calls] = 73.70 [35]
+                    0.00 (Postsolve)
+                        MIP    time [calls] = 0.00 [1]
+                        subMIP time [calls] = 0.00 [35]
+  Max sub-MIP depth 18
+  Nodes             2187
+  Repair LPs        0
+  LP iterations     112758
+                    28518 (strong br.)
+                    1507 (separation)
+                    19050 (heuristics)
