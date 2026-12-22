@@ -1,0 +1,14 @@
+{
+  "tier1": {
+    "lp_bound_plain": 48766.959607110664,
+    "lp_bound_tightened": 50811.97296586683
+  },
+  "tier2": {
+    "lp_bound_plain": 48058.59054356072,
+    "lp_bound_tightened": 50001.81009521306
+  },
+  "tier2_early_drones": {
+    "lp_bound_plain": 48058.59054356073,
+    "lp_bound_tightened": 49969.05874097363
+  }
+}
