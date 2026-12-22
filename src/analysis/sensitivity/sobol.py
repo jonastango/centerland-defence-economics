@@ -20,14 +20,23 @@ SEED = 20261222
 #: Joint input ranges (independent uniform). Effectiveness, threat probabilities, value tiers and
 #: costs: case value +/-20 % (diplomacy reduction 0.12-0.18); war-probability scale 0.5-2x.
 #: Excluded because they cannot affect the FIXED portfolio (it contains no AD battery, hardening
-#: or WMP): eff_ad, hardening_reduction, wmp_multiplier. value_scale is excluded because it is
+#: or WMP): eff_ad, hardening_reduction, wmp_multiplier.
+#: (That list is for the original greedy portfolio; run_sensitivity_v2 passes `protection_keys` for the
+#: MILP-optimal portfolio, which has AD and hardening but no drones, diplomacy or WMP.) value_scale is excluded because it is
 #: exactly confounded with war_scale (both multiply every loss) and the eight value tiers span it.
 
 
-def problem(include_discount: bool = False, war_range: tuple[float, float] = (0.5, 2.0)) -> dict:
-    """SALib problem definition (names, bounds). war_range=(0.8, 1.2) gives the equal-width variant."""
+#: Inputs varied for the original greedy portfolio (fighter, drones, radar, tanks, diplomacy).
+GREEDY_PORTFOLIO_KEYS: tuple[str, ...] = ("eff_fighter", "eff_drone", "radar_bonus", "tank_reduction",
+                                          "diplomacy_reduction")
+
+
+def problem(include_discount: bool = False, war_range: tuple[float, float] = (0.5, 2.0),
+            protection_keys: tuple[str, ...] = GREEDY_PORTFOLIO_KEYS) -> dict:
+    """SALib problem definition (names, bounds). war_range=(0.8, 1.2) gives the equal-width variant.
+    `protection_keys` lists the effectiveness inputs that can affect the portfolio being analysed."""
     names, bounds = [], []
-    for k in ("eff_fighter", "eff_drone", "radar_bonus", "tank_reduction", "diplomacy_reduction",
+    for k in (*protection_keys,
               *[f"q_{z}" for z in THREAT_ZONES], *[f"v_{t}" for t in VALUE_TIERS], "cost_scale"):
         names.append(k)
         bounds.append([DEFAULTS[k] * 0.8, min(DEFAULTS[k] * 1.2, 1.0) if k.startswith("q_") else DEFAULTS[k] * 1.2])
@@ -38,9 +47,10 @@ def problem(include_discount: bool = False, war_range: tuple[float, float] = (0.
 
 
 def run_sobol(model: FixedPortfolioModel, n_base: int = 2 ** 13, include_discount: bool = False,
-              war_range: tuple[float, float] = (0.5, 2.0), seed: int = SEED) -> tuple[pd.DataFrame, dict]:
+              war_range: tuple[float, float] = (0.5, 2.0), seed: int = SEED,
+              protection_keys: tuple[str, ...] = GREEDY_PORTFOLIO_KEYS) -> tuple[pd.DataFrame, dict]:
     """Sample, evaluate the saving and estimate S1/ST with 95 % bootstrap CIs."""
-    prob = problem(include_discount, war_range)
+    prob = problem(include_discount, war_range, protection_keys)
     X = sobol_sample.sample(prob, n_base, calc_second_order=False, scramble=True, seed=seed)
     out = model.evaluate({k: X[:, j] for j, k in enumerate(prob["names"])})
     Y = out["saving"]

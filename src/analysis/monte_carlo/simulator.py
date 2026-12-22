@@ -10,8 +10,9 @@ Model (case assumptions, as encoded in the audited engine ``src/model/ewc26_stag
 * A damaged region loses ``V_i,t * h_i,t``: its value times the damage factor (``h = 0.5`` if
   hardened, else 1).  Hardening is modelled as halving the *amount* lost, matching the case
   worked example (p.27: "$2,300M damage -> $1,150M").  Halving the probability instead would give
-  the same mean but a different spread; the recommended portfolio contains no hardening, so its
-  figures do not depend on this choice.
+  the same mean but a different spread.  (The original greedy recommendation had no hardening; the
+  MILP-optimal recommendation hardens three regions, and run_monte_carlo_v2.hardening_check verifies
+  that the simulator matches the engine exactly: q unchanged, 0.5 x V lost.)
 * Loss is undiscounted and summed over the five years; total cost = deterministic spend + loss.
 
 Then E[loss] = sum_t p_t d_t sum_i V_i h_i q_i,t, which is exactly ``evaluate()['total_el']``.

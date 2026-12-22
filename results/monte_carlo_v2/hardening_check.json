@@ -1,0 +1,16 @@
+{
+  "n_hardened_regions": 3,
+  "hardened_regions_value_M": [
+    1600.0,
+    1600.0,
+    2300.0
+  ],
+  "q_unchanged_by_hardening": true,
+  "amount_is_half_value_on_hardened_and_full_value_elsewhere": true,
+  "engine_expected_loss_M": 38757.7075,
+  "simulator_expected_loss_exact_M": 38757.7075,
+  "exact_sd_halve_value_M (engine reading, used)": 34129.83,
+  "exact_sd_halve_probability_M (alternative)": 34156.4,
+  "exact_mean_halve_probability_M": 38757.7075,
+  "matches_engine": true
+}
