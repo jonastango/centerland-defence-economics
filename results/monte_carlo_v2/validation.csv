@@ -1,0 +1,37 @@
+forecast,policy,analytic_expected_loss_M,mc_mean_loss_M,mc_standard_error_M,ci99_low_M,ci99_high_M,z_score,analytic_in_ci99,within_4se,analytic_sd_M,mc_sd_M,analytic_p_zero_war_years,mc_p_zero_war_loss
+Pooled mean (equal weights),Do nothing,79367.5,79482.32,108.9,79201.8,79762.84,1.054,True,True,68915.97,68877.45,0.30373,0.30282
+Pooled mean (equal weights),Recommended (MILP optimum),38757.71,38804.92,53.93,38666.01,38943.82,0.875,True,True,34129.83,34106.03,0.30373,0.30282
+Pooled mean (equal weights),Greedy benchmark (pooled),43988.55,44044.13,65.21,43876.16,44212.11,0.852,True,True,41238.3,41243.24,0.34044,0.33992
+Pooled mean (equal weights),Greedy for Defence Industry Executive,45869.6,45934.62,68.03,45759.39,46109.84,0.956,True,True,43015.15,43024.31,0.34044,0.33992
+Pooled mean (equal weights),Greedy for The General,47390.85,47454.7,67.57,47280.64,47628.76,0.945,True,True,42742.61,42737.9,0.31585,0.31506
+Pooled mean (equal weights),Greedy for The Public,74856.14,74954.66,102.74,74690.02,75219.3,0.959,True,True,65016.21,64977.7,0.30373,0.30282
+Defence Industry Executive,Do nothing,187187.5,187260.47,132.44,186919.31,187601.62,0.551,True,True,83844.84,83765.54,0.0297,0.02947
+Defence Industry Executive,Recommended (MILP optimum),91409.69,91427.23,66.12,91256.92,91597.54,0.265,True,True,41862.98,41817.17,0.0297,0.02947
+Defence Industry Executive,Greedy benchmark (pooled),105933.62,105949.49,81.2,105740.34,106158.65,0.196,True,True,51438.91,51354.9,0.0434,0.04276
+Defence Industry Executive,Greedy for Defence Industry Executive,110704.33,110728.05,84.67,110509.94,110946.15,0.28,True,True,53627.54,53552.45,0.0434,0.04276
+Defence Industry Executive,Greedy for The General,113126.39,113156.39,83.46,112941.41,113371.37,0.36,True,True,52833.15,52785.13,0.03515,0.03472
+Defence Industry Executive,Greedy for The Public,176547.5,176615.99,124.96,176294.11,176937.87,0.548,True,True,79112.95,79033.13,0.0297,0.02947
+Intelligence Director,Do nothing,83111.25,83151.29,106.38,82877.28,83425.3,0.376,True,True,67310.59,67278.23,0.26946,0.26879
+Intelligence Director,Recommended (MILP optimum),40585.9,40603.37,52.75,40467.5,40739.24,0.331,True,True,33379.86,33360.52,0.26946,0.26879
+Intelligence Director,Greedy benchmark (pooled),41084.76,41108.39,58.94,40956.58,41260.2,0.401,True,True,37222.96,37275.15,0.31724,0.31726
+Intelligence Director,Greedy for Defence Industry Executive,42301.53,42323.81,60.99,42166.71,42480.92,0.365,True,True,38515.26,38574.47,0.31724,0.31726
+Intelligence Director,Greedy for The General,46535.44,46561.78,61.92,46402.29,46721.28,0.425,True,True,39139.89,39161.02,0.27395,0.27345
+Intelligence Director,Greedy for The Public,78387.09,78421.37,100.36,78162.86,78679.87,0.342,True,True,63503.35,63471.93,0.26946,0.26879
+Minister of Finance,Do nothing,47171.25,47254.91,88.32,47027.4,47482.42,0.947,True,True,55870.72,55861.42,0.50961,0.50859
+Minister of Finance,Recommended (MILP optimum),23035.24,23069.19,43.68,22956.68,23181.71,0.777,True,True,27632.63,27626.31,0.50961,0.50859
+Minister of Finance,Greedy benchmark (pooled),26595.51,26667.01,53.27,26529.79,26804.23,1.342,True,True,33696.55,33692.75,0.54053,0.53903
+Minister of Finance,Greedy for Defence Industry Executive,27761.62,27834.22,55.63,27690.92,27977.51,1.305,True,True,35182.62,35183.95,0.54053,0.53903
+Minister of Finance,Greedy for The General,28457.5,28517.01,55.17,28374.9,28659.12,1.079,True,True,34898.49,34893.63,0.52103,0.51975
+Minister of Finance,Greedy for The Public,44489.97,44572.68,83.33,44358.03,44787.32,0.993,True,True,52707.8,52702.2,0.50961,0.50859
+The General,Do nothing,66638.75,66822.44,101.03,66562.21,67082.68,1.818,True,True,63885.75,63896.81,0.37145,0.37017
+The General,Recommended (MILP optimum),32541.85,32621.77,50.01,32492.96,32750.58,1.598,True,True,31628.61,31627.37,0.37145,0.37017
+The General,Greedy benchmark (pooled),38792.48,38887.03,62.47,38726.11,39047.94,1.513,True,True,39485.13,39509.79,0.40403,0.40302
+The General,Greedy for Defence Industry Executive,40675.64,40777.15,65.43,40608.6,40945.69,1.551,True,True,41359.88,41384.01,0.40403,0.40302
+The General,Greedy for The General,40948.29,41048.51,64.27,40882.97,41214.05,1.559,True,True,40643.07,40646.2,0.38716,0.38604
+The General,Greedy for The Public,62850.91,63017.8,95.3,62772.31,63263.29,1.751,True,True,60270.27,60276.02,0.37145,0.37017
+The Public,Do nothing,12728.75,12759.0,48.18,12634.89,12883.11,0.628,True,True,30439.09,30473.31,0.84076,0.84047
+The Public,Recommended (MILP optimum),6215.86,6223.55,23.77,6162.31,6284.79,0.323,True,True,15037.42,15036.42,0.84076,0.84047
+The Public,Greedy benchmark (pooled),7536.38,7569.1,30.28,7491.1,7647.11,1.081,True,True,19133.09,19152.12,0.85259,0.85196
+The Public,Greedy for Defence Industry Executive,7904.87,7938.11,31.75,7856.32,8019.89,1.047,True,True,20059.69,20081.48,0.85259,0.85196
+The Public,Greedy for The General,7886.61,7916.47,31.03,7836.55,7996.39,0.962,True,True,19603.08,19623.1,0.8474,0.84686
+The Public,Greedy for The Public,12005.23,12029.37,45.43,11912.34,12146.39,0.531,True,True,28715.25,28734.54,0.84076,0.84047

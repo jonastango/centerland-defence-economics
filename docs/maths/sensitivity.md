@@ -7,6 +7,83 @@ Every number below comes from `results/sensitivity/summary.json` or the CSV name
 
 ---
 
+## Refresh for the MILP-optimal portfolio (22 Dec)
+
+**Code:** `src/analysis/sensitivity/run_sensitivity_v2.py` · **Tests:** `tests/test_sensitivity_v2.py` (7 tests) · **Outputs:** `results/sensitivity_v2/` (`summary.json`, `tornado_fixed_portfolio.csv`, `tornado_old_vs_new.csv`, `sobol_*.csv`, `discount_pv_curve.csv`, `breakeven_single_parameter.csv`, PNGs)
+**Reproduce:** `python3 src/analysis/sensitivity/run_sensitivity_v2.py` (about 1.5 min on 2 shared cores).
+
+The sections after this one describe the methods and the **old** results for the greedy portfolio. They are kept as history in `results/sensitivity/`.
+
+### What changed and why it matters for sensitivity
+
+The recommendation is now the MILP-proven optimum: six AD batteries, one fighter squadron, seven tank companies, two radars and three hardened regions, all bought in 2027 on instalments. Spend is $12,450M and the total is **$51,207.71M**. It has **no drones, no drone factory, no diplomacy and no WMP**. Sensitivity analysis asks how the result changes when an input changes, so it depends on what is in the portfolio:
+
+- **AD effectiveness and hardening now matter.** For the greedy portfolio they had exactly zero effect, because it contained neither.
+- **Drone effectiveness, diplomacy and WMP now have exactly zero effect.** The tornado confirms a swing of $0.00M for all three.
+
+**Wrapper check.** The parameter-exposed wrapper equals the engine's `evaluate()` on the new portfolio to **$0.00M** with both the full re-computed loss loop and the shortcut. The vectorised Sobol model also matches exactly (`summary.json → wrapper_verification`). The tolerance required was $0.01M.
+
+### Headline: old vs new (pooled forecast, portfolio held fixed)
+
+| | Old (greedy) | **New (MILP)** |
+|---|---:|---:|
+| Saving vs doing nothing | $24,378.95M (30.7%) | **$28,159.79M (35.5%)** |
+| Expected loss avoided ÷ spend (benefit–cost ratio) | 3.216 | **3.262** |
+| Effectiveness break-even multiplier | 0.277 | **0.275** |
+| War-probability break-even scale | 0.311 | **0.307** |
+| … as cumulative five-year war probability (case 1.06) | 0.330 | **0.325** |
+| Discount rate at which it stops paying | none up to 100% | **none up to 100%** |
+
+### Tornado: each input ±20%, one at a time (`tornado_fixed_portfolio.csv`, `tornado_old_vs_new.csv`)
+
+| Rank | Input | Swing, new ($M) | Swing, old ($M) |
+|---|---|---:|---:|
+| 1–2 | War probability scale / all region values | 16,244 | 14,152 |
+| 3 | Damage probability, very-high zone | 8,086 | 6,716 |
+| 4 | Value of industrial regions ($2,300M) | 7,817 | 6,468 |
+| 5 | Damage probability, high zone | 7,404 | 6,738 |
+| 6 | Fighter effectiveness | 5,341 | 5,659 |
+| 7 | All costs | 4,980 | 4,400 |
+| **8** | **AD battery effectiveness** | **4,176** | 0 |
+| 9 | Capital value | 3,680 | 3,317 |
+| 10 | City/reservoir value | 2,456 | 1,764 |
+| 11 | Tank effectiveness | 2,401 | 1,856 |
+| 12 | Radar bonus | 969 | 608 |
+| **14** | **Hardening effectiveness** | **796** | 0 |
+| – | Drone effectiveness / diplomacy / WMP | **0** | 2,142 / 1,603 / 0 |
+
+**Reading it.** The order at the top barely changes. How likely war is, how likely a region is to be hit, and how much the industrial regions are worth still matter far more than any protection parameter. Every swing is a little larger, because the portfolio now avoids more loss ($40,610M against about $35,379M before), so anything that scales the avoided loss moves the saving more. AD effectiveness jumps from irrelevant to 8th: six batteries protect several high-value city blocks. Hardening enters at 14th. It only touches three regions, so even a 20% change in how well it works moves the saving by less than $0.8bn. The cost swing rises from $4,400M to $4,980M simply because spend rose from $11,000M to $12,450M (±20% of spend).
+
+### Sobol indices (`sobol_main.csv`, `sobol_equal_ranges.csv`)
+
+Same ranges as before: war scale 0.5–2×, everything else ±20%. The varied protection inputs are now AD, fighter, radar, tank and hardening.
+
+- **Main ranges:** the war scale explains almost all the variance (ST = **0.898**; old 0.899). Next come the very-high-zone damage probability (0.028), industrial value (0.026), high-zone probability (0.023), fighter (0.012), **AD (0.0074)**, costs (0.0059). Hardening is 0.0003. In all 180,224 samples the saving stays positive (mean $38,312M, 5th percentile $10,445M).
+- **Equal ±20% ranges:** war 0.486, very-high zone 0.122, industrial value 0.114, high zone 0.102, fighter 0.053, costs 0.045, **AD 0.033**, tank 0.011, hardening 0.001. Sum of S1 ≈ 0.99, so the model is almost additive (very few interactions), as before.
+
+### Discounting (`discount_pv_curve.csv`)
+
+| Discount rate | Old saving (PV) | **New saving (PV)** |
+|---|---:|---:|
+| 0% | 24,379 | **28,160** |
+| 3.5% (Green Book) | 22,369 | **26,382** |
+| 7% | 20,619 | **24,826** |
+| 10% | 19,294 | **23,641** |
+
+The new portfolio pays at every rate, and its saving stays at **35.5% of the do-nothing PV at every rate**. Why? Everything is bought in 2027 on instalments, so spend is a flat $2,490M a year. The protection also works from 2027 onwards, so the loss avoided is spread over the same five years. Discounting shrinks costs and benefits by almost the same factor. (The benefit–cost ratio even rises slightly, 3.262 → 3.277 at 10%. The pooled war probability is a little higher early on (0.224 in 2027, 0.200 in 2031), so the loss avoided is slightly front-loaded while spend is flat, and later amounts are discounted more.) The instalment break-even rates are unchanged (5.0% for a 2027 purchase): above 5% a year, paying in instalments is cheaper in PV than paying cash.
+
+### Break-evens (`summary.json → breakeven_*`)
+
+- **Effectiveness:** every protective effect would have to be scaled down to **27.5%** of its case value before the portfolio stops paying. That means AD 0.110 instead of 0.40, fighter 0.138 instead of 0.50, tank 0.096 instead of 0.35, radar bonus 0.028 instead of 0.10, hardening 0.138 instead of 0.50.
+- **War probability:** the portfolio pays as long as the war-probability path is at least **0.307×** the pooled path. That is a cumulative five-year probability of 0.325, or about 6.5% a year on average. The Public's forecast (0.16× pooled) is below this; every other stakeholder's forecast is above it. This agrees with the Monte Carlo refresh, where doing nothing beats the portfolio on the mean only under The Public's forecast.
+- **Costs:** all costs would have to rise **3.26-fold** before the portfolio stops paying. No single effectiveness or threat parameter can reach break-even on its own within its feasible range.
+
+### What was not rerun
+
+The **re-optimised** tornado and the discount **re-optimisation** were not rerun. Before, they re-ran the greedy heuristic under perturbed inputs. Greedy is not optimal even at the case values (the MILP beats it by $3.8bn), so a greedy re-run is no longer a fair "best portfolio under these inputs". Finding the optimal portfolio under perturbed parameters needs **MILP re-solves** (Workstream A). Every figure above holds the MILP portfolio fixed, so it answers "how robust is *this* portfolio?" and not "would a different portfolio then be optimal?".
+
+---
+
 ## 1. The question
 
 The recommended portfolio (fighter squadron, drone factory and 55 drones, six tank companies, two radars, diplomacy in 2028, 2030 and 2031) costs **$54,988.55M** in total (spend plus expected loss) against **$79,367.5M** for doing nothing on the pooled forecast. That is a saving of **$24,378.95M (30.7%)**.

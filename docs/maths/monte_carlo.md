@@ -9,6 +9,94 @@ Every number below is copied from those output files. Money is in $M unless mark
 
 ---
 
+## Refresh for the MILP-optimal portfolio (22 Dec)
+
+**Code:** `src/analysis/monte_carlo/run_monte_carlo_v2.py` (reuses `simulator.py` and `risk.py` unchanged)
+**Tests:** `tests/test_monte_carlo_v2.py` (10 tests)
+**Outputs:** `results/monte_carlo_v2/` (same files as before plus `hardening_check.json` and `old_vs_new_pooled.csv`)
+**Reproduce:** `python3 src/analysis/monte_carlo/run_monte_carlo_v2.py` (**400,000 paths**, seed 20261222; 96 s on the shared 2-core machine)
+
+The sections after this one describe the method and the **old** results, which were computed for the greedy portfolio. They are kept as history (`results/monte_carlo/`). This section gives the new numbers.
+
+### What changed
+
+The recommendation is now the portfolio that the MILP (Workstream A) proved to be the cheapest on the pooled forecast: six AD batteries, one fighter squadron, seven tank companies, two radars and three hardened regions, all bought in 2027 on instalments (spend $12,450M, $2,490M a year). It has **no drone factory and no diplomacy**. Expected total cost is $51,207.71M. The old greedy portfolio ($54,988.55M) is now a benchmark. The policies simulated are: do nothing, the new recommendation (the reference for every comparison), the greedy benchmark, and the three stakeholder greedy portfolios as before (`policies.csv`).
+
+I used 400,000 paths rather than 1,000,000 because the machine was shared with two MILP jobs. That makes the Monte Carlo errors about 1.6 times larger than before (√(10/4) ≈ 1.6). Every comparison below is still many standard errors wide.
+
+### Hardening: does the simulator do exactly what the engine does?
+
+The new portfolio hardens three regions (values $1,600M, $1,600M and $2,300M). The engine (`evaluate()`) uses `V * hard * q` with `hard = 0.5`. It halves the **value lost**, not the probability of damage. The simulator draws "is the region damaged?" with probability `q` and then subtracts `V × damage_factor`, so it should agree. `hardening_check.json` tests this directly:
+
+- the damage probabilities `q` are **identical** with and without the hardening (hardening does not change the chance of being hit);
+- a damaged hardened region loses **exactly 0.5 × V** from 2027 onwards, and every other region loses its full V;
+- the exact expected loss computed from the simulator's arrays, $38,757.7075M, equals the engine's figure.
+
+The alternative reading (halve the probability, lose the full value) would give the **same mean** and a very slightly larger exact SD ($34,156.40M against $34,129.83M). So this modelling choice barely matters here, but the simulator follows the engine's reading exactly.
+
+### Validation (all six forecasts)
+
+| Forecast | Engine expected loss | Simulated mean | SE | z |
+|---|---:|---:|---:|---:|
+| Pooled mean | 38,757.71 | 38,804.92 | 53.93 | 0.88 |
+| Defence Industry Executive | 91,409.69 | 91,427.23 | 66.12 | 0.27 |
+| Intelligence Director | 40,585.90 | 40,603.37 | 52.75 | 0.33 |
+| Minister of Finance | 23,035.24 | 23,069.19 | 43.68 | 0.78 |
+| The General | 32,541.85 | 32,621.77 | 50.01 | 1.60 |
+| The Public | 6,215.86 | 6,223.55 | 23.77 | 0.32 |
+
+(Recommended portfolio, loss only; spend is not random.) Across all 36 policy-forecast pairs, the largest |z| is 1.82. Every engine value lies inside the simulation's 99% confidence interval (`validation.csv`). The simulated SDs agree with the exact analytic SDs to within 0.2%.
+
+### The new risk table (pooled forecast, independent damage, total cost = spend + loss)
+
+| Measure ($M) | Old recommendation (greedy), 1M paths | **New recommendation (MILP)**, 400k paths | Change |
+|---|---:|---:|---:|
+| Spend | 11,000 | 12,450 | +1,450 |
+| Mean total cost | 55,074.85 | **51,254.92** | −3,820 |
+| Standard deviation | 41,244 | **34,106** | −7,138 |
+| P(zero war years) | 0.340 | 0.304 | −0.037 |
+| VaR90 / CVaR90 | 111,700 / 137,071 | **95,550 / 118,382** | −16,150 / −18,688 |
+| VaR95 / CVaR95 | 130,600 / 154,886 | **115,700 / 133,216** | −14,900 / −21,670 |
+| VaR99 / CVaR99 | 167,550 / 186,449 | **142,500 / 159,380** | −25,050 / −27,069 |
+| P(costs more than doing nothing, ex post) | 0.313 | **0.303** | −0.010 |
+
+(Do nothing: mean 79,482, CVaR95 243,336, CVaR99 295,257. The rerun greedy benchmark reproduces the old greedy row to within Monte Carlo error: mean 55,044.13, CVaR95 154,753. Source: `old_vs_new_pooled.csv`.)
+
+**What this means.**
+
+- The mean falls by $3.8bn, which matches the engine's improvement ($54,988.55M → $51,207.71M). The tail falls much more: CVaR95 drops by **$21.7bn** and CVaR99 by **$27.1bn**. The new portfolio is cheaper on average *and* much safer in a bad five years.
+- Why? *(Interpretation.)* The old portfolio spent $3,000M on diplomacy, which lowers the **chance** of war in three years but does nothing to the damage once war comes. The new portfolio spends everything on protection that lowers the **damage given war** in every year (AD batteries over the cities, hardening on high-value regions). This is visible in the table. The new portfolio has *fewer* war-free paths (30.4% against 34.0%, because without diplomacy the war probability is the forecast's), but much smaller losses on the paths where war happens. The SD falls from $41.2bn to $34.1bn.
+- **"Costs more than doing nothing" now means exactly "no war happened".** P = 0.303, essentially the do-nothing probability of zero damage (0.3037), and the share that costs more *despite* war damage under do nothing is 0.000 (it was 0.010 for the greedy portfolio). Whenever a war actually happens, the new portfolio comes out ahead.
+- Expected saving against doing nothing is $28,227M (median $25,400M).
+
+### Correlated damage (sensitivity, not case-given; `correlation_sensitivity.csv`)
+
+| ρ | New: analytic SD | New: CVaR95 | New: CVaR99 | Greedy benchmark: CVaR95 |
+|---|---:|---:|---:|---:|
+| 0 (case) | 34,130 | 133,216 | 159,380 | 154,753 |
+| 0.2 | 39,988 | 156,412 | 198,153 | 176,796 |
+| 0.5 | 48,493 | 188,007 | 247,402 | 205,537 |
+
+As before, correlation leaves the mean unchanged (z-scores ≤ 0.88) and makes the tail fatter. The new recommendation keeps its CVaR95 lead over the greedy benchmark at every ρ (about $20bn at ρ = 0.2 and $17.5bn at ρ = 0.5).
+
+### Is the MILP optimum (best on the mean) also best on CVaR95?
+
+**Among the six policies simulated, yes, and clearly.** (`cvar_comparison.csv`)
+
+- **Pooled forecast:** rank 1 on both mean and CVaR95. With common random numbers, the greedy benchmark's CVaR95 is **$21,537M ± 133M** (paired batch SE) higher than the recommendation's. Its mean is $3,789M ± 25M higher.
+- **Every stakeholder forecast:** the recommendation has the lowest CVaR95 under all five, even where it is *not* the cheapest on the mean. Under the Intelligence Director's forecast the greedy benchmark is $945M ± 24M cheaper on the mean but $11,953M more expensive on CVaR95. Under The Public's very low forecast, doing nothing (and the Public's own small portfolio) are cheaper on the mean, but the recommendation still has the smallest CVaR95.
+- **Correlated damage (ρ = 0.2, 0.5) and the "one stakeholder is right" mixture:** rank 1 on CVaR95 in every case (mixture CVaR95 $159,492M against $184,971M for the greedy benchmark).
+
+**Caution.** Optimising the mean and optimising the tail are **different objectives**. The MILP minimised expected cost and nothing else. That it also wins on CVaR95 here is a finding about *these six portfolios*, not a theorem. A portfolio built specifically to minimise CVaR95 (for example a scenario-based MILP using the Rockafellar–Uryasev linearisation of CVaR) could have an even smaller tail at a slightly higher mean. That was not run here; it is an open question for Workstream A.
+
+### Limitations of the refresh
+
+- 400,000 paths instead of 1,000,000 (standard errors are in every table).
+- Only six policies are compared. "CVaR-best" means best among these, not best over all feasible portfolios.
+- Same model assumptions as below: independent war years, independent damages given war (ρ = 0 in the case), undiscounted, and the five forecasts treated as given.
+
+---
+
 ## 1. Why do this at all?
 
 The main analysis picks the portfolio that minimises **expected** total cost: spend plus expected war damage. Expected value is the right yardstick if you could repeat the five years many times and only cared about the average. Centerland lives through 2027–2031 **once**. A finance minister also wants to know:

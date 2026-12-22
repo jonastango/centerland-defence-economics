@@ -1,0 +1,1185 @@
+{
+  "workstream": "D refresh: sensitivity of the MILP-optimal recommended portfolio",
+  "quick": false,
+  "portfolio": "portfolios.recommended(G) (data/portfolios/recommended_milp_optimum.csv)",
+  "wrapper_verification": {
+    "do_nothing": {
+      "engine_total_M": 79367.5,
+      "wrapper_full_loop_total_M": 79367.5,
+      "wrapper_shortcut_total_M": 79367.5,
+      "abs_diff_full_M": 0.0,
+      "abs_diff_shortcut_M": 0.0,
+      "max_abs_diff_annual_el_M": 0.0
+    },
+    "recommended_milp": {
+      "engine_total_M": 51207.707500000004,
+      "wrapper_full_loop_total_M": 51207.707500000004,
+      "wrapper_shortcut_total_M": 51207.707500000004,
+      "abs_diff_full_M": 0.0,
+      "abs_diff_shortcut_M": 0.0,
+      "max_abs_diff_annual_el_M": 0.0
+    },
+    "fast_model_total_M": 51207.707500000004,
+    "fast_model_abs_diff_M": 0.0,
+    "reference_checks": {
+      "baseline_ok": true,
+      "spend_ok": true,
+      "total_ok": true,
+      "wrapper_within_0p01": true
+    }
+  },
+  "case_saving_M": 28159.792499999996,
+  "case_saving_pct": 0.3548025640217973,
+  "portfolio_spend_M": 12450.0,
+  "portfolio_el_M": 38757.707500000004,
+  "loss_avoided_M": 40609.792499999996,
+  "benefit_cost_ratio": 3.261830722891566,
+  "greedy_benchmark_case_saving_M": 24378.952510000003,
+  "tornado_top_drivers": [
+    {
+      "rank": 1,
+      "parameter": "war_scale",
+      "saving_low_M": 20037.834000000003,
+      "saving_high_M": 36281.751,
+      "swing_M": 16243.916999999994,
+      "elasticity": 1.4421197350797241
+    },
+    {
+      "rank": 2,
+      "parameter": "value_scale",
+      "saving_low_M": 20037.834000000003,
+      "saving_high_M": 36281.751,
+      "swing_M": 16243.916999999994,
+      "elasticity": 1.4421197350797241
+    },
+    {
+      "rank": 3,
+      "parameter": "q_very_high",
+      "saving_low_M": 24116.7829,
+      "saving_high_M": 32202.802100000008,
+      "swing_M": 8086.01920000001,
+      "elasticity": 0.7178692101513191
+    },
+    {
+      "rank": 4,
+      "parameter": "v_industrial_2300",
+      "saving_low_M": 24251.19090000001,
+      "saving_high_M": 32068.394100000005,
+      "swing_M": 7817.203199999996,
+      "elasticity": 0.6940039774795925
+    },
+    {
+      "rank": 5,
+      "parameter": "q_high",
+      "saving_low_M": 24457.848499999993,
+      "saving_high_M": 31861.736500000014,
+      "swing_M": 7403.888000000021,
+      "elasticity": 0.6573102411887468
+    },
+    {
+      "rank": 6,
+      "parameter": "eff_fighter",
+      "saving_low_M": 25489.096000000005,
+      "saving_high_M": 30830.488999999994,
+      "swing_M": 5341.392999999989,
+      "elasticity": 0.4742038670917045
+    },
+    {
+      "rank": 7,
+      "parameter": "cost_scale",
+      "saving_low_M": 30649.792499999996,
+      "saving_high_M": 25669.792499999996,
+      "swing_M": 4980.0,
+      "elasticity": -0.4421197350797242
+    },
+    {
+      "rank": 8,
+      "parameter": "eff_ad",
+      "saving_low_M": 26071.846900000004,
+      "saving_high_M": 30247.738099999988,
+      "swing_M": 4175.891199999984,
+      "elasticity": 0.3707317090493463
+    },
+    {
+      "rank": 9,
+      "parameter": "v_capital_3300",
+      "saving_low_M": 26319.8445,
+      "saving_high_M": 29999.7405,
+      "swing_M": 3679.8960000000006,
+      "elasticity": 0.32669771980741713
+    },
+    {
+      "rank": 10,
+      "parameter": "v_city_reservoir_1600",
+      "saving_low_M": 26931.88850000001,
+      "saving_high_M": 29387.696500000005,
+      "swing_M": 2455.8079999999973,
+      "elasticity": 0.2180243338085675
+    }
+  ],
+  "tornado_zero_swing_parameters": [
+    "wmp_multiplier",
+    "eff_drone",
+    "diplomacy_reduction"
+  ],
+  "tornado_effectiveness_swings": [
+    {
+      "parameter": "eff_fighter",
+      "rank": 6,
+      "swing_M": 5341.392999999989,
+      "elasticity": 0.4742038670917045
+    },
+    {
+      "parameter": "eff_ad",
+      "rank": 8,
+      "swing_M": 4175.891199999984,
+      "elasticity": 0.3707317090493463
+    },
+    {
+      "parameter": "tank_reduction",
+      "rank": 11,
+      "swing_M": 2400.741000000002,
+      "elasticity": 0.21313553713153263
+    },
+    {
+      "parameter": "radar_bonus",
+      "rank": 12,
+      "swing_M": 968.6068000000014,
+      "elasticity": 0.08599200438000404
+    },
+    {
+      "parameter": "hardening_reduction",
+      "rank": 14,
+      "swing_M": 796.2719999999972,
+      "elasticity": 0.07069228226734958
+    },
+    {
+      "parameter": "wmp_multiplier",
+      "rank": 22,
+      "swing_M": 0.0,
+      "elasticity": 0.0
+    },
+    {
+      "parameter": "eff_drone",
+      "rank": 23,
+      "swing_M": 0.0,
+      "elasticity": 0.0
+    },
+    {
+      "parameter": "diplomacy_reduction",
+      "rank": 24,
+      "swing_M": 0.0,
+      "elasticity": 0.0
+    }
+  ],
+  "n_protection_classes": 310,
+  "sobol": {
+    "main": {
+      "stats": {
+        "n_base": 8192,
+        "ranges": {
+          "eff_ad": [
+            0.32000000000000006,
+            0.48
+          ],
+          "eff_fighter": [
+            0.4,
+            0.6
+          ],
+          "radar_bonus": [
+            0.08000000000000002,
+            0.12
+          ],
+          "tank_reduction": [
+            0.27999999999999997,
+            0.42
+          ],
+          "hardening_reduction": [
+            0.4,
+            0.6
+          ],
+          "q_very_low": [
+            0.08000000000000002,
+            0.12
+          ],
+          "q_low": [
+            0.12,
+            0.18
+          ],
+          "q_medium": [
+            0.2,
+            0.3
+          ],
+          "q_high": [
+            0.32000000000000006,
+            0.48
+          ],
+          "q_very_high": [
+            0.6400000000000001,
+            0.96
+          ],
+          "v_mountain_50": [
+            0.8,
+            1.2
+          ],
+          "v_forest_100": [
+            0.8,
+            1.2
+          ],
+          "v_rural_200": [
+            0.8,
+            1.2
+          ],
+          "v_airport_1200": [
+            0.8,
+            1.2
+          ],
+          "v_city_reservoir_1600": [
+            0.8,
+            1.2
+          ],
+          "v_bridge_2100": [
+            0.8,
+            1.2
+          ],
+          "v_industrial_2300": [
+            0.8,
+            1.2
+          ],
+          "v_capital_3300": [
+            0.8,
+            1.2
+          ],
+          "cost_scale": [
+            0.8,
+            1.2
+          ],
+          "war_scale": [
+            0.5,
+            2.0
+          ]
+        },
+        "n_model_runs": 180224,
+        "mean_saving_M": 38312.16633387168,
+        "sd_saving_M": 18675.571452865875,
+        "p05_saving_M": 10445.009965868803,
+        "p50_saving_M": 37641.651983422635,
+        "p95_saving_M": 69490.49889094313,
+        "share_of_samples_saving_negative": 0.0,
+        "sum_S1": 0.989855227247276,
+        "sum_ST": 1.0121783712258499
+      },
+      "indices": [
+        {
+          "parameter": "war_scale",
+          "low": 0.5,
+          "high": 2.0,
+          "S1": 0.8871530532722605,
+          "S1_conf95": 0.023973813344178533,
+          "ST": 0.8978122462251363,
+          "ST_conf95": 0.021677184748762693
+        },
+        {
+          "parameter": "q_very_high",
+          "low": 0.6400000000000001,
+          "high": 0.96,
+          "S1": 0.02409029313201682,
+          "S1_conf95": 0.004911411744008348,
+          "ST": 0.027695675436688952,
+          "ST_conf95": 0.0010312117682122397
+        },
+        {
+          "parameter": "v_industrial_2300",
+          "low": 0.8,
+          "high": 1.2,
+          "S1": 0.022708703919573633,
+          "S1_conf95": 0.004970789724280347,
+          "ST": 0.025892671193474413,
+          "ST_conf95": 0.0009376054461937511
+        },
+        {
+          "parameter": "q_high",
+          "low": 0.32000000000000006,
+          "high": 0.48,
+          "S1": 0.02099815786984621,
+          "S1_conf95": 0.004596463797363354,
+          "ST": 0.02315060774506437,
+          "ST_conf95": 0.0008321589719153921
+        },
+        {
+          "parameter": "eff_fighter",
+          "low": 0.4,
+          "high": 0.6,
+          "S1": 0.011399175909929001,
+          "S1_conf95": 0.0034209496661933626,
+          "ST": 0.012041378423734076,
+          "ST_conf95": 0.0004364452078894466
+        },
+        {
+          "parameter": "eff_ad",
+          "low": 0.32000000000000006,
+          "high": 0.48,
+          "S1": 0.006716701697155579,
+          "S1_conf95": 0.0025885596134424633,
+          "ST": 0.007366081885042547,
+          "ST_conf95": 0.0002656272298524057
+        },
+        {
+          "parameter": "cost_scale",
+          "low": 0.8,
+          "high": 1.2,
+          "S1": 0.005924489956880437,
+          "S1_conf95": 0.0022906838787072714,
+          "ST": 0.005924286903344019,
+          "ST_conf95": 0.00017314618429794537
+        },
+        {
+          "parameter": "v_capital_3300",
+          "low": 0.8,
+          "high": 1.2,
+          "S1": 0.005080968319029409,
+          "S1_conf95": 0.002296406832490255,
+          "ST": 0.005758489039250074,
+          "ST_conf95": 0.00021545095266465875
+        },
+        {
+          "parameter": "v_city_reservoir_1600",
+          "low": 0.8,
+          "high": 1.2,
+          "S1": 0.002238565971239106,
+          "S1_conf95": 0.001544689506967647,
+          "ST": 0.0025554445130370226,
+          "ST_conf95": 9.103348245812194e-05
+        },
+        {
+          "parameter": "tank_reduction",
+          "low": 0.27999999999999997,
+          "high": 0.42,
+          "S1": 0.0021338858002923206,
+          "S1_conf95": 0.0015437144582853546,
+          "ST": 0.002453957985299202,
+          "ST_conf95": 8.688914339203533e-05
+        },
+        {
+          "parameter": "radar_bonus",
+          "low": 0.08000000000000002,
+          "high": 0.12,
+          "S1": 0.0003692659375881787,
+          "S1_conf95": 0.0006176139972315235,
+          "ST": 0.00039976183221855486,
+          "ST_conf95": 1.4544891391718742e-05
+        },
+        {
+          "parameter": "v_bridge_2100",
+          "low": 0.8,
+          "high": 1.2,
+          "S1": 0.00032692220459418583,
+          "S1_conf95": 0.0005742243925808854,
+          "ST": 0.00035822824149525737,
+          "ST_conf95": 1.310102020254261e-05
+        },
+        {
+          "parameter": "hardening_reduction",
+          "low": 0.4,
+          "high": 0.6,
+          "S1": 0.0002331925641937975,
+          "S1_conf95": 0.0005062573972415639,
+          "ST": 0.00027157161633902975,
+          "ST_conf95": 1.0268219939986138e-05
+        },
+        {
+          "parameter": "v_rural_200",
+          "low": 0.8,
+          "high": 1.2,
+          "S1": 0.00023325965419514433,
+          "S1_conf95": 0.0005045427561373486,
+          "ST": 0.00025174934285309667,
+          "ST_conf95": 9.061110650729761e-06
+        },
+        {
+          "parameter": "v_airport_1200",
+          "low": 0.8,
+          "high": 1.2,
+          "S1": 0.00012472858126333963,
+          "S1_conf95": 0.0003263937402127785,
+          "ST": 0.00011109384162640785,
+          "ST_conf95": 4.285955905329511e-06
+        },
+        {
+          "parameter": "q_medium",
+          "low": 0.2,
+          "high": 0.3,
+          "S1": 9.78805239102549e-05,
+          "S1_conf95": 0.00031674522473146684,
+          "ST": 0.00010372591189647604,
+          "ST_conf95": 3.860118417560187e-06
+        },
+        {
+          "parameter": "q_low",
+          "low": 0.12,
+          "high": 0.18,
+          "S1": 2.270994286567566e-05,
+          "S1_conf95": 0.0001586362249608048,
+          "ST": 2.802425425156792e-05,
+          "ST_conf95": 1.0651637175664143e-06
+        },
+        {
+          "parameter": "v_forest_100",
+          "low": 0.8,
+          "high": 1.2,
+          "S1": 3.2813298431821783e-06,
+          "S1_conf95": 5.5841244051665185e-05,
+          "ST": 3.3538319195012913e-06,
+          "ST_conf95": 1.214434530061822e-07
+        },
+        {
+          "parameter": "q_very_low",
+          "low": 0.08000000000000002,
+          "high": 0.12,
+          "S1": 1.2872203287863344e-08,
+          "S1_conf95": 3.7456547683207034e-06,
+          "ST": 1.606292103544248e-08,
+          "ST_conf95": 5.899908315479327e-10
+        },
+        {
+          "parameter": "v_mountain_50",
+          "low": 0.8,
+          "high": 1.2,
+          "S1": -2.2211604037585145e-08,
+          "S1_conf95": 2.424052009403887e-06,
+          "ST": 6.9402578282053624e-09,
+          "ST_conf95": 2.686161168855365e-10
+        }
+      ]
+    },
+    "with_discount": {
+      "stats": {
+        "n_base": 8192,
+        "ranges": {
+          "eff_ad": [
+            0.32000000000000006,
+            0.48
+          ],
+          "eff_fighter": [
+            0.4,
+            0.6
+          ],
+          "radar_bonus": [
+            0.08000000000000002,
+            0.12
+          ],
+          "tank_reduction": [
+            0.27999999999999997,
+            0.42
+          ],
+          "hardening_reduction": [
+            0.4,
+            0.6
+          ],
+          "q_very_low": [
+            0.08000000000000002,
+            0.12
+          ],
+          "q_low": [
+            0.12,
+            0.18
+          ],
+          "q_medium": [
+            0.2,
+            0.3
+          ],
+          "q_high": [
+            0.32000000000000006,
+            0.48
+          ],
+          "q_very_high": [
+            0.6400000000000001,
+            0.96
+          ],
+          "v_mountain_50": [
+            0.8,
+            1.2
+          ],
+          "v_forest_100": [
+            0.8,
+            1.2
+          ],
+          "v_rural_200": [
+            0.8,
+            1.2
+          ],
+          "v_airport_1200": [
+            0.8,
+            1.2
+          ],
+          "v_city_reservoir_1600": [
+            0.8,
+            1.2
+          ],
+          "v_bridge_2100": [
+            0.8,
+            1.2
+          ],
+          "v_industrial_2300": [
+            0.8,
+            1.2
+          ],
+          "v_capital_3300": [
+            0.8,
+            1.2
+          ],
+          "cost_scale": [
+            0.8,
+            1.2
+          ],
+          "war_scale": [
+            0.5,
+            2.0
+          ],
+          "discount_rate": [
+            0.0,
+            0.1
+          ]
+        },
+        "n_model_runs": 188416,
+        "mean_saving_M": 35039.22372180213,
+        "sd_saving_M": 17184.147881818673,
+        "p05_saving_M": 9483.1060934338,
+        "p50_saving_M": 34401.33417113953,
+        "p95_saving_M": 63818.27368620507,
+        "share_of_samples_saving_negative": 0.0,
+        "sum_S1": 0.9850043019546695,
+        "sum_ST": 1.0149219156385647
+      },
+      "indices": [
+        {
+          "parameter": "war_scale",
+          "low": 0.5,
+          "high": 2.0,
+          "S1": 0.8750005273217655,
+          "S1_conf95": 0.024715214081843146,
+          "ST": 0.8884375136646927,
+          "ST_conf95": 0.022073486643159564
+        },
+        {
+          "parameter": "q_very_high",
+          "low": 0.6400000000000001,
+          "high": 0.96,
+          "S1": 0.023799045283439735,
+          "S1_conf95": 0.004976943333381843,
+          "ST": 0.027397355872109314,
+          "ST_conf95": 0.0010087343415240127
+        },
+        {
+          "parameter": "v_industrial_2300",
+          "low": 0.8,
+          "high": 1.2,
+          "S1": 0.022490478868783203,
+          "S1_conf95": 0.0047869313195002304,
+          "ST": 0.02562646125685847,
+          "ST_conf95": 0.0009673586267871567
+        },
+        {
+          "parameter": "q_high",
+          "low": 0.32000000000000006,
+          "high": 0.48,
+          "S1": 0.01979921815397209,
+          "S1_conf95": 0.004455655708237723,
+          "ST": 0.022873891921611215,
+          "ST_conf95": 0.0008506645419549528
+        },
+        {
+          "parameter": "discount_rate",
+          "low": 0.0,
+          "high": 0.1,
+          "S1": 0.010661662224898628,
+          "S1_conf95": 0.003496393689527988,
+          "ST": 0.013308448472510396,
+          "ST_conf95": 0.000519626173434766
+        },
+        {
+          "parameter": "eff_fighter",
+          "low": 0.4,
+          "high": 0.6,
+          "S1": 0.010512221499545591,
+          "S1_conf95": 0.0032881716347493116,
+          "ST": 0.011990824490211322,
+          "ST_conf95": 0.00045344332070363757
+        },
+        {
+          "parameter": "eff_ad",
+          "low": 0.32000000000000006,
+          "high": 0.48,
+          "S1": 0.0067151684378682205,
+          "S1_conf95": 0.0027294460312235675,
+          "ST": 0.007279227005486006,
+          "ST_conf95": 0.0002630586925736646
+        },
+        {
+          "parameter": "cost_scale",
+          "low": 0.8,
+          "high": 1.2,
+          "S1": 0.0058247139414833215,
+          "S1_conf95": 0.0023582795996562604,
+          "ST": 0.0058363480269218925,
+          "ST_conf95": 0.00018138966879746425
+        },
+        {
+          "parameter": "v_capital_3300",
+          "low": 0.8,
+          "high": 1.2,
+          "S1": 0.004575836306258516,
+          "S1_conf95": 0.002356535711488194,
+          "ST": 0.005699431622057937,
+          "ST_conf95": 0.00021265092553539002
+        },
+        {
+          "parameter": "v_city_reservoir_1600",
+          "low": 0.8,
+          "high": 1.2,
+          "S1": 0.00220462457211693,
+          "S1_conf95": 0.0015382694024838604,
+          "ST": 0.0025284255764052212,
+          "ST_conf95": 9.382705678215094e-05
+        },
+        {
+          "parameter": "tank_reduction",
+          "low": 0.27999999999999997,
+          "high": 0.42,
+          "S1": 0.0021369685076336868,
+          "S1_conf95": 0.0015148188170546054,
+          "ST": 0.002432191845013865,
+          "ST_conf95": 8.914467151421588e-05
+        },
+        {
+          "parameter": "radar_bonus",
+          "low": 0.08000000000000002,
+          "high": 0.12,
+          "S1": 0.0003443549834565077,
+          "S1_conf95": 0.0006198140315471326,
+          "ST": 0.0003959919329679682,
+          "ST_conf95": 1.3215831415546713e-05
+        },
+        {
+          "parameter": "v_bridge_2100",
+          "low": 0.8,
+          "high": 1.2,
+          "S1": 0.0003117506019485823,
+          "S1_conf95": 0.0005668855925829661,
+          "ST": 0.00035525505592891245,
+          "ST_conf95": 1.2993153139052125e-05
+        },
+        {
+          "parameter": "hardening_reduction",
+          "low": 0.4,
+          "high": 0.6,
+          "S1": 0.0002520310927245454,
+          "S1_conf95": 0.00046845149660415075,
+          "ST": 0.0002680294628568104,
+          "ST_conf95": 1.0154536351791165e-05
+        },
+        {
+          "parameter": "v_rural_200",
+          "low": 0.8,
+          "high": 1.2,
+          "S1": 0.00017552617559782742,
+          "S1_conf95": 0.0004756289563332258,
+          "ST": 0.0002490315823369101,
+          "ST_conf95": 8.67022853916647e-06
+        },
+        {
+          "parameter": "v_airport_1200",
+          "low": 0.8,
+          "high": 1.2,
+          "S1": 9.124514548347811e-05,
+          "S1_conf95": 0.0003145350494107289,
+          "ST": 0.00011001401038147646,
+          "ST_conf95": 4.352792619668464e-06
+        },
+        {
+          "parameter": "q_medium",
+          "low": 0.2,
+          "high": 0.3,
+          "S1": 9.092296075778943e-05,
+          "S1_conf95": 0.00031610003601848663,
+          "ST": 0.00010242769228370904,
+          "ST_conf95": 3.887853624121485e-06
+        },
+        {
+          "parameter": "q_low",
+          "low": 0.12,
+          "high": 0.18,
+          "S1": 1.6966027223746508e-05,
+          "S1_conf95": 0.00016071363190066582,
+          "ST": 2.7705665706032488e-05,
+          "ST_conf95": 1.0508779727530048e-06
+        },
+        {
+          "parameter": "v_forest_100",
+          "low": 0.8,
+          "high": 1.2,
+          "S1": 9.737309768133225e-07,
+          "S1_conf95": 5.6909254342656955e-05,
+          "ST": 3.3177148848750687e-06,
+          "ST_conf95": 1.2284249588100953e-07
+        },
+        {
+          "parameter": "q_very_low",
+          "low": 0.08000000000000002,
+          "high": 0.12,
+          "S1": 4.792139527408904e-08,
+          "S1_conf95": 3.832603517233667e-06,
+          "ST": 1.5898162621874993e-08,
+          "ST_conf95": 5.94163577296088e-10
+        },
+        {
+          "parameter": "v_mountain_50",
+          "low": 0.8,
+          "high": 1.2,
+          "S1": 1.8197339574629014e-08,
+          "S1_conf95": 2.5323930254826467e-06,
+          "ST": 6.86917721230748e-09,
+          "ST_conf95": 2.566915346604576e-10
+        }
+      ]
+    },
+    "equal_ranges": {
+      "stats": {
+        "n_base": 8192,
+        "ranges": {
+          "eff_ad": [
+            0.32000000000000006,
+            0.48
+          ],
+          "eff_fighter": [
+            0.4,
+            0.6
+          ],
+          "radar_bonus": [
+            0.08000000000000002,
+            0.12
+          ],
+          "tank_reduction": [
+            0.27999999999999997,
+            0.42
+          ],
+          "hardening_reduction": [
+            0.4,
+            0.6
+          ],
+          "q_very_low": [
+            0.08000000000000002,
+            0.12
+          ],
+          "q_low": [
+            0.12,
+            0.18
+          ],
+          "q_medium": [
+            0.2,
+            0.3
+          ],
+          "q_high": [
+            0.32000000000000006,
+            0.48
+          ],
+          "q_very_high": [
+            0.6400000000000001,
+            0.96
+          ],
+          "v_mountain_50": [
+            0.8,
+            1.2
+          ],
+          "v_forest_100": [
+            0.8,
+            1.2
+          ],
+          "v_rural_200": [
+            0.8,
+            1.2
+          ],
+          "v_airport_1200": [
+            0.8,
+            1.2
+          ],
+          "v_city_reservoir_1600": [
+            0.8,
+            1.2
+          ],
+          "v_bridge_2100": [
+            0.8,
+            1.2
+          ],
+          "v_industrial_2300": [
+            0.8,
+            1.2
+          ],
+          "v_capital_3300": [
+            0.8,
+            1.2
+          ],
+          "cost_scale": [
+            0.8,
+            1.2
+          ],
+          "war_scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "n_model_runs": 180224,
+        "mean_saving_M": 28159.72286396433,
+        "sd_saving_M": 6768.790588373957,
+        "p05_saving_M": 17778.872251751567,
+        "p50_saving_M": 27602.102535388385,
+        "p95_saving_M": 40061.66924784884,
+        "share_of_samples_saving_negative": 0.0,
+        "sum_S1": 0.9926243396905396,
+        "sum_ST": 1.009345751511471
+      },
+      "indices": [
+        {
+          "parameter": "war_scale",
+          "low": 0.8,
+          "high": 1.2,
+          "S1": 0.4806829753525378,
+          "S1_conf95": 0.01837308807560194,
+          "ST": 0.48614271663883346,
+          "ST_conf95": 0.014495746781425787
+        },
+        {
+          "parameter": "q_very_high",
+          "low": 0.6400000000000001,
+          "high": 0.96,
+          "S1": 0.11807201699596793,
+          "S1_conf95": 0.010443970816269695,
+          "ST": 0.12210722361285539,
+          "ST_conf95": 0.004180661652432593
+        },
+        {
+          "parameter": "v_industrial_2300",
+          "low": 0.8,
+          "high": 1.2,
+          "S1": 0.11069426261868137,
+          "S1_conf95": 0.010271255638308356,
+          "ST": 0.11416592328856838,
+          "ST_conf95": 0.0037567314740882874
+        },
+        {
+          "parameter": "q_high",
+          "low": 0.32000000000000006,
+          "high": 0.48,
+          "S1": 0.09939882779605082,
+          "S1_conf95": 0.00932426358515859,
+          "ST": 0.1019403565957715,
+          "ST_conf95": 0.0033165126801611503
+        },
+        {
+          "parameter": "eff_fighter",
+          "low": 0.4,
+          "high": 0.6,
+          "S1": 0.05416303511013698,
+          "S1_conf95": 0.00701843702922995,
+          "ST": 0.053148568557111996,
+          "ST_conf95": 0.0017433396022154607
+        },
+        {
+          "parameter": "cost_scale",
+          "low": 0.8,
+          "high": 1.2,
+          "S1": 0.045105813366949646,
+          "S1_conf95": 0.0061426186339284105,
+          "ST": 0.04511042062427054,
+          "ST_conf95": 0.00143294730132831
+        },
+        {
+          "parameter": "eff_ad",
+          "low": 0.32000000000000006,
+          "high": 0.48,
+          "S1": 0.032182620546922024,
+          "S1_conf95": 0.005482754137453539,
+          "ST": 0.03249273439216307,
+          "ST_conf95": 0.0010922849791561702
+        },
+        {
+          "parameter": "v_capital_3300",
+          "low": 0.8,
+          "high": 1.2,
+          "S1": 0.02419291570896924,
+          "S1_conf95": 0.004772968700210526,
+          "ST": 0.025409179730137055,
+          "ST_conf95": 0.0008809931240637913
+        },
+        {
+          "parameter": "v_city_reservoir_1600",
+          "low": 0.8,
+          "high": 1.2,
+          "S1": 0.010928964471597285,
+          "S1_conf95": 0.0032708258946746523,
+          "ST": 0.011266380948825231,
+          "ST_conf95": 0.0003849391829011513
+        },
+        {
+          "parameter": "tank_reduction",
+          "low": 0.27999999999999997,
+          "high": 0.42,
+          "S1": 0.010467696090206039,
+          "S1_conf95": 0.0032229629818684414,
+          "ST": 0.010828587976918746,
+          "ST_conf95": 0.00035874438129980676
+        },
+        {
+          "parameter": "radar_bonus",
+          "low": 0.08000000000000002,
+          "high": 0.12,
+          "S1": 0.0017210045125231389,
+          "S1_conf95": 0.0012919203036508087,
+          "ST": 0.0017624144392293349,
+          "ST_conf95": 5.893558696386157e-05
+        },
+        {
+          "parameter": "v_bridge_2100",
+          "low": 0.8,
+          "high": 1.2,
+          "S1": 0.0015796708779921866,
+          "S1_conf95": 0.001184130779586618,
+          "ST": 0.00158112460219486,
+          "ST_conf95": 5.347302309023495e-05
+        },
+        {
+          "parameter": "hardening_reduction",
+          "low": 0.4,
+          "high": 0.6,
+          "S1": 0.001156129437091594,
+          "S1_conf95": 0.0010879921378601479,
+          "ST": 0.0011950049023262516,
+          "ST_conf95": 4.222986843303799e-05
+        },
+        {
+          "parameter": "v_rural_200",
+          "low": 0.8,
+          "high": 1.2,
+          "S1": 0.0010894863725793586,
+          "S1_conf95": 0.001039746287889547,
+          "ST": 0.0011095456264589127,
+          "ST_conf95": 3.676874263626404e-05
+        },
+        {
+          "parameter": "v_airport_1200",
+          "low": 0.8,
+          "high": 1.2,
+          "S1": 0.0006055975300325823,
+          "S1_conf95": 0.0006843443636564779,
+          "ST": 0.000489888418064017,
+          "ST_conf95": 1.7331875573960283e-05
+        },
+        {
+          "parameter": "q_medium",
+          "low": 0.2,
+          "high": 0.3,
+          "S1": 0.00045127699732843416,
+          "S1_conf95": 0.0006717121490176608,
+          "ST": 0.00045731890288494787,
+          "ST_conf95": 1.5843474659215284e-05
+        },
+        {
+          "parameter": "q_low",
+          "low": 0.12,
+          "high": 0.18,
+          "S1": 0.00011821617728755914,
+          "S1_conf95": 0.0003281704153020334,
+          "ST": 0.00012347200418076843,
+          "ST_conf95": 4.343478818584791e-06
+        },
+        {
+          "parameter": "v_forest_100",
+          "low": 0.8,
+          "high": 1.2,
+          "S1": 1.3780697267459972e-05,
+          "S1_conf95": 0.00011823436909152168,
+          "ST": 1.4788802535749783e-05,
+          "ST_conf95": 5.01670936938455e-07
+        },
+        {
+          "parameter": "q_very_low",
+          "low": 0.08000000000000002,
+          "high": 0.12,
+          "S1": 8.400481521348654e-08,
+          "S1_conf95": 7.879843448996722e-06,
+          "ST": 7.084289820998445e-08,
+          "ST_conf95": 2.4365778585833203e-09
+        },
+        {
+          "parameter": "v_mountain_50",
+          "low": 0.8,
+          "high": 1.2,
+          "S1": -3.497439695203223e-08,
+          "S1_conf95": 5.180356636496929e-06,
+          "ST": 3.0605242652308615e-08,
+          "ST_conf95": 1.0697470189149273e-09
+        }
+      ]
+    }
+  },
+  "discount_curve": [
+    {
+      "discount_rate": 0.0,
+      "do_nothing_pv_M": 79367.5,
+      "portfolio_spend_pv_M": 12450.0,
+      "portfolio_el_pv_M": 38757.707500000004,
+      "portfolio_total_pv_M": 51207.707500000004,
+      "saving_pv_M": 28159.792499999996,
+      "saving_pct_of_do_nothing": 0.3548025640217973,
+      "benefit_cost_ratio": 3.261830722891566
+    },
+    {
+      "discount_rate": 0.035,
+      "do_nothing_pv_M": 74302.92113497894,
+      "portfolio_spend_pv_M": 11635.96722944444,
+      "portfolio_el_pv_M": 36284.51045761907,
+      "portfolio_total_pv_M": 47920.47768706351,
+      "saving_pv_M": 26382.44344791543,
+      "saving_pct_of_do_nothing": 0.3550660330027805,
+      "benefit_cost_ratio": 3.2673184727742703
+    },
+    {
+      "discount_rate": 0.07,
+      "do_nothing_pv_M": 69869.95123746982,
+      "portfolio_spend_pv_M": 10924.156028595173,
+      "portfolio_el_pv_M": 34119.74842474714,
+      "portfolio_total_pv_M": 45043.90445334231,
+      "saving_pv_M": 24826.046784127517,
+      "saving_pct_of_do_nothing": 0.3553179348837704,
+      "benefit_cost_ratio": 3.27258258845284
+    },
+    {
+      "discount_rate": 0.1,
+      "do_nothing_pv_M": 66496.54835735264,
+      "portfolio_spend_pv_M": 10382.964961409738,
+      "portfolio_el_pv_M": 32472.407106106137,
+      "portfolio_total_pv_M": 42855.37206751588,
+      "saving_pv_M": 23641.176289836767,
+      "saving_pct_of_do_nothing": 0.3555248636784727,
+      "benefit_cost_ratio": 3.2769195868139485
+    }
+  ],
+  "instalment_breakeven_rates": [
+    {
+      "purchase_year": 2027,
+      "n_instalments": 5,
+      "breakeven_rate": 0.050060218514568315
+    },
+    {
+      "purchase_year": 2028,
+      "n_instalments": 4,
+      "breakeven_rate": 0.0674970016869329
+    },
+    {
+      "purchase_year": 2029,
+      "n_instalments": 3,
+      "breakeven_rate": 0.10356359464515906
+    },
+    {
+      "purchase_year": 2030,
+      "n_instalments": 2,
+      "breakeven_rate": 0.22222222222222213
+    }
+  ],
+  "discount_old_vs_new": [
+    {
+      "discount_rate": 0.0,
+      "old_greedy_saving_pv_M": 24378.952510000003,
+      "new_milp_saving_pv_M": 28159.792499999996
+    },
+    {
+      "discount_rate": 0.035,
+      "old_greedy_saving_pv_M": 22369.253890439228,
+      "new_milp_saving_pv_M": 26382.44344791543
+    },
+    {
+      "discount_rate": 0.07,
+      "old_greedy_saving_pv_M": 20619.450667103592,
+      "new_milp_saving_pv_M": 24826.046784127517
+    },
+    {
+      "discount_rate": 0.1,
+      "old_greedy_saving_pv_M": 19294.414597457493,
+      "new_milp_saving_pv_M": 23641.176289836767
+    }
+  ],
+  "breakeven_effectiveness": {
+    "breakeven_multiplier": 0.27513341308148603,
+    "saving_at_m0_M": -12450.0,
+    "saving_at_m1_M": 28159.792499999996,
+    "implied_values": {
+      "eff_ad": 0.11005336523259442,
+      "eff_fighter": 0.13756670654074302,
+      "radar_bonus": 0.027513341308148604,
+      "tank_reduction": 0.09629669457852011,
+      "hardening_reduction": 0.13756670654074302
+    }
+  },
+  "breakeven_war": {
+    "breakeven_scale_numeric": 0.3065763017626844,
+    "breakeven_scale_analytic": 0.30657630176268447,
+    "pooled_cumulative_probability": 1.06,
+    "breakeven_cumulative_probability": 0.3249708798684455,
+    "breakeven_mean_annual_probability": 0.0649941759736891,
+    "forecast_scale_equivalents": {
+      "Defence Industry Executive": 2.3584905660377355,
+      "Intelligence Director": 1.0471698113207546,
+      "Minister of Finance": 0.5943396226415094,
+      "The General": 0.8396226415094339,
+      "The Public": 0.160377358490566,
+      "Pooled mean (equal weights)": 1.0,
+      "Median of five": 0.669811320754717,
+      "Low envelope (min)": 0.160377358490566,
+      "High envelope (max)": 2.3584905660377355
+    }
+  },
+  "breakeven_discount_rate": null,
+  "breakeven_single_parameter": [
+    {
+      "parameter": "value_scale",
+      "case_value": 1.0,
+      "domain_low": 0.0,
+      "domain_high": 10.0,
+      "saving_at_domain_low_M": -12450.0,
+      "saving_at_domain_high_M": 393647.925,
+      "breakeven_value": 0.30657630176268447,
+      "breakeven_relative_to_case": 0.30657630176268447
+    },
+    {
+      "parameter": "cost_scale",
+      "case_value": 1.0,
+      "domain_low": 0.0,
+      "domain_high": 10.0,
+      "saving_at_domain_low_M": 40609.792499999996,
+      "saving_at_domain_high_M": -83890.20750000002,
+      "breakeven_value": 3.2618307228915655,
+      "breakeven_relative_to_case": 3.2618307228915655
+    },
+    {
+      "parameter": "war_scale",
+      "case_value": 1.0,
+      "domain_low": 0.0,
+      "domain_high": 10.0,
+      "saving_at_domain_low_M": -12450.0,
+      "saving_at_domain_high_M": 179105.625,
+      "breakeven_value": 0.30657630176268447,
+      "breakeven_relative_to_case": 0.30657630176268447
+    }
+  ],
+  "old_greedy_portfolio": {
+    "case_saving_M": 24378.952510000003,
+    "benefit_cost_ratio": 3.21626841,
+    "breakeven_effectiveness_multiplier": 0.27728328117500395,
+    "breakeven_war_scale": 0.3109193240498233,
+    "breakeven_cumulative_probability": 0.32957448349281265,
+    "sobol_main_mean_saving_M": 33223.57920004789,
+    "sobol_main_war_scale_ST": 0.8988731864692555
+  },
+  "reoptimisation_note": "Not rerun. Under perturbed parameters the optimal portfolio could change; finding it needs MILP re-solves (Workstream A). All figures here hold the MILP-optimal portfolio fixed.",
+  "runtime_s": 89.6
+}
