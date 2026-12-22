@@ -1,0 +1,11 @@
+[Minister of Finance] built in 21s; warm start = Recommended (MILP optimum, pooled) ($35,485.24M); solving <= 600s
+[Minister of Finance] obj $35,367.13M bound $35,367.13M gap $0.00M (HighsModelStatus.kOptimal, 404s); engine diff -2.25e-09; feasible=True
+[The General] built in 19s; warm start = Recommended (MILP optimum, pooled) ($44,991.85M); solving <= 600s
+[The General] obj $44,991.85M bound $44,991.85M gap $0.00M (HighsModelStatus.kOptimal, 126s); engine diff -3.64e-11; feasible=True
+[Median of five] built in 45s; warm start = MILP optimum minister_of_finance ($38,371.98M); solving <= 600s
+[Median of five] obj $38,309.37M bound $38,275.03M gap $34.34M (HighsModelStatus.kTimeLimit, 601s); engine diff -6.69e-10; feasible=True
+[Intelligence Director] built in 29s; warm start = Workstream A tier1 ($52,073.65M); solving <= 600s
+[Intelligence Director] obj $50,419.99M bound $50,183.47M gap $236.52M (HighsModelStatus.kTimeLimit, 601s); engine diff 7.28e-12; feasible=True
+[Defence Industry Executive] built in 30s; warm start = Recommended (MILP optimum, pooled) ($103,859.69M); solving <= 600s
+[Defence Industry Executive] obj $103,849.69M bound $103,849.69M gap $0.00M (HighsModelStatus.kOptimal, 207s); engine diff -3.35e-10; feasible=True
+[The Public] already solved -> the_public_summary.json (use --force to re-solve)

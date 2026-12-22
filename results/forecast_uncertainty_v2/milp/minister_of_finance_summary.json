@@ -1,0 +1,129 @@
+{
+  "forecast": "Minister of Finance",
+  "path": [
+    0.15,
+    0.13,
+    0.13,
+    0.11,
+    0.11
+  ],
+  "choice_set": "tier2_all_windows",
+  "time_limit_s": 600.0,
+  "threads": 1,
+  "build_and_tighten_seconds": 20.6,
+  "problem_size": {
+    "binaries": 10349,
+    "continuous": 24185,
+    "constraints": 20483,
+    "state_vars": 20090,
+    "aux_vars": 4070,
+    "overlap_rows": 1749,
+    "items": {
+      "ad": 310,
+      "fighter": 8,
+      "tank": 172,
+      "radar": 52,
+      "hardening": 307,
+      "drone": 307
+    },
+    "big_M": 74875.0,
+    "tightened": true
+  },
+  "warm_start": "Recommended (MILP optimum, pooled)",
+  "warm_start_total_M": 35485.24125,
+  "solver": {
+    "status": "Optimal",
+    "pulp_best_bound": 35367.12999999775,
+    "highs_model_status": "HighsModelStatus.kOptimal",
+    "objective": 35367.12999999776,
+    "dual_bound": 35367.12999999775,
+    "gap_abs": 7.275957614183426e-12,
+    "gap_rel": 2.0572654931807833e-16,
+    "highs_mip_gap": 0.0,
+    "nodes": 2886,
+    "wall_seconds": 404.1833481788635,
+    "time_limit": 600.0,
+    "warm_start_objective": 35485.24125000001
+  },
+  "objective_M": 35367.12999999776,
+  "dual_bound_M": 35367.12999999775,
+  "gap_abs_M": 7.275957614183426e-12,
+  "gap_rel": 2.0572654931807833e-16,
+  "status": "HighsModelStatus.kOptimal",
+  "proven_optimal": true,
+  "engine_total_M": 35367.130000000005,
+  "engine_spend_M": 10170.0,
+  "engine_el_M": 25197.13,
+  "milp_minus_engine_M": -2.2482709027826786e-09,
+  "agrees_with_engine": true,
+  "feasibility": {
+    "no_identical_overlap": true,
+    "cap_holds": true,
+    "no_post_2031": true,
+    "fighter_capital_airport": true,
+    "tank_not_mountain_or_river": true,
+    "radar_on_mountain": true,
+    "ad_centre_in_country": true,
+    "drones_have_factory": true,
+    "drones_bought_once_factory_operational": true,
+    "factory_year_2027_2029": true,
+    "wmp_start_2027_2029": true,
+    "one_drone_per_cell": true,
+    "placement_problems": [],
+    "placement_ok": true,
+    "identical_overlap_free": true,
+    "annual_spend": [
+      2450.0,
+      1750.0,
+      2470.0,
+      1750.0,
+      1750.0
+    ],
+    "post2031": 0.0,
+    "all_ok": true
+  },
+  "recommended_total_on_this_path_M": 35485.24125,
+  "recommended_excess_over_optimum_M": 118.11124999999447,
+  "warm_start_candidates": [
+    {
+      "portfolio": "Recommended (MILP optimum, pooled)",
+      "engine_total": 35485.24125,
+      "representable": true
+    },
+    {
+      "portfolio": "Workstream A tier2",
+      "engine_total": 35485.24125,
+      "representable": true
+    },
+    {
+      "portfolio": "Workstream A tier1",
+      "engine_total": 35641.873750000006,
+      "representable": true
+    },
+    {
+      "portfolio": "v1 P04",
+      "engine_total": 36470.975,
+      "representable": true
+    },
+    {
+      "portfolio": "v1 P11",
+      "engine_total": 36481.365,
+      "representable": true
+    },
+    {
+      "portfolio": "v1 P08",
+      "engine_total": 36508.015,
+      "representable": true
+    },
+    {
+      "portfolio": "v1 P14",
+      "engine_total": 36542.82325,
+      "representable": true
+    },
+    {
+      "portfolio": "v1 P07",
+      "engine_total": 36624.895,
+      "representable": true
+    }
+  ]
+}

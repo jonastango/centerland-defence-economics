@@ -1,0 +1,28 @@
+portfolio,max_regret_M,worst_case_stakeholder,pooled_cost_M,spend_M
+MILP minimax-regret (tier 2),4961.75,The Public,52415.87,10970.0
+MILP optimum on Median of five,5273.96,The Public,51704.15,11298.0
+"Recommended (MILP optimum, pooled)",6010.63,The Public,51207.71,12450.0
+MILP optimum on Executive,6037.91,The Public,51220.75,12480.0
+MILP optimum on Finance,6521.97,Defence Industry Executive,52361.86,10170.0
+MILP optimum on Intelligence,7208.62,Defence Industry Executive,53321.69,12428.0
+Greedy benchmark (old recommendation),13083.93,Defence Industry Executive,54988.55,11000.0
+v1 P12,13561.66,Defence Industry Executive,54999.66,10610.0
+v1 P16,14941.36,Defence Industry Executive,55189.5,9610.0
+v1 P03,15549.54,Defence Industry Executive,55916.97,11120.0
+v1 P15,16060.33,Defence Industry Executive,55222.87,9310.0
+v1 P20,16757.75,Defence Industry Executive,55434.44,8530.0
+v1 P13,17182.54,Defence Industry Executive,55626.7,8380.0
+v1 P05,17446.7,Defence Industry Executive,55560.85,8170.0
+v1 P07,17508.43,Defence Industry Executive,55396.13,8230.0
+v1 P02,18874.64,Defence Industry Executive,57889.6,12020.0
+v1 P17,18959.45,Defence Industry Executive,57597.0,11350.0
+v1 P09,19074.16,Defence Industry Executive,57479.36,11000.0
+v1 P08,19314.75,Defence Industry Executive,55810.05,7440.0
+v1 P14,19377.22,Defence Industry Executive,56032.36,7380.0
+v1 P10,20078.94,Defence Industry Executive,57636.9,10900.0
+v1 P04,20381.05,Defence Industry Executive,56049.62,7030.0
+v1 P11,21559.88,Defence Industry Executive,56343.28,6650.0
+v1 P19,27029.38,Defence Industry Executive,57918.11,5170.0
+v1 P18,34374.06,Defence Industry Executive,60956.95,4080.0
+MILP optimum on Public,73347.81,Defence Industry Executive,75506.14,650.0
+Do nothing,83337.81,Defence Industry Executive,79367.5,0.0
