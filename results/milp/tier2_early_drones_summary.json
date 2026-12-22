@@ -1,0 +1,93 @@
+{
+  "tier": "tier2",
+  "choice_set": "tier2_all_windows",
+  "tightened": true,
+  "problem_size": {
+    "binaries": 11577,
+    "continuous": 24185,
+    "constraints": 18948,
+    "state_vars": 20090,
+    "aux_vars": 4070,
+    "overlap_rows": 1749,
+    "items": {
+      "ad": 310,
+      "fighter": 8,
+      "tank": 172,
+      "radar": 52,
+      "hardening": 307,
+      "drone": 307
+    },
+    "big_M": 74875.0,
+    "tightened": true,
+    "L_E": {
+      "2027": 36494.03778969767,
+      "2028": 35081.678657536584,
+      "2029": 31562.459544454534,
+      "2030": 30696.969443444446,
+      "2031": 29890.769913470653
+    },
+    "L_Y": {
+      "2027": 36494.03778969768,
+      "2028": 33617.28783127273,
+      "2029": 28210.958137236805,
+      "2030": 27396.243412462045,
+      "2031": 26588.565606285014
+    }
+  },
+  "build_seconds": 21.318276405334473,
+  "warm_start": "tier1 optimum",
+  "solver": {
+    "status": "TimeLimit",
+    "pulp_best_bound": 51138.81733884879,
+    "highs_model_status": "HighsModelStatus.kTimeLimit",
+    "objective": 51142.39759968822,
+    "dual_bound": 51138.81733884879,
+    "gap_abs": 3.580260839429684,
+    "gap_rel": 7.000572924745926e-05,
+    "highs_mip_gap": 7.000572924760152e-05,
+    "nodes": 87292,
+    "wall_seconds": 1200.7825429439545,
+    "time_limit": 1200.0,
+    "warm_start_objective": 52064.55230000001
+  },
+  "milp_objective": 51142.39759968822,
+  "engine": {
+    "total_cost": 51142.39760000001,
+    "total_spend": 12482.000000000004,
+    "total_el": 38660.397600000004,
+    "annual_spend": [
+      2500.0,
+      2500.0,
+      2494.000000000001,
+      2494.000000000001,
+      2494.000000000001
+    ],
+    "annual_el": [
+      8850.016,
+      8296.890000000001,
+      7560.652000000001,
+      7079.5196000000005,
+      6873.32
+    ]
+  },
+  "milp_minus_engine": -3.1178933568298817e-07,
+  "feasibility": {
+    "no_identical_overlap": true,
+    "cap_holds": true,
+    "no_post_2031": true,
+    "fighter_capital_airport": true,
+    "tank_not_mountain_or_river": true,
+    "radar_on_mountain": true,
+    "ad_centre_in_country": true,
+    "drones_have_factory": true,
+    "factory_year_2027_2029": true,
+    "wmp_start_2027_2029": true,
+    "one_drone_per_cell": true,
+    "merged_drone_encoding_same_total": true
+  },
+  "greedy_in_model": true,
+  "greedy_missing": [],
+  "greedy_milp_objective": 54988.54749000001,
+  "greedy_engine_objective": 54988.54749,
+  "improvement_vs_reference": 3846.1523999999918
+}
