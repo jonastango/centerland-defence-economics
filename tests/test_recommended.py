@@ -13,7 +13,7 @@ POOLED = forecast_paths()[1]["Pooled mean (equal weights)"]
 
 def test_recommended_total_and_spend_pinned():
     e = evaluate(recommended(G), POOLED, G)
-    assert abs(e["total_cost"] - 51207.7123) < 0.01
+    assert abs(e["total_cost"] - 51207.7075) < 0.001
     assert abs(e["total_spend"] - 12450.0) < 1e-6
     assert np.allclose(e["spend"], [2490.0] * 5)
 
