@@ -3,3 +3,8 @@ pandas
 scipy
 matplotlib
 Pillow
+pulp
+highspy
+SALib
+hypothesis
+pytest
