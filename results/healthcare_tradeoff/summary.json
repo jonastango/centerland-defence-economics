@@ -1,0 +1,640 @@
+{
+  "case_facts": {
+    "defence_budget_annual": 1500.0,
+    "healthcare_redirectable_annual": 1000.0,
+    "annual_cap_at_H_1000": 2500.0
+  },
+  "forecast": "Pooled mean (equal weights)",
+  "objective": "spend + expected war loss (case objective); valuation rows add (v-1) x healthcare redirected",
+  "reproduces_recommended": true,
+  "recommended_H1000": {
+    "total_cost": 51207.7075,
+    "healthcare_total": 4950.0,
+    "share_of_available": 0.99
+  },
+  "greedy_benchmark": {
+    "total_cost": 54988.54749,
+    "healthcare_total": 3500.0
+  },
+  "frontier": [
+    {
+      "H_annual_limit": 0,
+      "total_cost": 55381.9962,
+      "spend": 7472.0,
+      "expected_loss": 47909.9962,
+      "healthcare_redirected_5yr": 0.0,
+      "lower_bound": 55127.189983516655,
+      "gap_abs": 254.80621648334636,
+      "proven_optimal": false,
+      "best_source": "polish H=0",
+      "tier2_seconds": 602.0,
+      "tier2_status": "HighsModelStatus.kTimeLimit",
+      "tier1_optimum": NaN
+    },
+    {
+      "H_annual_limit": 100,
+      "total_cost": 54796.6168,
+      "spend": 7922.0,
+      "expected_loss": 46874.6168,
+      "healthcare_redirected_5yr": 422.0,
+      "lower_bound": 54517.52160891756,
+      "gap_abs": 279.0951910824442,
+      "proven_optimal": false,
+      "best_source": "polish H=100",
+      "tier2_seconds": 602.0,
+      "tier2_status": "HighsModelStatus.kTimeLimit",
+      "tier1_optimum": NaN
+    },
+    {
+      "H_annual_limit": 200,
+      "total_cost": 54448.0116,
+      "spend": 8286.0,
+      "expected_loss": 46162.0116,
+      "healthcare_redirected_5yr": 791.5,
+      "lower_bound": 54091.70372670856,
+      "gap_abs": 356.3078732914364,
+      "proven_optimal": false,
+      "best_source": "polish H=200",
+      "tier2_seconds": 601.8,
+      "tier2_status": "HighsModelStatus.kTimeLimit",
+      "tier1_optimum": NaN
+    },
+    {
+      "H_annual_limit": 300,
+      "total_cost": 53856.4396,
+      "spend": 8992.0,
+      "expected_loss": 44864.4396,
+      "healthcare_redirected_5yr": 1492.0,
+      "lower_bound": 53499.37089449009,
+      "gap_abs": 357.06870550990425,
+      "proven_optimal": false,
+      "best_source": "polish H=300",
+      "tier2_seconds": 600.7,
+      "tier2_status": "HighsModelStatus.kTimeLimit",
+      "tier1_optimum": NaN
+    },
+    {
+      "H_annual_limit": 400,
+      "total_cost": 53306.0288,
+      "spend": 9430.0,
+      "expected_loss": 43876.0288,
+      "healthcare_redirected_5yr": 1930.0,
+      "lower_bound": 53158.91865444604,
+      "gap_abs": 147.11014555396105,
+      "proven_optimal": false,
+      "best_source": "polish H=400",
+      "tier2_seconds": 601.1,
+      "tier2_status": "HighsModelStatus.kTimeLimit",
+      "tier1_optimum": NaN
+    },
+    {
+      "H_annual_limit": 500,
+      "total_cost": 52879.116,
+      "spend": 9910.0,
+      "expected_loss": 42969.116,
+      "healthcare_redirected_5yr": 2410.0,
+      "lower_bound": 52805.5866924387,
+      "gap_abs": 73.52930756130081,
+      "proven_optimal": false,
+      "best_source": "tier2 H=500",
+      "tier2_seconds": 601.0,
+      "tier2_status": "HighsModelStatus.kTimeLimit",
+      "tier1_optimum": NaN
+    },
+    {
+      "H_annual_limit": 600,
+      "total_cost": 52531.5107,
+      "spend": 10442.0,
+      "expected_loss": 42089.5107,
+      "healthcare_redirected_5yr": 2942.0,
+      "lower_bound": 52369.116660423206,
+      "gap_abs": 162.39403957679315,
+      "proven_optimal": false,
+      "best_source": "polish H=600",
+      "tier2_seconds": 601.2,
+      "tier2_status": "HighsModelStatus.kTimeLimit",
+      "tier1_optimum": NaN
+    },
+    {
+      "H_annual_limit": 700,
+      "total_cost": 52203.4228,
+      "spend": 10878.0,
+      "expected_loss": 41325.4228,
+      "healthcare_redirected_5yr": 3378.0,
+      "lower_bound": 51997.42726421599,
+      "gap_abs": 205.9955357840081,
+      "proven_optimal": false,
+      "best_source": "polish H=700",
+      "tier2_seconds": 604.3,
+      "tier2_status": "HighsModelStatus.kTimeLimit",
+      "tier1_optimum": NaN
+    },
+    {
+      "H_annual_limit": 800,
+      "total_cost": 51766.1536,
+      "spend": 11432.0,
+      "expected_loss": 40334.1536,
+      "healthcare_redirected_5yr": 3932.0,
+      "lower_bound": 51571.73132129998,
+      "gap_abs": 194.42227870001807,
+      "proven_optimal": false,
+      "best_source": "polish H=800",
+      "tier2_seconds": 601.9,
+      "tier2_status": "HighsModelStatus.kTimeLimit",
+      "tier1_optimum": NaN
+    },
+    {
+      "H_annual_limit": 900,
+      "total_cost": 51502.4523,
+      "spend": 11962.0,
+      "expected_loss": 39540.4523,
+      "healthcare_redirected_5yr": 4462.0,
+      "lower_bound": 51413.09887530868,
+      "gap_abs": 89.35342469131865,
+      "proven_optimal": false,
+      "best_source": "polish H=900",
+      "tier2_seconds": 602.3,
+      "tier2_status": "HighsModelStatus.kTimeLimit",
+      "tier1_optimum": 52362.2292
+    },
+    {
+      "H_annual_limit": 1000,
+      "total_cost": 51207.7075,
+      "spend": 12450.0,
+      "expected_loss": 38757.7075,
+      "healthcare_redirected_5yr": 4950.0,
+      "lower_bound": 51195.20750000001,
+      "gap_abs": 12.499999999985448,
+      "proven_optimal": false,
+      "best_source": "tier2 H=1000",
+      "tier2_seconds": 601.5,
+      "tier2_status": "HighsModelStatus.kTimeLimit",
+      "tier1_optimum": 52064.5523
+    }
+  ],
+  "frontier_monotone_non_increasing": true,
+  "all_points_feasible": true,
+  "max_abs_milp_minus_engine": 2.270098775625229e-09,
+  "total_value_of_healthcare_money_to_defence": {
+    "cost_at_H0": 55381.9962,
+    "cost_at_H1000": 51207.7075,
+    "saving": 4174.288700000005,
+    "healthcare_used": 4950.0,
+    "average_net_saving_per_1": 0.8432906464646474,
+    "average_loss_avoided_per_1": 1.8489472121212132
+  },
+  "marginal": [
+    {
+      "segment": "0->100",
+      "H_from": 0,
+      "H_to": 100,
+      "extra_healthcare_redirected_5yr": 422.0,
+      "extra_spend": 450.0,
+      "change_expected_loss": -1035.379399999998,
+      "change_total_cost": -585.379399999998,
+      "loss_avoided_per_1_healthcare": 2.4535056872037866,
+      "net_saving_per_1_healthcare": 1.3871549763033129,
+      "net_saving_per_1_annual_cap": 1.170758799999996,
+      "net_saving_per_1_annual_cap_min": 0.6611463670333032,
+      "net_saving_per_1_annual_cap_max": 1.7289491821648844
+    },
+    {
+      "segment": "100->200",
+      "H_from": 100,
+      "H_to": 200,
+      "extra_healthcare_redirected_5yr": 369.5,
+      "extra_spend": 364.0,
+      "change_expected_loss": -712.6052000000054,
+      "change_total_cost": -348.6052000000054,
+      "loss_avoided_per_1_healthcare": 1.9285661705006913,
+      "net_saving_per_1_healthcare": 0.9434511502029916,
+      "net_saving_per_1_annual_cap": 0.6972104000000109,
+      "net_saving_per_1_annual_cap_min": 0.1390200178351224,
+      "net_saving_per_1_annual_cap_max": 1.4098261465828836
+    },
+    {
+      "segment": "200->300",
+      "H_from": 200,
+      "H_to": 300,
+      "extra_healthcare_redirected_5yr": 700.5,
+      "extra_spend": 706.0,
+      "change_expected_loss": -1297.5720000000001,
+      "change_total_cost": -591.5720000000001,
+      "loss_avoided_per_1_healthcare": 1.8523511777301929,
+      "net_saving_per_1_healthcare": 0.8444996431120629,
+      "net_saving_per_1_annual_cap": 1.1831440000000002,
+      "net_saving_per_1_annual_cap_min": 0.4705282534171274,
+      "net_saving_per_1_annual_cap_max": 1.8972814110198086
+    },
+    {
+      "segment": "300->400",
+      "H_from": 300,
+      "H_to": 400,
+      "extra_healthcare_redirected_5yr": 438.0,
+      "extra_spend": 438.0,
+      "change_expected_loss": -988.4107999999978,
+      "change_total_cost": -550.4107999999978,
+      "loss_avoided_per_1_healthcare": 2.2566456621004516,
+      "net_saving_per_1_healthcare": 1.2566456621004516,
+      "net_saving_per_1_annual_cap": 1.1008215999999957,
+      "net_saving_per_1_annual_cap_min": 0.3866841889801872,
+      "net_saving_per_1_annual_cap_max": 1.3950418911079177
+    },
+    {
+      "segment": "400->500",
+      "H_from": 400,
+      "H_to": 500,
+      "extra_healthcare_redirected_5yr": 480.0,
+      "extra_spend": 480.0,
+      "change_expected_loss": -906.9127999999982,
+      "change_total_cost": -426.91279999999824,
+      "loss_avoided_per_1_healthcare": 1.889401666666663,
+      "net_saving_per_1_healthcare": 0.889401666666663,
+      "net_saving_per_1_annual_cap": 0.8538255999999965,
+      "net_saving_per_1_annual_cap_min": 0.5596053088920744,
+      "net_saving_per_1_annual_cap_max": 1.000884215122598
+    },
+    {
+      "segment": "500->600",
+      "H_from": 500,
+      "H_to": 600,
+      "extra_healthcare_redirected_5yr": 532.0,
+      "extra_spend": 532.0,
+      "change_expected_loss": -879.6053000000029,
+      "change_total_cost": -347.6053000000029,
+      "loss_avoided_per_1_healthcare": 1.653393421052637,
+      "net_saving_per_1_healthcare": 0.653393421052637,
+      "net_saving_per_1_annual_cap": 0.6952106000000058,
+      "net_saving_per_1_annual_cap_min": 0.5481519848774041,
+      "net_saving_per_1_annual_cap_max": 1.019998679153592
+    },
+    {
+      "segment": "600->700",
+      "H_from": 600,
+      "H_to": 700,
+      "extra_healthcare_redirected_5yr": 436.0,
+      "extra_spend": 436.0,
+      "change_expected_loss": -764.0878999999986,
+      "change_total_cost": -328.0878999999986,
+      "loss_avoided_per_1_healthcare": 1.7524951834862355,
+      "net_saving_per_1_healthcare": 0.7524951834862353,
+      "net_saving_per_1_annual_cap": 0.6561757999999972,
+      "net_saving_per_1_annual_cap_min": 0.33138772084641094,
+      "net_saving_per_1_annual_cap_max": 1.0681668715680135
+    },
+    {
+      "segment": "700->800",
+      "H_from": 700,
+      "H_to": 800,
+      "extra_healthcare_redirected_5yr": 554.0,
+      "extra_spend": 554.0,
+      "change_expected_loss": -991.2692000000025,
+      "change_total_cost": -437.26920000000246,
+      "loss_avoided_per_1_healthcare": 1.7892945848375497,
+      "net_saving_per_1_healthcare": 0.7892945848375496,
+      "net_saving_per_1_annual_cap": 0.8745384000000049,
+      "net_saving_per_1_annual_cap_min": 0.4625473284319887,
+      "net_saving_per_1_annual_cap_max": 1.263382957400041
+    },
+    {
+      "segment": "800->900",
+      "H_from": 800,
+      "H_to": 900,
+      "extra_healthcare_redirected_5yr": 530.0,
+      "extra_spend": 530.0,
+      "change_expected_loss": -793.7013000000006,
+      "change_total_cost": -263.70130000000063,
+      "loss_avoided_per_1_healthcare": 1.4975496226415106,
+      "net_saving_per_1_healthcare": 0.49754962264151065,
+      "net_saving_per_1_annual_cap": 0.5274026000000013,
+      "net_saving_per_1_annual_cap_min": 0.13855804259996513,
+      "net_saving_per_1_annual_cap_max": 0.7061094493826385
+    },
+    {
+      "segment": "900->1000",
+      "H_from": 900,
+      "H_to": 1000,
+      "extra_healthcare_redirected_5yr": 488.0,
+      "extra_spend": 488.0,
+      "change_expected_loss": -782.7448000000004,
+      "change_total_cost": -294.7448000000004,
+      "loss_avoided_per_1_healthcare": 1.6039852459016402,
+      "net_saving_per_1_healthcare": 0.6039852459016402,
+      "net_saving_per_1_annual_cap": 0.5894896000000008,
+      "net_saving_per_1_annual_cap_min": 0.41078275061736347,
+      "net_saving_per_1_annual_cap_max": 0.6144895999999717
+    }
+  ],
+  "shadow_price_at_H1000": {
+    "segment": "900->1000",
+    "loss_avoided_per_1_healthcare": 1.6039852459016402,
+    "net_saving_per_1_healthcare": 0.6039852459016402,
+    "net_saving_per_1_annual_cap": 0.5894896000000008,
+    "range_allowed_by_gaps": [
+      0.41078275061736347,
+      0.6144895999999717
+    ],
+    "note": "At exactly H=1000 the cap is slack by $10M a year (spend 2,490), so one more $1 of cap is worth 0 locally; the finite-difference slope over the last segment is reported."
+  },
+  "first_segment_with_net_saving_below_0": null,
+  "valuation_extension": [
+    {
+      "v": 1.0,
+      "best_source": "tier2 H=1000",
+      "healthcare_redirected_5yr": 4950.0,
+      "healthcare_per_year_avg": 990.0,
+      "healthcare_2027": 990.0,
+      "healthcare_2028": 990.0,
+      "healthcare_2029": 990.0,
+      "healthcare_2030": 990.0,
+      "healthcare_2031": 990.0,
+      "total_cost": 51207.707500000004,
+      "spend": 12450.0,
+      "expected_loss": 38757.707500000004,
+      "valued_objective": 51207.707500000004,
+      "lower_bound": 51195.20750000001,
+      "gap_abs": 12.499999999992724,
+      "tier2_seconds": 601.5,
+      "tier2_status": "HighsModelStatus.kTimeLimit",
+      "frontier_grid_H": 1000,
+      "frontier_grid_healthcare_5yr": 4950.0
+    },
+    {
+      "v": 1.25,
+      "best_source": "tier2 H=1000",
+      "healthcare_redirected_5yr": 4950.0,
+      "healthcare_per_year_avg": 990.0,
+      "healthcare_2027": 990.0,
+      "healthcare_2028": 990.0,
+      "healthcare_2029": 990.0,
+      "healthcare_2030": 990.0,
+      "healthcare_2031": 990.0,
+      "total_cost": 51207.707500000004,
+      "spend": 12450.0,
+      "expected_loss": 38757.707500000004,
+      "valued_objective": 52445.207500000004,
+      "lower_bound": 52445.20750000001,
+      "gap_abs": -7.275957614183426e-12,
+      "tier2_seconds": 241.25098586082458,
+      "tier2_status": "HighsModelStatus.kOptimal",
+      "frontier_grid_H": 1000,
+      "frontier_grid_healthcare_5yr": 4950.0
+    },
+    {
+      "v": 1.5,
+      "best_source": "tier2 v=1.50",
+      "healthcare_redirected_5yr": 3832.0000000000014,
+      "healthcare_per_year_avg": 766.4000000000003,
+      "healthcare_2027": 934.0,
+      "healthcare_2028": 534.0,
+      "healthcare_2029": 988.0000000000005,
+      "healthcare_2030": 688.0000000000005,
+      "healthcare_2031": 688.0000000000005,
+      "total_cost": 51658.02559999999,
+      "spend": 11332.0,
+      "expected_loss": 40326.02559999999,
+      "valued_objective": 53574.02559999999,
+      "lower_bound": 53571.73132129998,
+      "gap_abs": 2.2942787000138196,
+      "tier2_seconds": 600.5775825977325,
+      "tier2_status": "HighsModelStatus.kTimeLimit",
+      "frontier_grid_H": 1000,
+      "frontier_grid_healthcare_5yr": 4950.0
+    },
+    {
+      "v": 2.0,
+      "best_source": "tier2 v=2.00",
+      "healthcare_redirected_5yr": 1790.0,
+      "healthcare_per_year_avg": 358.0,
+      "healthcare_2027": 934.0,
+      "healthcare_2028": 34.0,
+      "healthcare_2029": 754.0,
+      "healthcare_2030": 34.0,
+      "healthcare_2031": 34.0,
+      "total_cost": 53058.928,
+      "spend": 9290.0,
+      "expected_loss": 43768.928,
+      "valued_objective": 54848.928,
+      "lower_bound": 54848.92799999997,
+      "gap_abs": 2.9103830456733704e-11,
+      "tier2_seconds": 459.0338976383209,
+      "tier2_status": "HighsModelStatus.kOptimal",
+      "frontier_grid_H": 100,
+      "frontier_grid_healthcare_5yr": 422.0
+    }
+  ],
+  "solves": [
+    {
+      "source": "tier2 H=0",
+      "seconds": 602.0418431758881,
+      "objective": 55487.2794,
+      "dual_bound": 55127.189983516655,
+      "status": "HighsModelStatus.kTimeLimit"
+    },
+    {
+      "source": "tier2 H=100",
+      "seconds": 602.0293002128601,
+      "objective": 54838.92080000001,
+      "dual_bound": 54517.52160891756,
+      "status": "HighsModelStatus.kTimeLimit"
+    },
+    {
+      "source": "tier2 H=200",
+      "seconds": 601.8286640644073,
+      "objective": 54651.44560000002,
+      "dual_bound": 54091.70372670856,
+      "status": "HighsModelStatus.kTimeLimit"
+    },
+    {
+      "source": "tier2 H=300",
+      "seconds": 600.6754353046417,
+      "objective": 54076.028600000005,
+      "dual_bound": 53499.37089449009,
+      "status": "HighsModelStatus.kTimeLimit"
+    },
+    {
+      "source": "tier2 H=400",
+      "seconds": 601.0939030647278,
+      "objective": 53452.66879999999,
+      "dual_bound": 53158.91865444604,
+      "status": "HighsModelStatus.kTimeLimit"
+    },
+    {
+      "source": "tier2 H=500",
+      "seconds": 600.9667224884033,
+      "objective": 52879.116000000016,
+      "dual_bound": 52805.5866924387,
+      "status": "HighsModelStatus.kTimeLimit"
+    },
+    {
+      "source": "tier2 H=600",
+      "seconds": 601.2457542419434,
+      "objective": 52563.65999999948,
+      "dual_bound": 52369.116660423206,
+      "status": "HighsModelStatus.kTimeLimit"
+    },
+    {
+      "source": "tier2 H=700",
+      "seconds": 604.2759749889374,
+      "objective": 52372.45999999988,
+      "dual_bound": 51997.42726421599,
+      "status": "HighsModelStatus.kTimeLimit"
+    },
+    {
+      "source": "tier2 H=800",
+      "seconds": 601.8805458545685,
+      "objective": 51975.97440000002,
+      "dual_bound": 51555.699178733936,
+      "status": "HighsModelStatus.kTimeLimit"
+    },
+    {
+      "source": "tier2 H=900",
+      "seconds": 602.333428144455,
+      "objective": 51669.92400000002,
+      "dual_bound": 51413.09887530868,
+      "status": "HighsModelStatus.kTimeLimit"
+    },
+    {
+      "source": "tier2 H=1000",
+      "seconds": 601.4707925319672,
+      "objective": 51207.70750000001,
+      "dual_bound": 51159.25408587602,
+      "status": "HighsModelStatus.kTimeLimit"
+    },
+    {
+      "source": "tier2 v=1.25",
+      "seconds": 241.25098586082458,
+      "objective": 52445.20750000001,
+      "dual_bound": 52445.20750000001,
+      "status": "HighsModelStatus.kOptimal"
+    },
+    {
+      "source": "tier2 v=1.50",
+      "seconds": 600.5775825977325,
+      "objective": 53574.02559999795,
+      "dual_bound": 53571.73132129998,
+      "status": "HighsModelStatus.kTimeLimit"
+    },
+    {
+      "source": "tier2 v=2.00",
+      "seconds": 459.0338976383209,
+      "objective": 54848.92799999996,
+      "dual_bound": 54848.92799999997,
+      "status": "HighsModelStatus.kOptimal"
+    },
+    {
+      "source": "tier1 H=900",
+      "seconds": 600.1495957374573,
+      "objective": 52362.22919999773,
+      "dual_bound": 52320.3710187502,
+      "status": "HighsModelStatus.kTimeLimit"
+    },
+    {
+      "source": "tier1 H=1000",
+      "seconds": 73.16199064254761,
+      "objective": 52064.55229999995,
+      "dual_bound": 52064.55229999995,
+      "status": "HighsModelStatus.kOptimal"
+    },
+    {
+      "source": "polish H=0",
+      "seconds": 171.61715698242188,
+      "objective": 55381.996199999914,
+      "dual_bound": 55381.996199999914,
+      "status": "HighsModelStatus.kOptimal"
+    },
+    {
+      "source": "polish H=100",
+      "seconds": 121.24876570701599,
+      "objective": 54796.61679999995,
+      "dual_bound": 54796.61679999995,
+      "status": "HighsModelStatus.kOptimal"
+    },
+    {
+      "source": "polish H=200",
+      "seconds": 300.3187606334686,
+      "objective": 54448.01159999999,
+      "dual_bound": 54178.859152848425,
+      "status": "HighsModelStatus.kTimeLimit"
+    },
+    {
+      "source": "polish H=300",
+      "seconds": 300.06097745895386,
+      "objective": 53856.43959999989,
+      "dual_bound": 53835.461764444444,
+      "status": "HighsModelStatus.kTimeLimit"
+    },
+    {
+      "source": "polish H=400",
+      "seconds": 249.68478560447693,
+      "objective": 53306.028799999985,
+      "dual_bound": 53306.028799999985,
+      "status": "HighsModelStatus.kOptimal"
+    },
+    {
+      "source": "polish H=500",
+      "seconds": 95.06043744087219,
+      "objective": 52879.11599999843,
+      "dual_bound": 52879.11599999842,
+      "status": "HighsModelStatus.kOptimal"
+    },
+    {
+      "source": "polish H=600",
+      "seconds": 235.4348132610321,
+      "objective": 52531.5107,
+      "dual_bound": 52531.50931609414,
+      "status": "HighsModelStatus.kOptimal"
+    },
+    {
+      "source": "polish H=700",
+      "seconds": 300.06657218933105,
+      "objective": 52203.42279999999,
+      "dual_bound": 52074.64014614095,
+      "status": "HighsModelStatus.kTimeLimit"
+    },
+    {
+      "source": "polish H=800",
+      "seconds": 193.6370871067047,
+      "objective": 51766.1536,
+      "dual_bound": 51766.15359999999,
+      "status": "HighsModelStatus.kOptimal"
+    },
+    {
+      "source": "polish H=900",
+      "seconds": 151.32687973976135,
+      "objective": 51502.4523,
+      "dual_bound": 51502.4523,
+      "status": "HighsModelStatus.kOptimal"
+    },
+    {
+      "source": "polish H=1000",
+      "seconds": 60.50471043586731,
+      "objective": 51207.70750000001,
+      "dual_bound": 51207.70750000001,
+      "status": "HighsModelStatus.kOptimal"
+    },
+    {
+      "source": "polish v=1.25",
+      "seconds": 26.629071474075317,
+      "objective": 52445.20750000001,
+      "dual_bound": 52445.20750000001,
+      "status": "HighsModelStatus.kOptimal"
+    },
+    {
+      "source": "polish v=1.50",
+      "seconds": 61.00801467895508,
+      "objective": 53574.0256,
+      "dual_bound": 53574.0256,
+      "status": "HighsModelStatus.kOptimal"
+    },
+    {
+      "source": "polish v=2.00",
+      "seconds": 61.869802951812744,
+      "objective": 54848.92799999996,
+      "dual_bound": 54848.92799999997,
+      "status": "HighsModelStatus.kOptimal"
+    }
+  ],
+  "no_payments_after_2031": true,
+  "total_solve_seconds": 10922.484252214432
+}

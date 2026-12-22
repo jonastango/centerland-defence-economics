@@ -1,0 +1,82 @@
+kind,where,n_points_using,H=0,H=100,H=200,H=300,H=400,H=500,H=600,H=700,H=800,H=900,H=1000,v=1.25,v=1.5,v=2
+ad,E10:G12,14,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst
+ad,L2:N4,11,,,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst
+ad,G13:I15,5,,,,,2027 inst,2027 inst,2027 inst,,2027 inst,,,,2027 cash,
+ad,G14:I16,5,,,,,,,,2027 inst,,2027 inst,2027 inst,2027 inst,,2027 inst
+ad,M8:O10,2,,,,,,,,,,,2027 inst,2027 inst,,
+ad,J8:L10,2,,,,,,,,,,,2027 inst,2027 inst,,
+ad,AA2:AC4,2,,,,,,,,,,,2027 inst,2027 inst,,
+drone,AB2,12,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 inst,2029 cash
+drone,AC2,12,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 inst,2029 cash
+drone,AA3,12,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 inst,2029 cash
+drone,AB3,12,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 inst,2029 cash
+drone,AC3,12,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 inst,2029 cash
+drone,AD3,12,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 cash,2029 cash
+drone,AB4,12,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 cash,2029 cash
+drone,AC4,12,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 cash,2029 cash
+drone,N6,12,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 cash,2029 cash
+drone,AB7,12,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 inst,2029 cash
+drone,AC7,12,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 inst,2029 cash
+drone,O8,12,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 cash,2029 cash
+drone,AC8,12,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 cash,2029 cash
+drone,A9,12,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 inst,2029 cash
+drone,J9,12,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 cash,2029 cash
+drone,K9,12,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 inst,2029 cash
+drone,L9,12,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 inst,2029 cash
+drone,M9,12,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 inst,2029 cash
+drone,N9,12,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 cash,2029 cash
+drone,O9,12,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 cash,2029 cash
+drone,A10,12,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 inst,2029 cash
+drone,J10,12,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 cash,2029 cash
+drone,K10,12,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 cash,2029 cash
+drone,N10,12,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 inst,2029 cash
+drone,P11,12,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 cash,2029 cash
+drone,I10,11,2029 inst,2029 inst,,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 cash,2029 cash
+drone,H10,10,2029 inst,,,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 inst,2029 cash
+drone,J12,10,2029 inst,,,2029 inst,2029 inst,2029 cash,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 inst,2029 cash
+drone,K13,10,,2029 inst,,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 inst,2029 cash
+drone,K14,10,,2029 inst,,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 inst,2029 cash
+drone,K12,9,,,,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 inst,2029 cash
+drone,J13,9,,,,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 cash,2029 cash
+drone,J16,9,,,,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,2029 inst,2029 cash
+drone,B11,7,,2029 inst,,,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,,
+drone,I13,6,2029 inst,2029 inst,,2029 inst,,,,2029 inst,,2029 inst,,,,2029 cash
+drone,C11,6,,2029 inst,,,2029 inst,2029 inst,2029 inst,,2029 inst,2029 inst,,,,
+drone,H16,6,,2029 inst,,,2029 inst,2029 inst,2029 inst,,2029 inst,,,,2029 inst,
+drone,A11,6,,,,2029 inst,2029 inst,2029 inst,2029 inst,,2029 inst,2029 inst,,,,
+drone,I16,6,,,,2029 inst,2029 inst,2029 inst,2029 inst,,2029 inst,,,,2029 cash,
+drone,H6,6,,,,,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,2029 inst,,,,
+drone,D11,5,2029 inst,,,,,2029 inst,2029 inst,,2029 inst,2029 inst,,,,
+drone,G13,5,2029 inst,,,2029 inst,,,,2029 inst,,2029 inst,,,,2029 cash
+drone,H13,5,2029 inst,,,2029 inst,,,,2029 inst,,2029 inst,,,,2029 cash
+drone,G16,5,,,,,2029 inst,2029 inst,2029 inst,,2029 inst,,,,2029 inst,
+drone,H14,4,2029 inst,2029 inst,2029 inst,2029 inst,,,,,,,,,,
+drone,I14,4,2029 inst,2029 inst,2029 inst,2029 inst,,,,,,,,,,
+drone,I15,4,2029 inst,2029 inst,2029 inst,2029 inst,,,,,,,,,,
+drone,L3,3,2029 inst,2029 inst,,,,,,2029 inst,,,,,,
+drone,M3,3,2029 inst,2029 inst,,,,,,2029 inst,,,,,,
+drone,N3,3,2029 inst,2029 inst,,,,,,2029 inst,,,,,,
+drone,L4,3,2029 inst,2029 inst,,,,,,2029 inst,,,,,,
+drone,M4,3,2029 inst,2029 inst,,,,,,2029 inst,,,,,,
+drone,N4,3,2029 inst,2029 inst,,,,,,2029 inst,,,,,,
+factory,(site S3:S4),12,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,,,2027 inst,2027 inst
+fighter,Q3:Z12,14,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst
+hardening,P11,11,,2027 cash,2027 inst,2027 inst,2027 inst,2027 cash,,2027 cash,2027 inst,,2027 inst,2027 inst,2027 inst,2027 cash
+hardening,A10,6,,,,,,,,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,
+hardening,A9,5,,,,,,,,,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,
+hardening,E10,2,,,2027 inst,2028 cash,,,,,,,,,,
+radar,M2:S8,13,,2028 cash,2027 cash,2027 inst,2027 inst,2027 inst,2027 inst,2028 cash,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 cash
+radar,E10:K16,10,,,,,2028 cash,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 cash
+tank,F10:G11,14,2027 inst,2027 inst,2027 inst,2027 cash,2027 cash,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst
+tank,H14:I15,14,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst
+tank,Q6:R7,10,2027 inst,,,2027 inst,,2028 cash,2027 cash,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,2027 inst,
+tank,V5:W6,9,2028 cash,2027 inst,,,,2027 inst,,2027 inst,2027 cash,2027 inst,2027 inst,2027 inst,2027 inst,
+tank,V7:W8,5,,,,,,,,2027 inst,,2027 inst,2027 inst,2027 inst,2027 inst,
+tank,P11:Q12,4,,,,,,,2027 inst,,,2027 cash,2027 inst,2027 inst,,
+tank,J9:K10,4,,,,,,,,2027 inst,2027 inst,2027 inst,,,2027 inst,
+tank,L3:M4,3,2027 cash,2027 inst,,,,,,2027 inst,,,,,,
+tank,V6:W7,3,,,2028 inst,2027 inst,,,,,,,,,,2027 inst
+tank,X6:Y7,3,,,,,,,,,,2028 cash,2027 inst,2027 inst,,
+tank,W6:X7,2,,,,,2027 inst,,2027 inst,,,,,,,
+tank,U6:V7,1,,,,,,,2028 cash,,,,,,,
+tank,W7:X8,1,,,,,,,,,2028 cash,,,,,

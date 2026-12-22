@@ -1,0 +1,400 @@
+{
+  "label": "H=600",
+  "H": 600.0,
+  "v": 1.0,
+  "cap": 2100.0,
+  "tier": "polish",
+  "assignment": {
+    "b": [
+      [
+        "ad",
+        0,
+        2027,
+        true
+      ],
+      [
+        "ad",
+        2,
+        2027,
+        true
+      ],
+      [
+        "ad",
+        3,
+        2027,
+        true
+      ],
+      [
+        "drone",
+        0,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        1,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        5,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        6,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        7,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        8,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        12,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        13,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        14,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        15,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        16,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        17,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        18,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        19,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        20,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        21,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        22,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        23,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        24,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        25,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        26,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        27,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        29,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        30,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        31,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        32,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        33,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        34,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        35,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        36,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        37,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        38,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        39,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        40,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        44,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        45,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        48,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        51,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        52,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        53,
+        2029,
+        true
+      ],
+      [
+        "drone",
+        54,
+        2029,
+        true
+      ],
+      [
+        "fighter",
+        0,
+        2027,
+        true
+      ],
+      [
+        "radar",
+        0,
+        2027,
+        true
+      ],
+      [
+        "radar",
+        2,
+        2027,
+        true
+      ],
+      [
+        "tank",
+        0,
+        2027,
+        true
+      ],
+      [
+        "tank",
+        1,
+        2027,
+        true
+      ],
+      [
+        "tank",
+        2,
+        2027,
+        false
+      ],
+      [
+        "tank",
+        3,
+        2027,
+        true
+      ],
+      [
+        "tank",
+        8,
+        2028,
+        false
+      ],
+      [
+        "tank",
+        9,
+        2027,
+        true
+      ]
+    ],
+    "fac": [
+      2027,
+      true
+    ],
+    "wmp": null,
+    "dip": []
+  },
+  "solver": {
+    "status": "Optimal",
+    "pulp_best_bound": 52531.50931609414,
+    "highs_model_status": "HighsModelStatus.kOptimal",
+    "objective": 52531.5107,
+    "dual_bound": 52531.50931609414,
+    "gap_abs": 0.001383905859256629,
+    "gap_rel": 2.634429965587548e-08,
+    "highs_mip_gap": 2.6344299517368945e-08,
+    "nodes": 12006,
+    "wall_seconds": 235.4348132610321,
+    "time_limit": 300.0,
+    "warm_start_objective": 52563.66000000001
+  },
+  "engine": {
+    "total_cost": 52531.51070000001,
+    "total_spend": 10442.000000000004,
+    "total_el": 42089.510700000006,
+    "annual_spend": [
+      2072.0,
+      2092.0,
+      2092.6666666666683,
+      2092.6666666666683,
+      2092.6666666666683
+    ],
+    "annual_el": [
+      9828.195999999998,
+      9065.46375,
+      8151.896500000001,
+      7633.13945,
+      7410.815
+    ],
+    "annual_healthcare": [
+      572.0,
+      592.0,
+      592.6666666666683,
+      592.6666666666683,
+      592.6666666666683
+    ],
+    "healthcare_total": 2942.000000000005,
+    "defence_budget_used": 7500.0,
+    "post2031": 0.0,
+    "valued_objective": 52531.51070000001
+  },
+  "feasibility": {
+    "no_identical_overlap": true,
+    "cap_holds": true,
+    "no_post_2031": true,
+    "fighter_capital_airport": true,
+    "tank_not_mountain_or_river": true,
+    "radar_on_mountain": true,
+    "ad_centre_in_country": true,
+    "drones_have_factory": true,
+    "drones_bought_once_factory_operational": true,
+    "factory_year_2027_2029": true,
+    "wmp_start_2027_2029": true,
+    "one_drone_per_cell": true,
+    "placement_problems": [],
+    "placement_ok": true,
+    "all_ok": true
+  },
+  "milp_minus_engine": -1.4551915228366852e-11,
+  "warm_start": "tier2 H=600",
+  "warm_objective": 52563.66,
+  "build_seconds": 2.1941540241241455
+}
