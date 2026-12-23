@@ -27,9 +27,12 @@ def from_rows(rows: pd.DataFrame) -> dict:
     pkg: dict = {"financed": False}
     for _, x in rows.iterrows():
         fin, y = x["financing"] == "instalments", int(x["year"])
+        k = x["kind"]
+        if k == "factory":                      # sited by the case rule (S3:S4 in our plans); no coverage mask
+            pkg["factory"] = dict(year=y, fin=fin)
+            continue
         r0, c0, h, w = _window(x["where"])
         m = block(r0, c0, h, w)
-        k = x["kind"]
         if k in ("ad", "fighter"):
             pkg.setdefault("aerial", []).append(dict(kind=k, mask=m, year=y, fin=fin, id=f"{k}:{x['where']}"))
         elif k == "tank":
@@ -40,6 +43,10 @@ def from_rows(rows: pd.DataFrame) -> dict:
             pkg.setdefault("hardening", []).append((r0, c0, y, fin))
         elif k == "diplomacy":
             pkg.setdefault("diplomacy", set()).add(y)
+        elif k == "drone":
+            pkg.setdefault("aerial", []).append(dict(kind="drone", mask=m, year=y, fin=fin, id=f"drone:{x['where']}"))
+        elif k == "factory":
+            pkg["factory"] = dict(year=y, fin=fin)
         else:
             raise ValueError(f"unsupported kind in portfolio file: {k}")
     return pkg

@@ -1,0 +1,76 @@
+{
+ "cap": 2850.0,
+ "engine": {
+  "total_cost": 50525.54310000001,
+  "total_spend": 14056.000000000005,
+  "total_el": 36469.5431,
+  "annual_spend": [
+   2818.0,
+   2838.0,
+   2840.0000000000014,
+   2780.0000000000014,
+   2780.0000000000014
+  ],
+  "annual_el": [
+   8348.765599999999,
+   7717.0117500000015,
+   7170.652500000001,
+   6714.338250000001,
+   6518.775000000001
+  ],
+  "annual_healthcare": [
+   1318.0,
+   1338.0,
+   1340.0000000000014,
+   1280.0000000000014,
+   1280.0000000000014
+  ],
+  "healthcare_total": 6556.000000000004,
+  "defence_budget_used": 7500.0,
+  "post2031": 0.0,
+  "valued_objective": 50525.54310000001
+ },
+ "solver": {
+  "status": "Optimal",
+  "pulp_best_bound": 50525.53832807018,
+  "highs_model_status": "HighsModelStatus.kOptimal",
+  "objective": 50525.54309999905,
+  "dual_bound": 50525.53832807018,
+  "gap_abs": 0.0047719288704684,
+  "gap_rel": 9.444586990433539e-08,
+  "highs_mip_gap": 9.44458700483409e-08,
+  "nodes": 40643,
+  "wall_seconds": 1113.766916513443,
+  "time_limit": 1200,
+  "warm_start_objective": 51177.70750000001
+ },
+ "feasibility": {
+  "no_identical_overlap": true,
+  "cap_holds": true,
+  "no_post_2031": true,
+  "fighter_capital_airport": true,
+  "tank_not_mountain_or_river": true,
+  "radar_on_mountain": true,
+  "ad_centre_in_country": true,
+  "drones_have_factory": true,
+  "drones_bought_once_factory_operational": true,
+  "factory_year_2027_2029": true,
+  "wmp_start_2027_2029": true,
+  "one_drone_per_cell": true,
+  "placement_problems": [],
+  "placement_ok": true,
+  "all_ok": true
+ },
+ "milp_minus_engine": -9.604264050722122e-10,
+ "counts": {
+  "fighter": 1,
+  "ad": 4,
+  "tank": 10,
+  "radar": 2,
+  "hardening": 4,
+  "factory": 1,
+  "drone": 36,
+  "wmp": 0,
+  "diplomacy": 0
+ }
+}

@@ -2,7 +2,7 @@
 
 A five-year (2027–2031) defence-investment model for **Centerland**, the fictional country in the final-round case of the **Economics World Cup 2026**. The task: choose the portfolio of protective measures that minimises **total risk-adjusted expected economic cost** (spending plus expected war damage) under a $2,500M annual budget cap.
 
-> **Status (22 Dec 2026): technical analysis complete.** `python run.py` reproduces the headline result from the raw data (19/19 checks), and **248 automated tests** run on every change (GitHub Actions).
+> **Status (22 Dec 2026): technical analysis complete.** `python run.py` reproduces the headline result from the raw data (19/19 checks), and **251 automated tests** run on every change (GitHub Actions).
 >
 > This project was **not** submitted to the competition: the submission deadline was missed. It is published as an independent technical case study.
 
@@ -52,7 +52,8 @@ Each analysis has a plain-English maths explainer in `docs/maths/`.
 | **Monte Carlo risk** | How bad can it get, not just on average? | **CVaR95 $133bn**, against $155bn for the greedy portfolio and $244bn for doing nothing. The portfolio costs more than doing nothing only in worlds where war causes no damage (30%) | [`monte_carlo.md`](docs/maths/monte_carlo.md) |
 | **Sensitivity** | Which assumptions drive the answer? | The war forecast explains about **90%** of the variance (Sobol). The result holds at every discount rate, and fails only if war risk falls below 0.31× the pooled forecast, effectiveness falls below 0.28×, or costs rise 3.3× | [`sensitivity.md`](docs/maths/sensitivity.md) |
 | **Defence vs healthcare** | Is redirecting healthcare money worth it? | Each $1 redirected avoids **$1.50–$2.45** of expected war loss on every segment. Full redirection stays optimal unless $1 of healthcare is valued above about **$1.25–1.50** | [`healthcare_tradeoff.md`](docs/maths/healthcare_tradeoff.md) |
-| **Testing** | Does the code implement the case rules? | 248 tests: case-rule unit tests, data integrity, property-based tests, regression, CI | [`testing.md`](docs/maths/testing.md) |
+| **Oil offer** | Should Centerland reopen the refinery for $350M a year? | Spending the oil revenue on defence (cap $2.85bn) lowers the proven optimum to **$50.5bn**, $0.68bn (1.3%) less. We recommend rejecting the offer anyway because of the 83% referendum, with that price made explicit | [`oil_offer.md`](docs/maths/oil_offer.md) |
+| **Testing** | Does the code implement the case rules? | 251 tests: case-rule unit tests, data integrity, property-based tests, regression, CI | [`testing.md`](docs/maths/testing.md) |
 
 ## Reproduce
 
@@ -89,7 +90,8 @@ src/analysis/forecast_uncertainty/  weight space, regret, minimax regret, EVPI
 src/analysis/monte_carlo/  loss-distribution simulation, VaR/CVaR, correlated damage
 src/analysis/sensitivity/  tornado, Sobol, discounting, break-evens
 src/analysis/healthcare_tradeoff/   efficient frontier, shadow prices
-tests/                     248 tests (+ CI in .github/workflows/)
+src/analysis/oil_offer/    the oil-revenue budget case
+tests/                     251 tests (+ CI in .github/workflows/)
 results/                   every output, including superseded results kept for audit
 docs/maths/                explainers;  docs/ methodology, audit, AI workflow
 ```
