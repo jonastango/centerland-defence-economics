@@ -30,8 +30,32 @@ Two different AI systems were used deliberately. Each one's output was checked b
 - **Over-precision on low-value questions.** Hours went into cells worth $0–$50M of exposure, out of $74,875M in total. Lesson: rank open questions by their economic effect before spending effort on them.
 - **Confident colour matching.** The first pipeline read tinted green as grey under a translucent overlay, which made three Forest cells Rural. Lesson: pixel classifiers need a physical model of how the image was rendered, not just a nearest-colour lookup.
 
+## Stage 11: parallel agents (22–23 Dec)
+
+After the competition, Claude took over as technical lead. The remaining work was split into independent workstreams, each run by a separate coding agent on its own Git branch (a "worktree"), so no agent could damage another's work or the audited engine:
+
+| Workstream | Agent built | What it changed |
+|---|---|---|
+| A. Exact optimisation | Mixed-integer program (PuLP + HiGHS) | Proved the greedy portfolio was **not** optimal; the true optimum is 6.9% cheaper, with a gap-0 proof |
+| B. Forecast uncertainty | Weight-space analysis, minimax regret, value of information | Showed how often the plan is best when we don't know which adviser to believe |
+| C. Monte Carlo | 400,000–1,000,000 simulated futures | Measured tail risk (CVaR); validated the exact model |
+| D. Sensitivity | Tornado, Sobol indices, discounting | Found the war forecast drives about 90% of the uncertainty; independently stumbled on a cheaper portfolio |
+| E. Testing | 113 tests + GitHub Actions | Turned the case rules into an executable specification |
+| Integration round | Per-forecast optima, healthcare frontier, refreshed risk and sensitivity | Re-measured everything against the new optimum |
+
+**Rules that made it work**
+- **Protected core.** Agents could not edit the engine, the data or `run.py`; they could only add modules that import the engine.
+- **Prove agreement.** Any new formulation (the MILP) had to agree with the engine to $0.01M on the recommended portfolio and on 50 random portfolios.
+- **No merge without independent verification.** Before every merge the lead re-ran each agent's headline numbers with separate code. That caught an apparent contradiction in the Monte Carlo output: theoretical vs simulated probabilities, which turned out to be sampling noise, not a bug.
+- **Honest gaps.** Solves that hit time limits are reported with their optimality gap, never as proofs.
+
+**What it taught me**
+- **Agents speed up independent work**, not dependent work. The integration round had to wait for the optimiser, because everything else was measured against its answer.
+- **The biggest finding came from checking.** A heuristic answer that looked settled turned out to be 6.9% worse than optimal. Exact methods tell you *how good* your answer is, not just what it is.
+- **Compute is a real constraint.** Two processor cores shared by several solvers forced time limits and warm starts.
+
 ## What I learned
 
 - **Economics:** expected-value reasoning, risk adjustment, opportunity cost, break-even analysis, regret-based robustness, fiscal constraints and financing.
-- **Engineering:** image processing (NumPy, SciPy), constrained optimisation heuristics, test-driven validation, reproducible pipelines and data versioning.
+- **Engineering:** image processing (NumPy, SciPy), integer programming and linearisation, Monte Carlo simulation, variance-based sensitivity analysis, test-driven validation, Git and CI, reproducible pipelines and data versioning.
 - **Working with AI:** decompose the work, gate it in code, verify independently, keep the human in charge of judgement calls, and track the schedule explicitly.
